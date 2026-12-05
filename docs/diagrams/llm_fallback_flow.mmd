@@ -1,0 +1,32 @@
+flowchart TD
+    Start([Citizen Question Received]) --> CheckConfig{API Key Present & Valid?}
+    
+    CheckConfig -- No --> LocalFallback[Activate Local BM25 Knowledge Synthesis]
+    CheckConfig -- Yes --> CheckCB{Circuit Breaker Open?}
+
+    CheckCB -- Yes (Cooldown Active) --> LocalFallback
+    CheckCB -- No (Closed or Trial Probe) --> InvokeGemini[Invoke Google Gen AI SDK<br/>model='gemini-3.8-flash']
+
+    InvokeGemini --> Outcome{Result?}
+
+    Outcome -- 200 Success --> RecordSuccess[HealthManager.record_success()<br/>Reset failure counter]
+    RecordSuccess --> ReturnGemini[Return ChatResponse<br/>source_type = 'gemini']
+
+    Outcome -- 401 / 403 Auth Error --> FastFail[Fast Fail: Do NOT retry credentials]
+    Outcome -- 429 Rate Limit --> FastFail
+    Outcome -- Timeout / 503 Unavailable --> BackoffRetry{Retry Count < 2?}
+
+    BackoffRetry -- Yes --> WaitBackoff[Exponential backoff + jitter]
+    WaitBackoff --> InvokeGemini
+    BackoffRetry -- No --> TripCircuit[HealthManager.record_failure()<br/>Trip Circuit Breaker after 3 failures]
+    FastFail --> TripCircuit
+
+    TripCircuit --> LocalFallback
+    LocalFallback --> CheckResults{Local Passages Found?}
+
+    CheckResults -- Passages Exist --> ReturnLocal[Return ChatResponse<br/>source_type = 'local_retrieval'<br/>Include official citations]
+    CheckResults -- No Match --> ReturnHonestNone[Return ChatResponse<br/>source_type = 'none'<br/>Disclose limitation honestly]
+
+    ReturnGemini --> End([Display in UI])
+    ReturnLocal --> End
+    ReturnHonestNone --> End

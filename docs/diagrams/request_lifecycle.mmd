@@ -1,0 +1,46 @@
+sequenceDiagram
+    autonumber
+    actor Citizen as Citizen User (Browser)
+    participant UI as React Frontend
+    participant API as FastAPI Router (/api/v1/chat)
+    participant ChatSvc as ChatService
+    participant Orchestrator as LLMOrchestrator
+    participant Retrieval as RetrievalSearchService
+    participant CB as ProviderHealthManager
+    participant Gemini as GoogleGenAI (Gemini 3.8 Flash)
+    participant Repo as KnowledgeRepository
+
+    Citizen->>UI: Types question & selects language (EN/TE)
+    UI->>API: POST /api/v1/chat (JSON payload)
+    API->>ChatSvc: process_chat(request)
+    ChatSvc->>Orchestrator: answer_citizen_query(question, lang)
+
+    rect rgb(240, 248, 255)
+        note over Orchestrator,Retrieval: Step 1: Grounding Retrieval
+        Orchestrator->>Retrieval: search(query, lang, top_k=4)
+        Retrieval->>Repo: Query inverted index (BM25 + Synonyms)
+        Repo-->>Retrieval: Ranked documents + metadata
+        Retrieval-->>Orchestrator: Filtered passages & citations
+    end
+
+    rect rgb(255, 250, 240)
+        note over Orchestrator,CB: Step 2: Health & Availability Gate
+        Orchestrator->>CB: is_call_permitted()
+        CB-->>Orchestrator: True (Closed / Probing)
+    end
+
+    alt Gemini Connected & Healthy
+        Orchestrator->>Gemini: generate_text(grounded_prompt)
+        Gemini-->>Orchestrator: Natural language answer
+        Orchestrator->>CB: record_success()
+        Orchestrator-->>ChatSvc: ChatResponse (source="gemini", model="gemini-3.8-flash")
+    else Gemini Offline / Timeout / Quota Exhausted / No Key
+        Orchestrator->>CB: record_failure(error)
+        note over Orchestrator: Step 3: Resilient Local Fallback
+        Orchestrator->>Orchestrator: Synthesize response from retrieved passages
+        Orchestrator-->>ChatSvc: ChatResponse (source="local_retrieval", sources=[...])
+    end
+
+    ChatSvc-->>API: Validated ChatResponse model
+    API-->>UI: HTTP 200 OK (JSON)
+    UI-->>Citizen: Renders grounded answer, badge, and source cards

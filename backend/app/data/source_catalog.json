@@ -1,0 +1,58 @@
+[
+  {
+    "id": "india-code",
+    "name": "India Code Digital Repository",
+    "url": "https://www.indiacode.nic.in/",
+    "governing_body": "Legislative Department, Ministry of Law and Justice, Government of India",
+    "coverage": "All Central and State Acts, Statutes, Rules, and Regulations",
+    "verification_status": "Official Statutory Repository"
+  },
+  {
+    "id": "national-portal",
+    "name": "National Portal of India",
+    "url": "https://www.india.gov.in/",
+    "governing_body": "National Informatics Centre (NIC), Ministry of Electronics & IT",
+    "coverage": "Single window access to information and services across Central and State Governments",
+    "verification_status": "Official National Gateway"
+  },
+  {
+    "id": "services-portal",
+    "name": "National Government Services Portal",
+    "url": "https://services.india.gov.in/",
+    "governing_body": "National Informatics Centre (NIC)",
+    "coverage": "Over 14,000 online citizen services across Indian States and Union Territories",
+    "verification_status": "Official Citizen Service Catalog"
+  },
+  {
+    "id": "pmkisan-portal",
+    "name": "PM-KISAN Portal",
+    "url": "https://pmkisan.gov.in/",
+    "governing_body": "Ministry of Agriculture and Farmers Welfare, Govt of India",
+    "coverage": "Direct benefit transfer verification, farmer registration, and beneficiary status",
+    "verification_status": "Official Ministry Scheme Portal"
+  },
+  {
+    "id": "pmjay-portal",
+    "name": "National Health Authority - PM-JAY",
+    "url": "https://nha.gov.in/PM-JAY",
+    "governing_body": "National Health Authority, Ministry of Health & Family Welfare",
+    "coverage": "Ayushman Bharat PM-JAY hospital empanelment, health card issuance, coverage benefits",
+    "verification_status": "Official National Authority Portal"
+  },
+  {
+    "id": "rti-online",
+    "name": "RTI Online Portal",
+    "url": "https://rtionline.gov.in/",
+    "governing_body": "Department of Personnel and Training (DoPT), Govt of India",
+    "coverage": "Filing of Right to Information requests and first appeals across Central Ministries",
+    "verification_status": "Official Central RTI Facility"
+  },
+  {
+    "id": "edaakhil-portal",
+    "name": "e-Daakhil Consumer Commission Portal",
+    "url": "https://edaakhil.nic.in/",
+    "governing_body": "National Consumer Disputes Redressal Commission (NCDRC)",
+    "coverage": "Online filing and tracking of consumer cases across District, State, and National Commissions",
+    "verification_status": "Official Judicial Tribunal Portal"
+  }
+]

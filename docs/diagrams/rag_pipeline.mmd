@@ -1,0 +1,29 @@
+flowchart LR
+    subgraph Ingestion ["1. Verified Corpus Ingestion"]
+        A1[schemes.json] --> Ingest[KnowledgeRepository]
+        A2[legal_resources.json] --> Ingest
+        Ingest --> Docs[SearchableDocument Objects]
+    end
+
+    subgraph Indexing ["2. Tokenization & Indexing"]
+        Docs --> Tok[Unicode Tokenizer<br/>English + Telugu \u0C00-\u0C7F]
+        Tok --> Stop[Stop-word Filtering]
+        Stop --> InvIdx[Inverted Index<br/>Term Frequencies & IDF]
+    end
+
+    subgraph Retrieval ["3. Query & BM25 Ranking"]
+        Query([User Query]) --> QTok[Normalize & Tokenize]
+        QTok --> SynExp[Bilingual Synonym Expansion<br/>e.g. రైతు ↔ farmer ↔ kisan]
+        SynExp --> Score[Okapi BM25 Scoring<br/>+ Title Term Boost 1.8x]
+        InvIdx --> Score
+        Score --> Filter[Relevance Threshold >= 0.15<br/>Rank Top 4 Passages]
+    end
+
+    subgraph Generation ["4. Grounded Synthesis"]
+        Filter --> Context[Construct Prompt with Official Passages]
+        Context --> Decision{Gemini Available?}
+        Decision -- Yes --> LLM[Gemini 3.8 Flash Generation]
+        Decision -- No --> LocalSynth[Deterministic Knowledge Synthesis]
+        LLM --> Out([Validated Answer with Official Sources])
+        LocalSynth --> Out
+    end

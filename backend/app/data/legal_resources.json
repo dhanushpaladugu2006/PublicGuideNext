@@ -1,0 +1,271 @@
+[
+  {
+    "id": "rti-act-2005",
+    "title": "Right to Information (RTI) Act, 2005",
+    "title_te": "సమాచార హక్కు చట్టం (RTI చట్టం, 2005)",
+    "category": "Citizen Rights & Transparency",
+    "applicable_act": "Right to Information Act, 2005 (Act No. 22 of 2005)",
+    "summary": "Empowers Indian citizens to secure access to information under the control of public authorities to promote transparency and accountability in government administration.",
+    "summary_te": "ప్రభుత్వ శాఖలు, అధికారుల వద్ద ఉన్న సమాచారాన్ని పొందేందుకు భారత పౌరులకు సంపూర్ణ హక్కును కల్పించే చట్టం.",
+    "citizen_rights": [
+      "Right to inspect works, documents, and records of any public authority.",
+      "Right to obtain certified copies of government records or extract samples of materials.",
+      "Mandatory statutory response timeline: 30 days for general queries; 48 hours if it concerns the life or liberty of a person.",
+      "Nominal application fee (₹10 for Central public authorities; free for BPL citizens upon producing BPL card).",
+      "Right to file First Appeal within 30 days if information is refused, delayed, or misleading."
+    ],
+    "citizen_rights_te": [
+      "ఏదైనా ప్రభుత్వ శాఖ యొక్క పనులు, రికార్డులను తనిఖీ చేసే హక్కు.",
+      "ప్రభుత్వ పత్రాల ధృవీకరించిన ప్రతులను తీసుకునే హక్కు.",
+      "సాధారణ దరఖాస్తులకు 30 రోజుల్లో సమాధానం ఇవ్వాలి; ప్రాణ భయం లేదా స్వేచ్ఛకు సంబంధించినదైతే 48 గంటల్లో ఇవ్వాలి.",
+      "కేంద్ర ప్రభుత్వ శాఖలకు కేవలం ₹10 రుసుము; దారిద్య్రరేఖకు దిగువన (BPL) ఉన్నవారికి ఉచితం.",
+      "సమాచారం ఇవ్వకపోతే 30 రోజుల్లోపు మొదటి అప్పీల్ చేసుకునే హక్కు."
+    ],
+    "step_by_step_procedure": [
+      "Identify the relevant Public Authority (Ministry, Department, or Local Body).",
+      "Draft application in plain language specifying clear and precise details of the records requested.",
+      "Submit online via rtionline.gov.in (for Central Ministries) or respective state RTI portals, or submit physical application to the Public Information Officer (PIO).",
+      "Enclose application fee of ₹10 (by IPO, DD, or online payment). If BPL, attach proof.",
+      "If no response is received in 30 days, submit a First Appeal to the First Appellate Authority (FAA) within 30 days of deadline expiry."
+    ],
+    "step_by_step_procedure_te": [
+      "సంబంధిత ప్రభుత్వ శాఖ లేదా అధికార యంత్రాంగాన్ని గుర్తించండి.",
+      "కావలసిన సమాచారాన్ని స్పష్టంగా వివరిస్తూ దరఖాస్తు రాయండి.",
+      "కేంద్ర శాఖల కోసం rtionline.gov.in ద్వారా లేదా సంబంధిత రాష్ట్ర పోర్టల్ ద్వారా దరఖాస్తు చేయండి, లేదా నేరుగా PIO కి సమర్పించండి.",
+      "₹10 రుసుము చెల్లించండి (BPL కార్డు ఉంటే ప్రూఫ్ జతచేసి ఉచితంగా పొందవచ్చు).",
+      "30 రోజుల్లో సమాధానం రాకపోతే మొదటి అప్పీలేట్ అధికారికి అప్పీల్ చేసుకోండి."
+    ],
+    "helplines_and_remedies": [
+      "Central RTI Portal: https://rtionline.gov.in",
+      "Central Information Commission (CIC): https://cic.gov.in",
+      "Helpline: 011-26183053 (Central Information Commission Helpline)"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2065",
+    "source_name": "India Code, Ministry of Law and Justice, Government of India",
+    "last_verified_at": "2026-01-10"
+  },
+  {
+    "id": "consumer-protection-act-2019",
+    "title": "Consumer Protection Act, 2019",
+    "title_te": "వినియోగదారుల రక్షణ చట్టం, 2019",
+    "category": "Consumer Rights",
+    "applicable_act": "Consumer Protection Act, 2019 (Act No. 35 of 2019)",
+    "summary": "Protects consumers from defective goods, deficient services, unfair trade practices, misleading advertisements, and introduces product liability and online e-filing.",
+    "summary_te": "లోపభూయిష్ట వస్తువులు, నాసిరకం సేవలు, మోసపూరిత ప్రకటనలు మరియు వ్యాపార మోసాల నుండి వినియోగదారులకు చట్టపరమైన రక్షణ కల్పించే చట్టం.",
+    "citizen_rights": [
+      "Right to safety against goods and services hazardous to life and property.",
+      "Right to be informed about quality, quantity, potency, purity, standard, and price of goods/services.",
+      "Right to seek redressal against unfair trade practices or restrictive trade practices.",
+      "E-Daakhil facility: File consumer complaints online from home without hiring a mandatory lawyer.",
+      "Pecuniary jurisdiction: District Commission (up to ₹50 Lakhs), State Commission (₹50 Lakhs to ₹2 Crore), National Commission (above ₹2 Crore)."
+    ],
+    "citizen_rights_te": [
+      "ప్రాణాలకు, ఆస్తులకు హాని కలిగించే వస్తువులు మరియు సేవల నుండి భద్రతా హక్కు.",
+      "వస్తువు నాణ్యత, ప్రమాణాలు మరియు ధరల గురించి పూర్తి సమాచారం పొందే హక్కు.",
+      "మోసపూరిత వ్యాపార పద్ధతులకు వ్యతిరేకంగా పరిహారం కోరే హక్కు.",
+      "ఈ-దాఖిల్ (E-Daakhil) ద్వారా ఇంటి నుంచే ఆన్‌లైన్‌లో వినియోగదారుల కోర్టులో పిటిషన్ దాఖలు చేసే సదుపాయం.",
+      "న్యాయవాది (లాయర్) లేకపోయినా బాధితుడు స్వయంగా ఫిర్యాదు దాఖలు చేయవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "Send a formal written notice or email to the seller/service provider with bills and proof of deficiency.",
+      "If unresolved, register a grievance on National Consumer Helpline (consumerhelpline.gov.in or toll-free 1915).",
+      "To initiate formal legal litigation, register on e-Daakhil portal (edaakhil.nic.in).",
+      "Upload proof of purchase, invoice, photographic/email evidence, and statement of facts.",
+      "Pay nominal statutory tribunal fee online and attend virtual/physical commission hearings."
+    ],
+    "step_by_step_procedure_te": [
+      "మొదటగా లోపం ఉన్న వస్తువు లేదా సేవా లోపంపై విక్రేతకు రాతపూర్వక నోటీసు ఇవ్వండి.",
+      "పరిష్కారం కాకపోతే నేషనల్ కన్స్యూమర్ హెల్ప్‌లైన్ 1915 కి కాల్ చేయండి లేదా ఆన్‌లైన్‌లో ఫిర్యాదు చేయండి.",
+      "చట్టపరమైన కేసు కోసం edaakhil.nic.in లో ఈ-దాఖిల్ ద్వారా ఫిర్యాదు నమోదు చేయండి.",
+      "రసీదు, ఆధారాలు, జరిగిన మోసం వివరాలను అప్‌లోడ్ చేసి కోర్టు ఫీజు చెల్లించండి."
+    ],
+    "helplines_and_remedies": [
+      "National Consumer Toll-Free Helpline: 1915 or 1800-11-4000",
+      "SMS Support: SMS to 8800001915",
+      "Online Grievance Portal: https://consumerhelpline.gov.in",
+      "E-Daakhil Court Portal: https://edaakhil.nic.in"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/15256",
+    "source_name": "India Code, Ministry of Consumer Affairs, Government of India",
+    "last_verified_at": "2026-02-08"
+  },
+  {
+    "id": "fir-and-police-procedure",
+    "title": "Filing an FIR (First Information Report) & Citizen Police Rights",
+    "title_te": "ఎఫ్.ఐ.ఆర్ (FIR) నమోదు మరియు పౌరుల చట్టపరమైన హక్కులు",
+    "category": "Criminal Law & Citizen Protections",
+    "applicable_act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 / Code of Criminal Procedure",
+    "summary": "Legal framework governing how cognizable offenses must be reported, citizen entitlement to a free copy of the FIR, Zero FIR principles, and arrest rights.",
+    "summary_te": "నేరం జరిగినప్పుడు పోలీస్ స్టేషన్‌లో ఎఫ్.ఐ.ఆర్ నమోదు చేసుకునే హక్కు, జీరో ఎఫ్.ఐ.ఆర్ విధానం మరియు అరెస్ట్ సమయంలో పౌరుల హక్కులు.",
+    "citizen_rights": [
+      "Duty to Register: Police must register an FIR for any cognizable offense (e.g. theft, physical assault, cyber fraud).",
+      "Right to a Free Copy: The informant is legally entitled to receive a free, duly stamped copy of the FIR immediately upon registration.",
+      "Zero FIR Concept: An FIR can be lodged at ANY police station irrespective of territorial jurisdiction; police must accept it and transfer it to the jurisdictional station.",
+      "Women Protections: Women victims of sexual offenses must be interviewed by a female police officer, and statements recorded at their residence where requested.",
+      "Right Against Unlawful Detention: Anyone arrested has the constitutional right (Article 22) to know grounds of arrest, consult a lawyer, and be produced before a Magistrate within 24 hours."
+    ],
+    "citizen_rights_te": [
+      "తీవ్రమైన నేరాలకు సంబంధించి పోలీసులు తప్పనిసరిగా ఎఫ్.ఐ.ఆర్ నమోదు చేయాలి.",
+      "ఫిర్యాదుదారునికి తక్షణమే ఉచితంగా ఎఫ్.ఐ.ఆర్ కాపీని అధికారిక ముద్రతో ఇవ్వాలి.",
+      "జీరో ఎఫ్.ఐ.ఆర్ (Zero FIR): నేరం ఎక్కడ జరిగినా సమీపంలోని ఏ పోలీస్ స్టేషన్‌లోనైనా ఎఫ్.ఐ.ఆర్ దాఖలు చేయవచ్చు.",
+      "మహిళలకు సంబంధించిన నేరాలలో మహిళా పోలీస్ అధికారి సమక్షంలోనే వాంగ్మూలం తీసుకోవాలి.",
+      "అరెస్ట్ చేసిన వ్యక్తిని 24 గంటల్లోగా మేజిస్ట్రేట్ ముందు హాజరుపరచాలి మరియు న్యాయవాదిని సంప్రదించే హక్కు ఉంటుంది."
+    ],
+    "step_by_step_procedure": [
+      "Visit the nearest police station or access the state police citizen portal (e-FIR for vehicle theft / missing items).",
+      "Provide clear factual details: Date, time, location, persons involved, witnesses, and what happened.",
+      "Read the recorded statement carefully before signing. Never sign a blank paper.",
+      "Demand and collect the free official stamped copy of the First Information Report with FIR Number.",
+      "If the Station House Officer (SHO) refuses to register the FIR, send the complaint in writing by registered post to the Superintendent of Police (SP) or Commissioner under BNSS Section 173(4)."
+    ],
+    "step_by_step_procedure_te": [
+      "సమీప పోలీస్ స్టేషన్‌కు వెళ్లి జరిగిన ఘటనను వివరంగా రాతపూర్వకంగా ఇవ్వండి.",
+      "తేదీ, సమయం, ప్రదేశం, నిందితులు లేదా సాక్షుల వివరాలను స్పష్టంగా పేర్కొనండి.",
+      "పోలీసులు నమోదు చేసిన సమాచారాన్ని చదివిన తర్వాతే సంతకం చేయండి.",
+      "తప్పనిసరిగా ఉచిత ఎఫ్.ఐ.ఆర్ కాపీని పొందండి.",
+      "పోలీసులు కేసు నమోదు చేయకపోతే జిల్లా ఎస్పీ (SP) కి లేదా కమిషనర్‌కు రిజిస్టర్ పోస్ట్ ద్వారా ఫిర్యాదు పంపవచ్చు."
+    ],
+    "helplines_and_remedies": [
+      "Emergency Citizen Helpline: 112 (National Emergency Response System)",
+      "National Cyber Crime Reporting Portal: https://cybercrime.gov.in (Helpline: 1930)",
+      "Women Helpline: 1091 or 181",
+      "Child Helpline: 1098"
+    ],
+    "source_url": "https://www.indiacode.nic.in/",
+    "source_name": "Ministry of Home Affairs & India Code, Govt of India",
+    "last_verified_at": "2026-02-14"
+  },
+  {
+    "id": "rte-act-2009",
+    "title": "Right of Children to Free and Compulsory Education (RTE) Act, 2009",
+    "title_te": "ఉచిత మరియు నిర్బంధ విద్యా హక్కు చట్టం (RTE చట్టం, 2009)",
+    "category": "Education & Child Rights",
+    "applicable_act": "Right of Children to Free and Compulsory Education Act, 2009 (Act No. 35 of 2009)",
+    "summary": "Guarantees free and compulsory elementary education to every child between the ages of 6 and 14 years under Article 21A of the Constitution of India.",
+    "summary_te": "భారత రాజ్యాంగంలోని అధికరణ 21A ప్రకారం 6 నుండి 14 సంవత్సరాల లోపు పిల్లలందరికీ ప్రాథమిక విద్యను ఉచితంగా మరియు నిర్బంధంగా పొందే హక్కు.",
+    "citizen_rights": [
+      "Right to free and compulsory admission, attendance, and completion of elementary education (Classes 1 to 8).",
+      "Section 12(1)(c): Mandates 25% reservation of seats in Class 1 (or pre-primary) in all unaided private non-minority schools for disadvantaged and weaker sections.",
+      "Zero Capitation Fee: Strict prohibition on screening procedures, capitation fees, or donations for child admission.",
+      "No child can be held back, expelled, or subjected to corporal punishment in elementary school.",
+      "Right to age-appropriate admission even if the child has never attended school earlier."
+    ],
+    "citizen_rights_te": [
+      "1 నుండి 8వ తరగతి వరకు ఉచిత మరియు నాణ్యమైన విద్యను పొందే హక్కు.",
+      "సెక్షన్ 12(1)(c) క్రింద ప్రైవేట్ అన్‌ఎయిడెడ్ పాఠశాలల్లో 25% సీట్లు పేద మరియు బలహీన వర్గాల పిల్లలకు ఉచితంగా కేటాయించాలి.",
+      "పాఠశాలల్లో ఎటువంటి డొనేషన్లు, క్యాపిటేషన్ ఫీజులు లేదా తల్లిదండ్రులకు స్క్రీనింగ్ పరీక్షలు నిర్వహించకూడదు.",
+      "విద్యార్థులను శారీరకంగా దండించకూడదు లేదా పాఠశాల నుంచి తొలగించకూడదు."
+    ],
+    "step_by_step_procedure": [
+      "Check state education department RTE 25% admission notification (usually released between January and March annually).",
+      "Gather documents: Birth certificate, Aadhaar card of child and parent, Income Certificate, and Caste Certificate (if applicable).",
+      "Apply online on the state government RTE portal (e.g. rte.ap.gov.in / schooledu.telangana.gov.in).",
+      "Select schools within the mandated neighborhood radius (typically 1 to 3 kilometers).",
+      "Track computerized lottery allocation and present verified documents to the allocated school for zero-fee admission."
+    ],
+    "step_by_step_procedure_te": [
+      "రాష్ట్ర విద్యాశాఖ విడుదల చేసే RTE 25% ప్రవేశ ప్రకటనను గమనించండి.",
+      "జనన ధృవీకరణ పత్రం, ఆధార్ కార్డు, ఆదాయ ధృవీకరణ పత్రం సిద్ధం చేసుకోండి.",
+      "రాష్ట్ర విద్యాశాఖ RTE పోర్టల్ ద్వారా ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి.",
+      "ఇంటికి 1 నుండి 3 కి.మీ పరిధిలోని పాఠశాలలను ఎంచుకోండి.",
+      "లాటరీ ఫలితాల ఆధారంగా కేటాయించిన పాఠశాలలో ఎటువంటి రుసుము లేకుండా ప్రవేశం పొందండి."
+    ],
+    "helplines_and_remedies": [
+      "National Commission for Protection of Child Rights (NCPCR): https://ncpcr.gov.in",
+      "Toll-free Childline: 1098",
+      "Department of School Education and Literacy: https://dsel.education.gov.in"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2086",
+    "source_name": "India Code, Ministry of Education, Government of India",
+    "last_verified_at": "2026-01-25"
+  },
+  {
+    "id": "maintenance-senior-citizens-act",
+    "title": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "title_te": "తల్లిదండ్రులు మరియు వయోవృద్ధుల పోషణ, సంక్షేమ చట్టం, 2007",
+    "category": "Senior Citizen Rights & Family Law",
+    "applicable_act": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007 (Act No. 56 of 2007)",
+    "summary": "Provides an inexpensive and speedy procedure for parents and senior citizens to claim monthly maintenance from children or legal heirs, and revoke property transfers made in bad faith.",
+    "summary_te": "తమ పిల్లలు లేదా చట్టపరమైన వారసుల నుండి నెలవారీ పోషణ భృతి పొందేందుకు మరియు మోసపూరితంగా బదిలీ చేయబడిన ఆస్తులను రద్దు చేసుకునేందుకు వయోవృద్ధులకు రక్షణ కల్పించే చట్టం.",
+    "citizen_rights": [
+      "Right to claim maintenance up to statutory limits from adult children or relatives who will inherit their property.",
+      "Summary Tribunal Procedure: Maintenance cases are decided swiftly by a Maintenance Tribunal presided over by the Sub-Divisional Magistrate (SDM/RDO).",
+      "No Lawyers Required: Section 17 bars legal practitioners from representing parties before the Tribunal to keep hearings accessible and non-intimidating.",
+      "Revocation of Property Transfer (Section 23): If a senior citizen transferred property subject to the condition of care and the children fail to maintain them, the transfer is declared void as made under fraud or coercion.",
+      "State duty to provide old age homes, designated beds in public hospitals, and specialized geriatric care."
+    ],
+    "citizen_rights_te": [
+      "పిల్లలు లేదా ఆస్తి వారసుల నుండి ప్రతి నెలా పోషణ భృతి పొందే చట్టపరమైన హక్కు.",
+      "ఆర్డీవో (RDO / SDM) నేతృత్వంలోని ప్రత్యేక మెయింటెనెన్స్ ట్రిబ్యునల్ ద్వారా త్వరితగతిన విచారణ.",
+      "కోర్టులలో లాయర్లను పెట్టుకోవలసిన అవసరం లేదు; వృద్ధులే స్వయంగా లేదా ప్రతినిధి ద్వారా వివరించవచ్చు.",
+      "సెక్షన్ 23 క్రింద: పోషిస్తామని హామీ ఇచ్చి ఆస్తి రాయించుకుని వదిలేస్తే, ఆ రిజిస్ట్రేషన్‌ను పూర్తిగా రద్దు చేసే అధికారం ట్రిబ్యునల్‌కు ఉంది.",
+      "ప్రభుత్వ ఆసుపత్రులలో ఉచిత వైద్యం మరియు వయోవృద్ధుల సంరక్షణ కేంద్రాలు పొందే హక్కు."
+    ],
+    "step_by_step_procedure": [
+      "Draft a simple application stating relationship with children/heirs, income situation, neglect, and monthly maintenance requested.",
+      "Submit the application to the Maintenance Tribunal (Office of the Sub-Divisional Magistrate / Revenue Divisional Officer).",
+      "The Tribunal issues notices to children/relatives to appear and first attempts conciliation through a Conciliation Officer.",
+      "If conciliation fails, the Tribunal passes a binding monthly maintenance order enforceable by law.",
+      "Non-compliance can result in issuance of a warrant for recovery and imprisonment up to one month."
+    ],
+    "step_by_step_procedure_te": [
+      "పిల్లలు ఆదరించడం లేదని మరియు జీవన భృతి అవసరమని తెలుపుతూ సాధారణ దరఖాస్తును తయారు చేయండి.",
+      "దరఖాస్తును స్థానిక ఆర్డీవో (RDO / సబ్ డివిజనల్ మేజిస్ట్రేట్) కార్యాలయంలోని ట్రిబ్యునల్‌కు సమర్పించండి.",
+      "ట్రిబ్యునల్ పిల్లలకు నోటీసులు జారీ చేసి సయోధ్య కుదిర్చేందుకు ప్రయత్నిస్తుంది.",
+      "సయోధ్య విఫలమైతే ప్రతి నెలా ఇంత మొత్తం చెల్లించాలని ఆర్డర్ జారీ చేస్తుంది.",
+      "ఆదేశాలను ఉల్లంఘిస్తే జైలు శిక్ష విధించే అధికారం ఉంటుంది."
+    ],
+    "helplines_and_remedies": [
+      "National Senior Citizen Helpline (Elder Line): 14567 (Toll-free across India)",
+      "Ministry of Social Justice and Empowerment: https://socialjustice.gov.in"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2026",
+    "source_name": "India Code, Ministry of Law and Justice, Government of India",
+    "last_verified_at": "2026-02-11"
+  },
+  {
+    "id": "citizen-charter-and-public-services",
+    "title": "Public Services Guarantee & Citizen Certificates Procedure",
+    "title_te": "ప్రజా సేవల హామీ చట్టం మరియు ధృవీకరణ పత్రాల జారీ విధానం",
+    "category": "Public Service Delivery & Procedures",
+    "applicable_act": "Right to Public Services Legislation / Meeseva & Citizen Service Center Acts",
+    "summary": "Establishes citizens' statutory right to obtain essential certificates (Income, Caste, Residence, Family Member) within fixed statutory timeframes.",
+    "summary_te": "కుల, ఆదాయ, నివాస ధృవీకరణ పత్రాలను ప్రభుత్వం నిర్దేశించిన గడువులోగా పొందే హక్కు మరియు ఆలస్యమైతే అధికారులపై ఫిర్యాదు చేసే విధానం.",
+    "citizen_rights": [
+      "Right to time-bound delivery of notified public services (e.g., Integrated Certificate / Caste Certificate within 30 days, Income Certificate within 7 to 15 days).",
+      "Right to an acknowledgment receipt with unique application number to track status 24x7 online.",
+      "Right to know specific written grounds if an application is rejected; oral or arbitrary rejection is prohibited.",
+      "Penalty provisions against erring designated officers who delay services without valid statutory cause.",
+      "Free access to digital digilocker integration for permanent paperless verification."
+    ],
+    "citizen_rights_te": [
+      "నిర్దిష్ట కాలపరిమితిలో ధృవీకరణ పత్రాలు (ఆదాయం 7 రోజుల్లో, కులం 30 రోజుల్లో) పొందే హక్కు.",
+      "దరఖాస్తు చేసిన వెంటనే ఆన్‌లైన్ ట్రాకింగ్ నంబర్‌తో రసీదు పొందే హక్కు.",
+      "దరఖాస్తు తిరస్కరిస్తే రాతపూర్వక కారణాలు తెలపాలి; కారణం లేకుండా తిరస్కరించరాదు.",
+      "అధికారులు నిర్లక్ష్యంగా ఆలస్యం చేస్తే జరిమానా విధించే నిబంధనలు ఉన్నాయి.",
+      "డిజిలాకర్ (DigiLocker) ద్వారా అధికారిక డిజిటల్ పత్రాలను ఎప్పుడైనా డౌన్‌లోడ్ చేసుకోవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "Visit local Grama/Ward Sachivalayam or MeeSeva center, or register on state service portal (services.india.gov.in / ap.meeseva.gov.in / tg.meeseva.gov.in).",
+      "Submit application with mandatory attachments: Aadhaar, Ration Card, School Leaving Certificate, and Land/Salary proof for income.",
+      "Collect acknowledgment slip bearing Application Number and expected completion date.",
+      "Track status online using application reference number.",
+      "Download digitally signed certificate from portal or DigiLocker upon approval."
+    ],
+    "step_by_step_procedure_te": [
+      "స్థానిక గ్రామ/వార్డు సచివాలయం లేదా మీసేవ కేంద్రానికి వెళ్లండి, లేదా ఆన్‌లైన్ పోర్టల్‌లో లాగిన్ అవ్వండి.",
+      "ఆధార్, రేషన్ కార్డు, సంబంధిత పత్రాలతో దరఖాస్తును సమర్పించండి.",
+      "దరఖాస్తు నంబర్ మరియు డెలివరీ తేదీతో కూడిన రసీదును తప్పనిసరిగా తీసుకోండి.",
+      "ఆన్‌లైన్‌లో అప్లికేషన్ స్టేటస్‌ను ట్రాక్ చేయండి.",
+      "ఆమోదం పొందిన తర్వాత డిజిటల్ సంతకం చేసిన సర్టిఫికెట్‌ను డౌన్‌లోడ్ చేసుకోండి."
+    ],
+    "helplines_and_remedies": [
+      "National Government Services Portal: https://services.india.gov.in",
+      "Citizen Call Center: 1800-425-4440 (State MeeSeva Helpline)",
+      "CPGRAMS Central Public Grievance Portal: https://pgportal.gov.in"
+    ],
+    "source_url": "https://services.india.gov.in/",
+    "source_name": "National Government Services Portal, Government of India",
+    "last_verified_at": "2026-02-15"
+  }
+]

@@ -1,0 +1,81 @@
+graph TB
+    subgraph Client ["Frontend Client (React + TypeScript + Vite)"]
+        UI["Apple-Inspired UI Shell"]
+        ChatUI["Citizen Chat View"]
+        SchemeUI["Scheme Recommendation View"]
+        LegalUI["Legal Rights View"]
+        DocUI["Document Summarizer"]
+        TransUI["Bilingual Translator"]
+        APIClient["Typed API Client (lib/api.ts)"]
+    end
+
+    subgraph BackendGateway ["FastAPI Gateway (Port 8000)"]
+        CORS["CORS & Security Middleware"]
+        Router["API v1 Master Router"]
+        Sanitizer["Credential Sanitizing Logger"]
+        Handler["Global Domain Exception Handler"]
+    end
+
+    subgraph ServiceLayer ["Modular Domain Services"]
+        ChatSvc["ChatService (chat_service.py)"]
+        SchemeSvc["SchemeService (scheme_service.py)"]
+        LegalSvc["LegalService (legal_service.py)"]
+        DocSvc["DocumentService (document_service.py)"]
+        TransSvc["TranslationService (translation_service.py)"]
+    end
+
+    subgraph OrchestrationLayer ["AI & Resilient Fallback Engine"]
+        Orchestrator["LLM Orchestrator (orchestrator.py)"]
+        CB["Circuit Breaker & Health Manager (provider_health.py)"]
+        GeminiProvider["Google Gemini Provider (google_provider.py)"]
+        SearchSvc["BM25 Retrieval Engine (retrieval/search.py)"]
+    end
+
+    subgraph DataLayer ["Verified Local Repository"]
+        Repo["KnowledgeRepository (knowledge_repository.py)"]
+        InvertedIndex["In-Memory Inverted Index"]
+        SchemesJSON[("schemes.json")]
+        LegalJSON[("legal_resources.json")]
+        SourceCatalog[("source_catalog.json")]
+    end
+
+    subgraph ExternalServices ["External Cloud AI"]
+        GeminiCloud["Google Gen AI (gemini-3.8-flash)"]
+    end
+
+    %% Client communication
+    UI --> APIClient
+    ChatUI --> APIClient
+    SchemeUI --> APIClient
+    LegalUI --> APIClient
+    DocUI --> APIClient
+    TransUI --> APIClient
+    APIClient -->|HTTP REST / JSON| CORS
+
+    %% Backend routing
+    CORS --> Router
+    Router --> ChatSvc
+    Router --> SchemeSvc
+    Router --> LegalSvc
+    Router --> DocSvc
+    Router --> TransSvc
+
+    %% Service to Orchestration
+    ChatSvc --> Orchestrator
+    DocSvc --> Orchestrator
+    TransSvc --> GeminiProvider
+
+    %% Orchestrator routing
+    Orchestrator --> CB
+    CB -->|Permitted| GeminiProvider
+    GeminiProvider -->|SDK API| GeminiCloud
+    Orchestrator -->|Fallback / Grounding| SearchSvc
+
+    %% Retrieval & Data
+    SchemeSvc --> Repo
+    LegalSvc --> Repo
+    SearchSvc --> InvertedIndex
+    InvertedIndex --> Repo
+    Repo --> SchemesJSON
+    Repo --> LegalJSON
+    Repo --> SourceCatalog
