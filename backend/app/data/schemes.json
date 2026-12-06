@@ -11,15 +11,31 @@
       "min_age": 18,
       "max_age": null,
       "gender": "all",
-      "states": ["All India"],
-      "occupations": ["Farmer", "Agricultural Landholder"],
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Farmer",
+        "Agricultural Landholder"
+      ],
       "max_annual_income": null,
-      "categories": ["All"]
+      "categories": [
+        "All"
+      ]
     },
     "benefits_summary": "₹6,000 annually credited directly into Aadhaar-seeded bank accounts in 3 installments (April-July, August-November, December-March).",
     "benefits_summary_te": "సంవత్సరానికి ₹6,000 మూడు విడతల్లో నేరుగా ఆధార్ అనుసంధాన బ్యాంక్ ఖాతాలో జమ చేయబడుతుంది.",
-    "documents_required": ["Aadhaar Card", "Land Ownership Documents (RoR/Patta Passbook)", "Aadhaar-seeded Bank Account", "Active Mobile Number"],
+    "documents_required": [
+      "Aadhaar Card",
+      "Land Ownership Documents (RoR/Patta Passbook)",
+      "Aadhaar-seeded Bank Account",
+      "Active Mobile Number"
+    ],
     "application_process": "Register online via PM-KISAN Portal (pmkisan.gov.in) under 'Farmers Corner' or visit local Common Service Centre (CSC) / Village Agriculture Assistant.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://pmkisan.gov.in/",
     "source_name": "PM-KISAN Official Portal, Government of India",
     "last_verified_at": "2026-01-15"
@@ -36,15 +52,35 @@
       "min_age": 0,
       "max_age": 120,
       "gender": "all",
-      "states": ["All India"],
-      "occupations": ["Low-income Households", "Informal Worker", "Daily Wage Earner", "Artisan"],
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Low-income Households",
+        "Informal Worker",
+        "Daily Wage Earner",
+        "Artisan"
+      ],
       "max_annual_income": 300000,
-      "categories": ["SECC 2011 Identified Families", "BPL", "EWS", "Senior Citizen 70+"]
+      "categories": [
+        "SECC 2011 Identified Families",
+        "BPL",
+        "EWS",
+        "Senior Citizen 70+"
+      ]
     },
     "benefits_summary": "Cashless treatment covering over 1,900 medical procedures across all empanelled public and private hospitals across India.",
     "benefits_summary_te": "భారతదేశం అంతటా ఎంపానెల్ చేయబడిన ప్రభుత్వ మరియు ప్రైవేట్ ఆసుపత్రులలో 1,900 కి పైగా చికిత్సలకు ₹5 లక్షల వరకు నగదు రహిత చికిత్స.",
-    "documents_required": ["Aadhaar Card", "Ration Card / Food Security Card", "Active Mobile Number"],
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card / Food Security Card",
+      "Active Mobile Number"
+    ],
     "application_process": "Verify eligibility on beneficiary.nha.gov.in or visit any empanelled hospital 'Ayushman Mitra' desk with Aadhaar and Ration Card to generate Ayushman Card.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://nha.gov.in/PM-JAY",
     "source_name": "National Health Authority, Government of India",
     "last_verified_at": "2026-02-10"
@@ -61,15 +97,29 @@
       "min_age": 0,
       "max_age": 10,
       "gender": "female",
-      "states": ["All India"],
-      "occupations": ["Girl Child"],
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Girl Child"
+      ],
       "max_annual_income": null,
-      "categories": ["All"]
+      "categories": [
+        "All"
+      ]
     },
     "benefits_summary": "Competitive government-fixed interest rate (compounded annually), Section 80C income tax deduction, and completely tax-exempt maturity proceeds.",
     "benefits_summary_te": "ఏటా చక్రవడ్డీ రూపంలో అధిక రాబడి, సెక్షన్ 80C క్రింద పన్ను మినహాయింపు మరియు మెచ్యూరిటీపై పూర్తి పన్ను రహిత ప్రయోజనం.",
-    "documents_required": ["Birth Certificate of Girl Child", "Identity & Address Proof of Parent/Guardian (Aadhaar/PAN)", "Passport Photograph of Guardian"],
+    "documents_required": [
+      "Birth Certificate of Girl Child",
+      "Identity & Address Proof of Parent/Guardian (Aadhaar/PAN)",
+      "Passport Photograph of Guardian"
+    ],
     "application_process": "Open an account at any authorized public/private commercial bank branch or Post Office by submitting SSY Form-1 with required KYC.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://www.indiapost.gov.in/Financial/Pages/Content/SSY.aspx",
     "source_name": "Department of Posts & Ministry of Finance, Government of India",
     "last_verified_at": "2026-01-20"
@@ -86,15 +136,35 @@
       "min_age": 18,
       "max_age": 65,
       "gender": "all",
-      "states": ["All India"],
-      "occupations": ["Micro Entrepreneur", "Shopkeeper", "Artisan", "Small Manufacturer", "Self Employed"],
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Micro Entrepreneur",
+        "Shopkeeper",
+        "Artisan",
+        "Small Manufacturer",
+        "Self Employed"
+      ],
       "max_annual_income": null,
-      "categories": ["All"]
+      "categories": [
+        "All"
+      ]
     },
     "benefits_summary": "Collateral-free loans categorized into: Shishu (up to ₹50,000), Kishore (₹50,001 to ₹5 Lakh), Tarun (₹5 Lakh to ₹10 Lakh), and Tarun Plus (up to ₹20 Lakh).",
     "benefits_summary_te": "షిషు (₹50,000 వరకు), కిషోర్ (₹5 లక్షల వరకు), తరుణ్ (₹10 లక్షల వరకు), తరుణ్ ప్లస్ (₹20 లక్షల వరకు) పూచీకత్తు లేని వ్యాపార రుణాలు.",
-    "documents_required": ["Aadhaar / Voter ID", "Business Address Proof", "PAN Card", "Quotation / Project Plan for Machinery or Working Capital", "6 Months Bank Statement"],
+    "documents_required": [
+      "Aadhaar / Voter ID",
+      "Business Address Proof",
+      "PAN Card",
+      "Quotation / Project Plan for Machinery or Working Capital",
+      "6 Months Bank Statement"
+    ],
     "application_process": "Apply via the Udyamimitra portal (udyamimitra.in) or submit the MUDRA application form directly to any scheduled commercial bank, RRB, or MFI.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://www.mudra.org.in/",
     "source_name": "Micro Units Development & Refinance Agency (MUDRA), Govt of India",
     "last_verified_at": "2026-02-01"
@@ -111,15 +181,32 @@
       "min_age": 18,
       "max_age": 70,
       "gender": "all",
-      "states": ["All India"],
-      "occupations": ["Street Vendor", "Hawker", "Thela Owner", "Artisan"],
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Street Vendor",
+        "Hawker",
+        "Thela Owner",
+        "Artisan"
+      ],
       "max_annual_income": null,
-      "categories": ["Urban Street Vendors"]
+      "categories": [
+        "Urban Street Vendors"
+      ]
     },
     "benefits_summary": "1st tranche loan ₹10,000; upon timely repayment, 2nd tranche ₹20,000, 3rd tranche ₹50,000 with 7% per annum interest subsidy and digital cashback up to ₹1,200/year.",
     "benefits_summary_te": "మొదటి విడత ₹10,000, రెండవ విడత ₹20,000, మూడవ విడత ₹50,000 రుణం. సకాలంలో చెల్లిస్తే 7% వడ్డీ రాయితీ మరియు నెలకు డిజిటల్ క్యాష్‌బ్యాక్.",
-    "documents_required": ["Aadhaar Card", "Vending Certificate (CoV) / Identity Card issued by ULB/Town Vending Committee", "Bank Account Details"],
+    "documents_required": [
+      "Aadhaar Card",
+      "Vending Certificate (CoV) / Identity Card issued by ULB/Town Vending Committee",
+      "Bank Account Details"
+    ],
     "application_process": "Apply online at pmsvanidhi.mohua.gov.in or approach local Ward / ULB office or nearby CSC center.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://pmsvanidhi.mohua.gov.in/",
     "source_name": "Ministry of Housing and Urban Affairs, Government of India",
     "last_verified_at": "2026-01-28"
@@ -136,15 +223,37 @@
       "min_age": 18,
       "max_age": null,
       "gender": "all",
-      "states": ["Andhra Pradesh", "Telangana"],
-      "occupations": ["Farmer", "Tenant Farmer", "Cultivator"],
+      "states": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "occupations": [
+        "Farmer",
+        "Tenant Farmer",
+        "Cultivator"
+      ],
       "max_annual_income": null,
-      "categories": ["All Farmers", "SC", "ST", "BC", "Minority Tenant Farmers"]
+      "categories": [
+        "All Farmers",
+        "SC",
+        "ST",
+        "BC",
+        "Minority Tenant Farmers"
+      ]
     },
     "benefits_summary": "Seasonal financial assistance (₹13,500 to ₹15,000 per family per year in designated tranches for Kharif and Rabi seasons including PM-KISAN component).",
     "benefits_summary_te": "ఖరీఫ్, రబీ సీజన్ల కోసం సంవత్సరానికి ₹13,500 నుండి ₹15,000 వరకు పెట్టుబడి సాయం నేరుగా బ్యాంక్ ఖాతాలో జమ.",
-    "documents_required": ["Pattadar Passbook / 1B Namuna", "CCRC (Crop Cultivator Rights Card for tenant farmers)", "Aadhaar Card", "Bank Passbook"],
+    "documents_required": [
+      "Pattadar Passbook / 1B Namuna",
+      "CCRC (Crop Cultivator Rights Card for tenant farmers)",
+      "Aadhaar Card",
+      "Bank Passbook"
+    ],
     "application_process": "Apply through Rythu Bharosa Kendram (RBK) / Rythu Vedika or contact Village Agriculture Assistant / Panchayat Secretary.",
+    "government_level": "State Government (AP & Telangana)",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://services.india.gov.in/",
     "source_name": "National Government Services Portal / AP & TG Agriculture Portals",
     "last_verified_at": "2026-02-05"
@@ -161,15 +270,37 @@
       "min_age": 18,
       "max_age": null,
       "gender": "all",
-      "states": ["All India"],
-      "occupations": ["Low-income", "Homeless", "Agricultural Laborer", "Artisan"],
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Low-income",
+        "Homeless",
+        "Agricultural Laborer",
+        "Artisan"
+      ],
       "max_annual_income": 300000,
-      "categories": ["EWS", "LIG", "BPL", "Kutcha House Residents"]
+      "categories": [
+        "EWS",
+        "LIG",
+        "BPL",
+        "Kutcha House Residents"
+      ]
     },
     "benefits_summary": "₹1.20 Lakh to ₹1.30 Lakh direct grant in plain/hilly areas (Gramin) or interest subsidy up to ₹2.67 Lakh on home loans under Credit Linked Subsidy Scheme (Urban).",
     "benefits_summary_te": "గ్రామీణ ప్రాంతాల్లో ₹1.20 నుండి ₹1.30 లక్షల ప్రత్యక్ష సహాయం మరియు పట్టణ ప్రాంతాల్లో గృహ రుణ వడ్డీపై రాయితీ.",
-    "documents_required": ["Aadhaar Card", "Income Certificate", "Caste Certificate (if applicable)", "Land ownership or allotment proof", "Bank Account Details"],
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Caste Certificate (if applicable)",
+      "Land ownership or allotment proof",
+      "Bank Account Details"
+    ],
     "application_process": "PMAY-G: Identified through Gram Sabha based on SECC data. PMAY-U: Apply online on pmaymis.gov.in or through Common Service Centres (CSC).",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://pmaymis.gov.in/",
     "source_name": "PMAY Urban & Rural Portals, Government of India",
     "last_verified_at": "2026-01-18"
@@ -186,17 +317,1419 @@
       "min_age": 60,
       "max_age": 120,
       "gender": "all",
-      "states": ["All India"],
-      "occupations": ["Senior Citizen", "Retired Informal Worker", "Destitute"],
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Senior Citizen",
+        "Retired Informal Worker",
+        "Destitute"
+      ],
       "max_annual_income": 100000,
-      "categories": ["BPL", "Destitute Elderly"]
+      "categories": [
+        "BPL",
+        "Destitute Elderly"
+      ]
     },
     "benefits_summary": "Monthly pension (Central share complemented by state contribution, providing ₹1,000 to ₹3,000 monthly depending on state government top-up).",
     "benefits_summary_te": "వృద్ధులకు ప్రతి నెలా ప్రభుత్వ పింఛను (కేంద్ర మరియు రాష్ట్ర ప్రభుత్వాల నిధుల కలయికతో నేరుగా పంపిణీ).",
-    "documents_required": ["Aadhaar Card", "Age Proof (Birth Certificate / Voter ID / Aadhaar)", "BPL Ration Card", "Bank Account Passbook"],
+    "documents_required": [
+      "Aadhaar Card",
+      "Age Proof (Birth Certificate / Voter ID / Aadhaar)",
+      "BPL Ration Card",
+      "Bank Account Passbook"
+    ],
     "application_process": "Submit application to the local Gram Panchayat Secretary, Block Development Officer (BDO), or Municipal Ward Office / Sachivalayam.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [],
     "source_url": "https://nsap.nic.in/",
     "source_name": "National Social Assistance Programme Portal, Govt of India",
     "last_verified_at": "2026-02-12"
+  },
+  {
+    "id": "pm-ujjwala-yojana",
+    "title": "Pradhan Mantri Ujjwala Yojana (PMUY 2.0)",
+    "title_te": "ప్రధాన మంత్రి ఉజ్వల యోజన (PMUY 2.0)",
+    "ministry": "Ministry of Petroleum and Natural Gas",
+    "category": "Energy & Clean Fuel",
+    "short_description": "Provides deposit-free LPG cooking gas connections with first refill and stove support to adult women from economically weaker households.",
+    "short_description_te": "పేద కుటుంబాలకు చెందిన వయోజన మహిళలకు డిపాజిట్ లేకుండా ఉచిత LPG గ్యాస్ కనెక్షన్, మొదటి సిలిండర్ రీఫిల్ మరియు స్టవ్ అందించే పథకం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "female",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Homemaker",
+        "Low-income",
+        "Agricultural Laborer",
+        "Migrant Household"
+      ],
+      "max_annual_income": 200000,
+      "categories": [
+        "SECC 2011",
+        "SC",
+        "ST",
+        "PMAY-G",
+        "AAY",
+        "EWS"
+      ]
+    },
+    "benefits_summary": "₹1,600 financial assistance per connection (14.2 kg cylinder deposit, pressure regulator, Suraksha hose, DGCC book), plus free first LPG refill and hotplate stove under Ujjwala 2.0.",
+    "benefits_summary_te": "ఒక్కో కనెక్షన్‌కు ₹1,600 ప్రభుత్వ సాయం (సిలిండర్ డిపాజిట్, రెగ్యులేటర్, పైపు) తో పాటు ఉజ్వల 2.0 క్రింద మొదటి రీఫిల్ మరియు గ్యాస్ స్టవ్ ఉచితంగా అందుతాయి.",
+    "documents_required": [
+      "Aadhaar Card (e-KYC)",
+      "Ration Card / Family Composition Proof or Self-Declaration for Migrants",
+      "Bank Account Passbook & IFSC",
+      "Passport Photo"
+    ],
+    "application_process": "Apply online through pmuy.gov.in choosing Indane, Bharatgas, or HP Gas, or visit the nearest LPG distributor with Aadhaar and bank details.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Only one PMUY connection per household; applicant must be an adult woman.",
+      "No pre-existing LPG connection should exist in the same household."
+    ],
+    "important_conditions_te": [
+      "కుటుంబంలో ఒకరికి మాత్రమే కనెక్షన్ ఇస్తారు; దరఖాస్తుదారు వయోజన మహిళ అయి ఉండాలి.",
+      "కుటుంబంలో ఇంతకుముందు వేరే LPG గ్యాస్ కనెక్షన్ ఉండకూడదు."
+    ],
+    "keywords": [
+      "lpg",
+      "gas cylinder",
+      "ujjwala",
+      "cooking gas",
+      "stoves",
+      "మహిళలు",
+      "గ్యాస్"
+    ],
+    "source_url": "https://pmuy.gov.in/",
+    "source_name": "Pradhan Mantri Ujjwala Yojana Official Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-jan-dhan-yojana",
+    "title": "Pradhan Mantri Jan-Dhan Yojana (PMJDY)",
+    "title_te": "ప్రధాన మంత్రి జన్ ధన్ యోజన (PMJDY)",
+    "ministry": "Ministry of Finance (Department of Financial Services)",
+    "category": "Banking & Financial Inclusion",
+    "short_description": "Zero-balance Basic Savings Bank Deposit (BSBD) account offering RuPay debit card, accidental insurance cover, overdraft facility, and direct DBT routing.",
+    "short_description_te": "కనీస బ్యాలెన్స్ అవసరం లేకుండా జీరో బ్యాలెన్స్ బ్యాంక్ ఖాతా, రూపే డెబిట్ కార్డ్, ₹2 లక్షల ప్రమాద బీమా మరియు ₹10,000 ఓవర్‌డ్రాఫ్ట్ సదుపాయం కల్పించే పథకం.",
+    "eligibility": {
+      "min_age": 10,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "All Citizens",
+        "Informal Worker",
+        "Farmer",
+        "Student",
+        "Homemaker"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "Zero minimum balance account, interest on deposits, RuPay Debit Card with ₹2 Lakh accidental insurance cover, and overdraft up to ₹10,000 after 6 months of satisfactory operation.",
+    "benefits_summary_te": "కనీస నిల్వ అవసరం లేని ఖాతా, రూపే కార్డుపై ₹2 లక్షల ప్రమాద బీమా, 6 నెలల ఖాతా నిర్వహణ తర్వాత ₹10,000 వరకు ఓవర్‌డ్రాఫ్ట్ సదుపాయం.",
+    "documents_required": [
+      "Aadhaar Card (Officially Valid Document)",
+      "PAN Card or Form 60",
+      "Passport-size Photograph",
+      "Active Mobile Number"
+    ],
+    "application_process": "Visit any public or private sector bank branch or Bank Mitra (Business Correspondent) outlet with Aadhaar and request a PMJDY Basic Savings Account.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Rupay accident cover claim requires at least one successful Rupay transaction within 90 days prior to the accident.",
+      "Minors above age 10 can open and operate accounts independently."
+    ],
+    "important_conditions_te": [
+      "రూపే బీమా వర్తించాలంటే ప్రమాదానికి ముందు 90 రోజుల్లోపు కనీసం ఒక రూపే కార్డు లావాదేవీ జరిగి ఉండాలి."
+    ],
+    "keywords": [
+      "bank account",
+      "zero balance",
+      "jan dhan",
+      "pmjdy",
+      "rupay",
+      "overdraft",
+      "dbt",
+      "బ్యాంక్ ఖాతా"
+    ],
+    "source_url": "https://pmjdy.gov.in/",
+    "source_name": "Department of Financial Services, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-vishwakarma",
+    "title": "PM Vishwakarma Scheme for Traditional Artisans",
+    "title_te": "పీఎం విశ్వకర్మ పథకం (సంప్రదాయ హస్తకళాకారులు)",
+    "ministry": "Ministry of Micro, Small and Medium Enterprises (MSME)",
+    "category": "Skill Development & Artisans",
+    "short_description": "End-to-end support for artisans and craftspeople in 18 traditional trades including recognition certificate, skill training stipend, ₹15,000 toolkit e-voucher, and collateral-free loans.",
+    "short_description_te": "వడ్రంగి, కమ్మరి, కుమ్మరి, దర్జీ, బంగారు పని వంటి 18 సంప్రదాయ వృత్తి కళాకారులకు గుర్తింపు కార్డు, శిక్షణ స్టైపెండ్, ₹15,000 టూల్‌కిట్ సాయం మరియు ₹3 లక్షల వరకు రుణం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Artisan",
+        "Carpenter",
+        "Tailor",
+        "Potter",
+        "Blacksmith",
+        "Goldsmith",
+        "Mason",
+        "Cobbler",
+        "Barber",
+        "Self Employed"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "PM Vishwakarma Certificate & ID, ₹500/day training stipend, ₹15,000 toolkit grant, and collateral-free loans up to ₹3 Lakh (₹1L 1st tranche + ₹2L 2nd tranche) at 5% concessional interest.",
+    "benefits_summary_te": "రోజుకు ₹500 శిక్షణ భృతి, ₹15,000 టూల్‌కిట్ వోచర్, 5% వడ్డీతో ₹1 లక్ష (మొదటి విడత) మరియు ₹2 లక్షల (రెండవ విడత) పూచీకత్తు లేని రుణాలు.",
+    "documents_required": [
+      "Aadhaar Card",
+      "Active Mobile Number",
+      "Bank Account Details",
+      "Ration Card (Family Verification)"
+    ],
+    "application_process": "Register via nearest Common Service Centre (CSC) with biometric Aadhaar verification on pmvishwakarma.gov.in, followed by Gram Panchayat/ULB and District Committee verification.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Only one member per family (husband, wife, unmarried children) can register.",
+      "Government employees and their immediate family members are ineligible."
+    ],
+    "important_conditions_te": [
+      "ఒక కుటుంబంలో ఒక్కరికి మాత్రమే అవకాశం ఉంటుంది.",
+      "ప్రభుత్వ ఉద్యోగులు మరియు వారి కుటుంబ సభ్యులు అనర్హులు."
+    ],
+    "keywords": [
+      "vishwakarma",
+      "artisan",
+      "carpenter",
+      "tailor",
+      "potter",
+      "toolkit",
+      "handicraft",
+      "కళాకారులు"
+    ],
+    "source_url": "https://pmvishwakarma.gov.in/",
+    "source_name": "PM Vishwakarma Portal, Ministry of MSME",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-fasal-bima",
+    "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "title_te": "ప్రధాన మంత్రి ఫసల్ బీమా యోజన (PMFBY - పంటల బీమా)",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "category": "Agriculture & Rural Support",
+    "short_description": "Comprehensive crop insurance protecting farmers against natural calamities, unseasonal rains, hailstorms, pests, and post-harvest crop losses at minimal fixed premiums.",
+    "short_description_te": "ప్రకృతి వైపరీత్యాలు, అకాల వర్షాలు, కరువు మరియు చీడపీడల వల్ల కలిగే పంట నష్టం నుండి రైతులకు ఆర్థిక రక్షణ కల్పించే పంట బీమా పథకం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Farmer",
+        "Tenant Farmer",
+        "Sharecropper"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "Farmer premium capped at just 2% for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops; remaining actuarial premium subsidized jointly by Central and State Governments.",
+    "benefits_summary_te": "ఖరీఫ్ పంటలకు 2%, రబీ పంటలకు 1.5%, వాణిజ్య పంటలకు 5% మాత్రమే రైతు ప్రీమియం చెల్లించి పూర్తి పంట బీమా పొందవచ్చు.",
+    "documents_required": [
+      "Land Ownership Record (RoR / Pattadar Passbook)",
+      "Tenant Sowing Certificate (where applicable)",
+      "Aadhaar Card",
+      "Bank Account Passbook"
+    ],
+    "application_process": "Enroll via pmfby.gov.in, nearest bank/cooperative society, or CSC before the seasonal cut-off date; report crop loss within 72 hours via Krishi Rakshak helpline 14447 or Crop Insurance App.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Localized calamity/post-harvest loss must be intimated within 72 hours.",
+      "Enrollment is optional for loanee farmers too."
+    ],
+    "important_conditions_te": [
+      "పంట నష్టం జరిగిన 72 గంటల్లోపు 14447 హెల్ప్‌లైన్ లేదా యాప్ ద్వారా సమాచారం అందించాలి."
+    ],
+    "keywords": [
+      "crop insurance",
+      "pmfby",
+      "fasal bima",
+      "panta bima",
+      "drought",
+      "flood",
+      "పంట బీమా"
+    ],
+    "source_url": "https://pmfby.gov.in/",
+    "source_name": "PMFBY Official Portal, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "kisan-credit-card",
+    "title": "Kisan Credit Card (KCC) & Modified Interest Subvention Scheme",
+    "title_te": "కిసాన్ క్రెడిట్ కార్డ్ (KCC) పంట రుణ పథకం",
+    "ministry": "Ministry of Agriculture and Farmers Welfare / NABARD",
+    "category": "Agriculture & Rural Support",
+    "short_description": "Timely short-term working capital credit for agriculture, animal husbandry, dairy, and fisheries farmers at an effective 4% annual interest rate upon prompt repayment.",
+    "short_description_te": "వ్యవసాయం, పాడి పరిశ్రమ మరియు మత్స్య రంగ రైతులకు సకాలంలో వడ్డీ రాయితీతో కేవలం 4% వడ్డీకే స్వల్పకాలిక పంట మరియు సాగు రుణాలు అందించే కార్డు.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 75,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Farmer",
+        "Tenant Farmer",
+        "Dairy Farmer",
+        "Fisherman"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "Collateral-free credit up to ₹1.60 Lakh (₹3L via tie-up); prompt repayers receive 3% prompt repayment incentive lowering effective interest rate to 4% p.a. up to ₹3 Lakh.",
+    "benefits_summary_te": "₹1.60 లక్షల వరకు పూచీకత్తు లేని రుణం; ₹3 లక్షల లోపు సకాలంలో చెల్లించే రైతులకు కేవలం 4% నికర వడ్డీ మాత్రమే వర్తిస్తుంది.",
+    "documents_required": [
+      "Aadhaar Card",
+      "Land Records / Lease Agreement",
+      "Filled KCC Application Form",
+      "Passport Photographs"
+    ],
+    "application_process": "Apply at any rural bank, cooperative bank, commercial bank, or through PM-KISAN / CSC portals using land and Aadhaar details.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "4% effective rate applies only on timely repayment within 1 year up to ₹3 Lakh credit limit."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "kcc",
+      "kisan credit card",
+      "crop loan",
+      "4 percent interest",
+      "పంట రుణం"
+    ],
+    "source_url": "https://www.myscheme.gov.in/schemes/kcc",
+    "source_name": "myScheme / Department of Agriculture & Farmers Welfare",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-surya-ghar",
+    "title": "PM Surya Ghar: Muft Bijli Yojana (Rooftop Solar)",
+    "title_te": "పీఎం సూర్య ఘర్: ముఫ్త్ బిజ్లీ యోజన (రూఫ్‌టాప్ సోలార్)",
+    "ministry": "Ministry of New and Renewable Energy (MNRE)",
+    "category": "Energy & Clean Fuel",
+    "short_description": "Central capital subsidy up to ₹78,000 for residential rooftop solar installations enabling up to 300 units of free electricity per month.",
+    "short_description_te": "ఇళ్ల పైకప్పుపై సోలార్ ప్యానెల్స్ ఏర్పాటు చేసుకోవడానికి ₹78,000 వరకు సబ్సిడీ మరియు నెలకు 300 యూనిట్ల వరకు ఉచిత విద్యుత్ పొందే పథకం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Homeowner",
+        "All Citizens"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "Central subsidy: ₹30,000/kW up to 2 kW and ₹18,000 for the 3rd kW (capped at ₹78,000 for 3 kW and above), credited directly to bank account post-commissioning.",
+    "benefits_summary_te": "1 kW కు ₹30,000, 2 kW కు ₹60,000 మరియు 3 kW లేదా అంతకంటే ఎక్కువకు గరిష్టంగా ₹78,000 సబ్సిడీ నేరుగా బ్యాంకు ఖాతాలో జమ అవుతుంది.",
+    "documents_required": [
+      "Electricity Consumer Number & Latest Bill",
+      "Residential Ownership Proof",
+      "Aadhaar & Bank Account Details for DBT"
+    ],
+    "application_process": "Register on pmsuryaghar.gov.in, obtain DISCOM technical feasibility approval, install via registered vendor, and submit net-metering commissioning details for subsidy.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Household must own roof space and possess an active residential DISCOM meter.",
+      "Must not have claimed an earlier central rooftop solar subsidy."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "solar",
+      "rooftop solar",
+      "surya ghar",
+      "free electricity",
+      "300 units",
+      "సోలార్"
+    ],
+    "source_url": "https://pmsuryaghar.gov.in/",
+    "source_name": "PM Surya Ghar National Portal, MNRE",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "nsp-scholarships",
+    "title": "National Scholarship Portal (NSP) — Central & PM-USP Scholarships",
+    "title_te": "నేషనల్ స్కాలర్‌షిప్ పోర్టల్ (NSP) — కేంద్ర ప్రభుత్వ విద్యార్థి ఉపకార వేతనాలు",
+    "ministry": "Ministry of Education & MeitY",
+    "category": "Education & Scholarships",
+    "short_description": "Single digital gateway for Pre-Matric, Post-Matric, Merit-cum-Means, Top Class SC/ST, and PM-USP Central Sector Scheme of Scholarships for College and University Students.",
+    "short_description_te": "పాఠశాల, కళాశాల మరియు విశ్వవిద్యాలయ విద్యార్థుల కోసం ప్రీ-మెట్రిక్, పోస్ట్-మెట్రిక్, PM-USP మరియు వివిధ కేంద్ర స్కాలర్‌షిప్‌లకు ఒకే ఆన్‌లైన్ వేదిక.",
+    "eligibility": {
+      "min_age": 6,
+      "max_age": 35,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Student"
+      ],
+      "max_annual_income": 450000,
+      "categories": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "Minority",
+        "EWS",
+        "Divyang"
+      ]
+    },
+    "benefits_summary": "PM-USP Central Sector Scholarship grants ₹12,000/year during first 3 years of graduation and ₹20,000/year at PG/4th-5th year level via Aadhaar-seeded DBT (other schemes vary by category).",
+    "benefits_summary_te": "PM-USP కళాశాల స్కాలర్‌షిప్ ద్వారా డిగ్రీలో ఏటా ₹12,000 మరియు పీజీ స్థాయిలో ఏటా ₹20,000 నేరుగా విద్యార్థి ఖాతాలో జమ అవుతాయి.",
+    "documents_required": [
+      "One-Time Registration (OTR) ID on NSP",
+      "Aadhaar Card",
+      "Previous Year Marksheet / Bonafide Certificate",
+      "Income & Caste Certificates",
+      "Aadhaar-seeded Bank Account"
+    ],
+    "application_process": "Complete One-Time Registration (OTR) with face authentication on scholarships.gov.in, choose eligible scheme, submit form, and verify through your school/college Nodal Officer.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "NSP One-Time Registration (OTR) and NPCI Aadhaar-seeded bank account are mandatory.",
+      "PM-USP CSSS generally requires Class 12 score above 80th percentile and family income ≤ ₹4.5 Lakh."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "scholarship",
+      "student",
+      "nsp",
+      "otr",
+      "pm-usp",
+      "college",
+      "tuition",
+      "స్కాలర్‌షిప్",
+      "విద్యార్థి"
+    ],
+    "source_url": "https://scholarships.gov.in/",
+    "source_name": "National Scholarship Portal, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "nmmss-scholarship",
+    "title": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+    "title_te": "నేషనల్ మీన్స్ కమ్ మెరిట్ స్కాలర్‌షిప్ పథకం (NMMSS)",
+    "ministry": "Department of School Education & Literacy, Ministry of Education",
+    "category": "Education & Scholarships",
+    "short_description": "Awards ₹12,000 per year from Class 9 to Class 12 to meritorious students from economically weaker families studying in government/aided schools to arrest dropouts.",
+    "short_description_te": "ప్రభుత్వ మరియు ఎయిడెడ్ పాఠశాలల్లో చదివే పేద ప్రతిభావంతులైన విద్యార్థులకు 9వ తరగతి నుండి 12వ తరగతి వరకు ఏటా ₹12,000 ఉపకార వేతనం.",
+    "eligibility": {
+      "min_age": 12,
+      "max_age": 19,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Student",
+        "School Student"
+      ],
+      "max_annual_income": 350000,
+      "categories": [
+        "All",
+        "EWS"
+      ]
+    },
+    "benefits_summary": "₹12,000 per annum (₹1,000/month) scholarship for 4 years (Classes IX to XII) transferred directly through NSP.",
+    "benefits_summary_te": "9 నుండి 12వ తరగతి వరకు నాలుగేళ్ల పాటు నెలకు ₹1,000 (ఏటా ₹12,000) విద్యార్థి ఖాతాలో జమ అవుతుంది.",
+    "documents_required": [
+      "Aadhaar Card",
+      "Parental Annual Income Certificate (≤ ₹3.5 Lakh)",
+      "Class 7/8 Marksheet (min 55% or 50% for SC/ST)",
+      "Bonafide School Certificate"
+    ],
+    "application_process": "Qualify in the State-level NMMS examination in Class 8, then submit fresh/renewal application annually on scholarships.gov.in.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Parental income from all sources must not exceed ₹3,50,000 per annum.",
+      "Not applicable to Kendriya Vidyalaya, Jawahar Navodaya Vidyalaya, or residential private school students."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "nmmss",
+      "nmms",
+      "school scholarship",
+      "class 8",
+      "class 9",
+      "student",
+      "స్కాలర్‌షిప్"
+    ],
+    "source_url": "https://scholarships.gov.in/",
+    "source_name": "Ministry of Education / NSP, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-matru-vandana",
+    "title": "Pradhan Mantri Matru Vandana Yojana (PMMVY 2.0)",
+    "title_te": "ప్రధాన మంత్రి మాతృ వందన యోజన (PMMVY)",
+    "ministry": "Ministry of Women and Child Development",
+    "category": "Women & Child Development",
+    "short_description": "Conditional cash maternity benefit providing partial wage compensation and nutrition support to pregnant and lactating mothers for their first child (and second child if a girl).",
+    "short_description_te": "గర్భిణీ మరియు బాలింతలకు పౌష్టికాహారం, ఆరోగ్య సంరక్షణ కోసం మొదటి బిడ్డకు ₹5,000 మరియు రెండవ సంతానం ఆడపిల్ల అయితే ₹6,000 అందించే పథకం.",
+    "eligibility": {
+      "min_age": 19,
+      "max_age": 50,
+      "gender": "female",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Pregnant Woman",
+        "Lactating Mother",
+        "Homemaker",
+        "Informal Worker"
+      ],
+      "max_annual_income": 800000,
+      "categories": [
+        "All Eligible Social/Income Categories"
+      ]
+    },
+    "benefits_summary": "₹5,000 in 2 installments for the first living child (registration/ANC + childbirth & vaccination) and ₹6,000 in a single installment after birth if the second child is a girl.",
+    "benefits_summary_te": "మొదటి బిడ్డకు ₹5,000 (రెండు విడతల్లో) మరియు రెండవ సంతానం ఆడపిల్ల పుడితే ఒకేసారి ₹6,000 బ్యాంకు ఖాతాలో జమ అవుతాయి.",
+    "documents_required": [
+      "Mother's Aadhaar Card",
+      "MCP (Mother & Child Protection) Card",
+      "Aadhaar-seeded Bank/Post Office Account",
+      "Eligibility Proof (Income/Ration/SC/ST/BPL/MGNREGA)"
+    ],
+    "application_process": "Register through nearest Anganwadi Centre / ASHA worker or online Citizen Login on pmmvy.wcd.gov.in within stipulated pregnancy timelines.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Regular government/PSU employees receiving paid maternity leave are excluded."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "pmmvy",
+      "maternity",
+      "pregnant",
+      "women",
+      "mother",
+      "anganwadi",
+      "గర్భిణీ"
+    ],
+    "source_url": "https://pmmvy.wcd.gov.in/",
+    "source_name": "Ministry of Women & Child Development, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "lakhpati-didi-nrlm",
+    "title": "DAY-NRLM & Lakhpati Didi Women SHG Livelihood Programme",
+    "title_te": "లఖ్‌పతి దీదీ & మహిళా స్వయం సహాయక సంఘాల జీవనోపాధి పథకం",
+    "ministry": "Ministry of Rural Development",
+    "category": "Women & Child Development",
+    "short_description": "Empowers rural women Self-Help Group (SHG) members with revolving funds, interest-subsidized bank linkage loans, and micro-enterprise skilling to reach ₹1 Lakh+ annual household income.",
+    "short_description_te": "గ్రామీణ మహిళా స్వయం సహాయక సంఘాలకు (SHGs / డ్వాక్రా) రివాల్వింగ్ ఫండ్, తక్కువ వడ్డీ బ్యాంక్ రుణాలు మరియు వ్యాపార శిక్షణ ద్వారా స్థిరమైన ఆదాయం కల్పించే కార్యక్రమం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 65,
+      "gender": "female",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "SHG Member",
+        "Self Employed",
+        "Rural Entrepreneur",
+        "Artisan"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "Rural SHG Women"
+      ]
+    },
+    "benefits_summary": "Revolving Fund support (₹20,000–₹30,000/SHG), Community Investment Fund, interest subvention on SHG bank loans, skill training, and Drone Didi / micro-enterprise market linkage.",
+    "benefits_summary_te": "SHG సంఘాలకు రివాల్వింగ్ ఫండ్, వడ్డీ రాయితీతో బ్యాంకు రుణాలు, మరియు వ్యవసాయ/వ్యాపార నైపుణ్య శిక్షణ అందుతాయి.",
+    "documents_required": [
+      "Aadhaar Card",
+      "SHG Group Membership & Meeting Resolution",
+      "SHG Bank Passbook",
+      "Livelihood Micro-Plan"
+    ],
+    "application_process": "Join a recognized Village Organization / Self-Help Group (SERP in Telangana / SRLM in other states) and submit your micro-enterprise credit plan.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Applicant must be an active member of a registered DAY-NRLM / SERP Self-Help Group."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "lakhpati didi",
+      "shg",
+      "dwakra",
+      "women loan",
+      "nrlm",
+      "మహిళా సంఘాలు"
+    ],
+    "source_url": "https://aajeevika.gov.in/",
+    "source_name": "Deendayal Antyodaya Yojana - NRLM, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "stand-up-india",
+    "title": "Stand-Up India Scheme (SC/ST & Women Entrepreneurs)",
+    "title_te": "స్టాండ్-అప్ ఇండియా పథకం (మహిళలు & SC/ST పారిశ్రామికవేత్తలు)",
+    "ministry": "Ministry of Finance (SIDBI / DFS)",
+    "category": "Microenterprise & Business",
+    "short_description": "Facilitates bank loans between ₹10 Lakh and ₹1 Crore for at least one SC/ST borrower and one Woman borrower per bank branch to start greenfield enterprises.",
+    "short_description_te": "నూతన (గ్రీన్‌ఫీల్డ్) వ్యాపార, తయారీ, సేవా లేదా వ్యవసాయ అనుబంధ పరిశ్రమల స్థాపనకు మహిళలు మరియు SC/ST పారిశ్రామికవేత్తలకు ₹10 లక్షల నుండి ₹1 కోటి వరకు బ్యాంక్ రుణాలు.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Entrepreneur",
+        "Self Employed",
+        "Business Owner"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "Women",
+        "SC",
+        "ST"
+      ]
+    },
+    "benefits_summary": "Composite bank loans (₹10 Lakh to ₹1 Crore covering up to 85% of project cost), Rupay Debit Card for working capital withdrawal, and handholding support via SIDBI.",
+    "benefits_summary_te": "ప్రాజెక్ట్ వ్యయంలో 85% వరకు ₹10 లక్షల నుండి ₹1 కోటి వరకు రుణం మరియు 7 సంవత్సరాల వరకు తిరిగి చెల్లింపు గడువు.",
+    "documents_required": [
+      "Aadhaar & PAN",
+      "SC/ST Caste Certificate (if applicable)",
+      "Detailed Project Report (DPR)",
+      "Business Address Proof"
+    ],
+    "application_process": "Apply online via standupmitra.in or UdyamiMitra portal, or approach any scheduled commercial bank branch directly.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Strictly for greenfield (first-time) enterprises in manufacturing, services, trading, or allied agriculture; borrower must not be a bank defaulter."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "stand up india",
+      "women business loan",
+      "sc st loan",
+      "enterprise",
+      "రుణం"
+    ],
+    "source_url": "https://www.standupmitra.in/",
+    "source_name": "Stand-Up Mitra Portal, SIDBI & Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pmkvy-skill-india",
+    "title": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0) & Skill India Digital Hub",
+    "title_te": "పీఎం కౌశల్ వికాస్ యోజన (PMKVY 4.0) — ఉచిత నైపుణ్య శిక్షణ",
+    "ministry": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "category": "Employment & Skill Development",
+    "short_description": "Free short-term industry-aligned skill training, Recognition of Prior Learning (RPL), and NSDC certification for youth in technology, healthcare, electronics, green jobs, and trades.",
+    "short_description_te": "యువతకు ఉచిత వృత్తి నైపుణ్య శిక్షణ (IT, ఎలక్ట్రానిక్స్, హెల్త్‌కేర్ మొదలైనవి), ప్రభుత్వ గుర్తింపు పొందిన NSDC సర్టిఫికెట్ మరియు ఉపాధి మార్గదర్శకత్వం.",
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 45,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Student",
+        "Unemployed Youth",
+        "Job Seeker",
+        "Informal Worker"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "100% government-funded training fee, official Skill India certification under NSQF, assessment coverage, and placement linkage support.",
+    "benefits_summary_te": "శిక్షణ ఫీజు పూర్తిగా ఉచితం, NSQF గుర్తింపు సర్టిఫికెట్ మరియు ఉపాధి అవకాశాల సహాయం.",
+    "documents_required": [
+      "Aadhaar Card",
+      "Educational Qualification Proof",
+      "Bank Account & Passport Photo"
+    ],
+    "application_process": "Create an account on skillindiadigital.gov.in, locate a certified Skill India Centre / PMKK near you, and enroll in a Sector Skill Council course.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Candidate must possess an Aadhaar-linked bank account and complete required attendance/assessment."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "pmkvy",
+      "skill india",
+      "training",
+      "vocational",
+      "certificate",
+      "job training",
+      "నైపుణ్య శిక్షణ"
+    ],
+    "source_url": "https://www.skillindiadigital.gov.in/",
+    "source_name": "Skill India Digital Hub, MSDE Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "national-career-service",
+    "title": "National Career Service (NCS) Employment Portal",
+    "title_te": "నేషనల్ కెరీర్ సర్వీస్ (NCS) ఉపాధి నమోదు పోర్టల్",
+    "ministry": "Ministry of Labour and Employment",
+    "category": "Employment & Skill Development",
+    "short_description": "National digital employment exchange offering free job-seeker registration, verified private & government job listings, career counseling, and Model Career Centres.",
+    "short_description_te": "నిరుద్యోగ యువతకు ఉచితంగా జాబ్ సీకర్ నమోదు, ప్రైవేట్ మరియు ప్రభుత్వ ఉద్యోగ అవకాశాలు, కెరీర్ కౌన్సెలింగ్ అందించే జాతీయ ఉపాధి పోర్టల్.",
+    "eligibility": {
+      "min_age": 14,
+      "max_age": 65,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Job Seeker",
+        "Unemployed Youth",
+        "Student",
+        "Skilled Worker"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "Free Universal Job Seeker ID, access to verified jobs, online soft-skills/Microsoft training modules, job fairs, and career counselling.",
+    "benefits_summary_te": "ఉచిత ఉపాధి గుర్తింపు కార్డు (NCS ID), జాబ్ మేళాల సమాచారం మరియు నైపుణ్య కోర్సులు ఉచితంగా లభిస్తాయి.",
+    "documents_required": [
+      "Aadhaar / UAN / e-Shram / PAN ID",
+      "Mobile Number & Email",
+      "Education & Experience Details"
+    ],
+    "application_process": "Register free as a Job Seeker at ncs.gov.in using Aadhaar/UAN or visit the nearest District Employment Exchange / Model Career Centre.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Registration on NCS is completely free; beware of fraudulent agents demanding job fees."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "ncs",
+      "job seeker",
+      "employment exchange",
+      "jobs",
+      "unemployment",
+      "ఉద్యోగం"
+    ],
+    "source_url": "https://www.ncs.gov.in/",
+    "source_name": "National Career Service, Ministry of Labour & Employment",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "atal-pension-yojana",
+    "title": "Atal Pension Yojana (APY)",
+    "title_te": "అటల్ పెన్షన్ యోజన (APY)",
+    "ministry": "Ministry of Finance (PFRDA)",
+    "category": "Social Security & Pensions",
+    "short_description": "Government-guaranteed monthly pension scheme of ₹1,000 to ₹5,000 after age 60 for citizens working primarily in the unorganized sector.",
+    "short_description_te": "అసంఘటిత రంగ కార్మికులు మరియు సామాన్యులకు 60 సంవత్సరాల వయసు దాటిన తర్వాత నెలకు ₹1,000 నుండి ₹5,000 వరకు ప్రభుత్వ హామీతో కూడిన పింఛను పథకం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 40,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Informal Worker",
+        "Self Employed",
+        "Farmer",
+        "Daily Wage Earner",
+        "Shopkeeper"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "Non-Income Tax Payers"
+      ]
+    },
+    "benefits_summary": "Guaranteed fixed monthly pension (₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000) from age 60, same pension to spouse on subscriber's death, and return of corpus to nominee.",
+    "benefits_summary_te": "60 ఏళ్ల తర్వాత ప్రతి నెలా ఎంచుకున్న ప్రకారం ₹1,000 నుండి ₹5,000 పింఛను, చందాదారుడి తర్వాత జీవిత భాగస్వామికి పింఛను, ఆ తర్వాత నామినీకి పూర్తి కార్పస్ చెల్లింపు.",
+    "documents_required": [
+      "Savings Bank / Post Office Account",
+      "Aadhaar Card",
+      "Mobile Number",
+      "Nominee Details"
+    ],
+    "application_process": "Enroll through your bank branch, net banking, mobile banking app, or eNPS portal under Atal Pension Yojana.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Effective October 1, 2022, any citizen who is or has been an income-tax payer is ineligible to join APY."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "atal pension",
+      "apy",
+      "retirement pension",
+      "old age pension",
+      "పెన్షన్"
+    ],
+    "source_url": "https://www.npscra.nsdl.co.in/scheme-details.php",
+    "source_name": "PFRDA / Jan Suraksha, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-suraksha-bima",
+    "title": "Jan Suraksha Insurance: PMSBY & PMJJBY",
+    "title_te": "జన్ సురక్ష బీమా: పీఎం సురక్ష బీమా (PMSBY) & జీవన్ జ్యోతి (PMJJBY)",
+    "ministry": "Ministry of Finance (Department of Financial Services)",
+    "category": "Banking & Financial Inclusion",
+    "short_description": "Ultra-low-cost government accident insurance (₹20/year for ₹2 Lakh cover under PMSBY) and life insurance (₹436/year for ₹2 Lakh cover under PMJJBY) linked to bank accounts.",
+    "short_description_te": "ఏడాదికి కేవలం ₹20 తో ₹2 లక్షల ప్రమాద బీమా (PMSBY) మరియు ఏడాదికి ₹436 తో ₹2 లక్షల జీవిత బీమా (PMJJBY) అందించే పథకాలు.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 70,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "All Citizens",
+        "Farmer",
+        "Worker",
+        "Self Employed"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "PMSBY (ages 18–70, ₹20/year): ₹2 Lakh for accidental death/total permanent disability, ₹1 Lakh for partial disability. PMJJBY (ages 18–50, ₹436/year): ₹2 Lakh life cover for death due to any cause.",
+    "benefits_summary_te": "PMSBY (18–70 ఏళ్లు, ₹20/సం): ప్రమాదవశాత్తు మరణం/పూర్తి వైకల్యానికి ₹2 లక్షలు. PMJJBY (18–50 ఏళ్లు, ₹436/సం): ఏ కారణంతో మరణించినా ₹2 లక్షల జీవిత బీమా.",
+    "documents_required": [
+      "Active Savings Bank Account",
+      "Aadhaar Card",
+      "Consent Form for Auto-Debit",
+      "Nominee Details"
+    ],
+    "application_process": "Activate directly via your bank branch, Bank Mitra, ATM, net banking, or mobile banking under Social Security Insurance / Jan Suraksha.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Keep sufficient balance before May 31 annual auto-debit renewal.",
+      "PMJJBY enrollment window is ages 18–50 (cover continues up to age 55 if renewed)."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "pmsby",
+      "pmjjby",
+      "insurance",
+      "20 rupees",
+      "436 rupees",
+      "life insurance",
+      "accident insurance",
+      "బీమా"
+    ],
+    "source_url": "https://www.jansuraksha.gov.in/",
+    "source_name": "Jan Suraksha Portal, Department of Financial Services",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "nsap-widow-disability",
+    "title": "NSAP Widow & Disability Pensions (IGNWPS & IGNDPS)",
+    "title_te": "జాతీయ వితంతు మరియు దివ్యాంగుల పింఛను పథకాలు (IGNWPS / IGNDPS)",
+    "ministry": "Ministry of Rural Development",
+    "category": "Social Security & Pensions",
+    "short_description": "Monthly direct financial assistance under NSAP for Below Poverty Line widows (ages 40–79) and persons with severe or multiple disabilities (ages 18–79).",
+    "short_description_te": "దారిద్య్రరేఖకు దిగువన ఉన్న వితంతువులకు మరియు తీవ్రమైన వైకల్యం గల దివ్యాంగులకు ప్రతి నెలా ప్రభుత్వ సామాజిక భద్రతా పింఛను.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 79,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Widow",
+        "Person with Disability",
+        "Unemployed"
+      ],
+      "max_annual_income": 100000,
+      "categories": [
+        "BPL"
+      ]
+    },
+    "benefits_summary": "Central assistance combined with state government top-ups providing ₹1,000–₹4,000+ monthly direct transfer (depending on state scheme such as Cheyutha in Telangana).",
+    "benefits_summary_te": "కేంద్ర మరియు రాష్ట్ర ప్రభుత్వాల నిధులతో ప్రతి నెలా నేరుగా బ్యాంకు ఖాతాలో పింఛను జమ అవుతుంది.",
+    "documents_required": [
+      "Aadhaar Card",
+      "BPL / Ration Card",
+      "Husband Death Certificate (for IGNWPS) or UDID / SADAREM Disability Certificate ≥ 80% (for IGNDPS)",
+      "Bank Passbook"
+    ],
+    "application_process": "Apply through Gram Panchayat / Municipal Ward Office / MeeSeva or State Social Welfare Pension portal with BPL and eligibility certificates.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "BPL status and state top-up residency rules apply."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "widow pension",
+      "disability pension",
+      "ignwps",
+      "igndps",
+      "divyang",
+      "వితంతు పింఛను",
+      "దివ్యాంగుల"
+    ],
+    "source_url": "https://nsap.nic.in/",
+    "source_name": "NSAP Portal, Ministry of Rural Development",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "mgnregs-rural-employment",
+    "title": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "title_te": "మహాత్మా గాంధీ జాతీయ గ్రామీణ ఉపాధి హామీ పథకం (MGNREGA)",
+    "ministry": "Ministry of Rural Development",
+    "category": "Employment & Skill Development",
+    "short_description": "Legal guarantee of at least 100 days of unskilled manual wage employment per financial year to every rural household whose adult members volunteer to work.",
+    "short_description_te": "గ్రామీణ ప్రాంతాల్లో పని చేయడానికి సిద్ధంగా ఉన్న ప్రతి కుటుంబానికి ఆర్థిక సంవత్సరంలో కనీసం 100 రోజుల వేతన ఉపాధికి చట్టపరమైన హామీ ఇచ్చే పథకం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Rural Worker",
+        "Daily Wage Earner",
+        "Agricultural Laborer"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "Rural Households"
+      ]
+    },
+    "benefits_summary": "Guaranteed 100 days/year wage work within 5 km of village, equal wages for men and women, weekly/fortnightly DBT payment, and unemployment allowance if work isn't provided within 15 days.",
+    "benefits_summary_te": "సంవత్సరానికి కనీసం 100 రోజుల ఉపాధి, స్త్రీ పురుషులకు సమాన వేతనం, 15 రోజుల్లో పని చూపకపోతే నిరుద్యోగ భృతి పొందే హక్కు.",
+    "documents_required": [
+      "Aadhaar Card",
+      "Rural Residence Proof / Ration Card",
+      "Bank / Post Office Account Passbook",
+      "Passport Photos"
+    ],
+    "application_process": "Apply in writing or verbally at the local Gram Panchayat to obtain a free Job Card within 15 days; then submit dated demand for work receipt.",
+    "government_level": "Central Government",
+    "important_conditions": [
+      "Strictly applicable to rural households; wages are paid strictly into Aadhaar-seeded bank/post accounts."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "mgnrega",
+      "nrega",
+      "job card",
+      "100 days work",
+      "rural wage",
+      "ఉపాధి హామీ"
+    ],
+    "source_url": "https://nrega.nic.in/",
+    "source_name": "MGNREGA Official Portal, Ministry of Rural Development",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "telangana-mahalakshmi",
+    "title": "Telangana Mahalakshmi Scheme (Free Bus Travel & ₹500 LPG Cylinder)",
+    "title_te": "తెలంగాణ మహాలక్ష్మి పథకం (మహిళలకు ఉచిత బస్సు & ₹500 గ్యాస్ సిలిండర్)",
+    "ministry": "Government of Telangana (Transport & Civil Supplies Departments)",
+    "category": "Women & Child Development",
+    "short_description": "Telangana State guarantee offering zero-fare travel for women residents across TGSRTC Palle Velugu and Express buses plus ₹500 subsidized LPG cylinder for eligible white ration card households.",
+    "short_description_te": "తెలంగాణ రాష్ట్ర మహిళలకు ఆర్టీసీ పల్లెవెలుగు, సిటీ ఆర్డినరీ, ఎక్స్‌ప్రెస్ బస్సుల్లో ఉచిత ప్రయాణం మరియు అర్హత గల తెల్ల రేషన్ కార్డు కుటుంబాలకు ₹500 కే గ్యాస్ సిలిండర్.",
+    "eligibility": {
+      "min_age": 5,
+      "max_age": null,
+      "gender": "female",
+      "states": [
+        "Telangana"
+      ],
+      "occupations": [
+        "All Citizens",
+        "Homemaker",
+        "Student",
+        "Working Woman"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "Telangana Residents",
+        "White Ration Card / Praja Palana"
+      ]
+    },
+    "benefits_summary": "100% free bus ticket in TGSRTC Palle Velugu, City Ordinary, Metro Express & Express buses across Telangana; subsidized LPG refill net ₹500 via DBT for eligible Praja Palana households.",
+    "benefits_summary_te": "తెలంగాణ అంతటా ఆర్టీసీ బస్సుల్లో ఉచిత ప్రయాణం మరియు అర్హులకు ₹500 కే గ్యాస్ సిలిండర్ (సబ్సిడీ బ్యాంక్ ఖాతాలో జమ).",
+    "documents_required": [
+      "Aadhaar Card / Valid Identity Proof showing Telangana Address (for Bus)",
+      "Telangana White Ration Card & Praja Palana Application (for ₹500 LPG)"
+    ],
+    "application_process": "Show original Telangana address ID (such as Aadhaar) to bus conductor for free Zero Ticket; apply/verify LPG subsidy via Praja Palana / Grama Sabha or MPDO/Municipal office.",
+    "government_level": "Telangana State",
+    "important_conditions": [
+      "Telangana State residents only; Super Luxury/Garuda/Rajdhani AC buses are excluded from free bus travel."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "mahalakshmi",
+      "telangana",
+      "free bus",
+      "500 gas",
+      "tgsrtc",
+      "మహాలక్ష్మి",
+      "తెలంగాణ"
+    ],
+    "source_url": "https://www.telangana.gov.in/",
+    "source_name": "Government of Telangana Official Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "telangana-gruha-jyothi",
+    "title": "Telangana Gruha Jyothi Scheme (200 Units Zero Electricity Bill)",
+    "title_te": "తెలంగాణ గృహ జ్యోతి పథకం (200 యూనిట్ల వరకు ఉచిత విద్యుత్)",
+    "ministry": "Energy Department, Government of Telangana",
+    "category": "Energy & Clean Fuel",
+    "short_description": "Telangana State guarantee supplying up to 200 units of free domestic electricity per month to eligible white ration card households.",
+    "short_description_te": "తెలంగాణలో తెల్ల రేషన్ కార్డు ఉన్న అర్హులైన కుటుంబాలకు నెలకు 200 యూనిట్ల వరకు జీరో విద్యుత్ బిల్లు అందించే రాష్ట్ర ప్రభుత్వ పథకం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "Telangana"
+      ],
+      "occupations": [
+        "All Citizens",
+        "Tenant",
+        "Homeowner"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "White Ration Card / Praja Palana Enrolled"
+      ]
+    },
+    "benefits_summary": "Zero electricity bill for monthly domestic consumption between 0 and 200 units (if consumption exceeds 200 units, standard tariff applies).",
+    "benefits_summary_te": "నెలకు 200 యూనిట్ల లోపు గృహ విద్యుత్ వాడకానికి పూర్తి జీరో బిల్లు వస్తుంది (200 యూనిట్లు దాటితే సాధారణ బిల్లు వర్తిస్తుంది).",
+    "documents_required": [
+      "Telangana White Ration Card",
+      "Aadhaar Card",
+      "Active Domestic Electricity Service Connection (USC No.)",
+      "Praja Palana Acknowledgement"
+    ],
+    "application_process": "Apply or link your electricity meter USC number with Ration Card and Aadhaar at the local Praja Palana / MPDO / Municipal / TGSPDCL/TGNPDCL counter.",
+    "government_level": "Telangana State",
+    "important_conditions": [
+      "Strictly for domestic (Category-1) electricity connections in Telangana; tenants must link their ration card & Aadhaar with the rented house USC number."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "gruha jyothi",
+      "200 units",
+      "telangana",
+      "free power",
+      "electricity",
+      "tgspdcl",
+      "గృహ జ్యోతి"
+    ],
+    "source_url": "https://www.telangana.gov.in/",
+    "source_name": "Government of Telangana / Energy Department",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "telangana-cheyutha-pension",
+    "title": "Telangana Cheyutha Social Security Pensions & Rajiv Aarogyasri (₹10 Lakh)",
+    "title_te": "తెలంగాణ చేయూత పింఛన్లు & రాజీవ్ ఆరోగ్యశ్రీ (₹10 లక్షల ఆరోగ్య బీమా)",
+    "ministry": "SERP / Rural Development & Health Dept, Government of Telangana",
+    "category": "Social Security & Pensions",
+    "short_description": "Telangana State social safety net delivering monthly pensions for elderly, widows, persons with disabilities, weavers, toddy tappers, beedi workers, and up to ₹10 Lakh Rajiv Aarogyasri medical care.",
+    "short_description_te": "తెలంగాణ రాష్ట్రంలో వృద్ధులు, వితంతువులు, దివ్యాంగులు, గీత/చేనేత/బీడీ కార్మికులకు నెలవారీ చేయూత పింఛన్లు మరియు పేద కుటుంబాలకు ₹10 లక్షల రాజీవ్ ఆరోగ్యశ్రీ వైద్య బీమా.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "states": [
+        "Telangana"
+      ],
+      "occupations": [
+        "Senior Citizen",
+        "Widow",
+        "Person with Disability",
+        "Weaver",
+        "Artisan",
+        "Low-income"
+      ],
+      "max_annual_income": 200000,
+      "categories": [
+        "Telangana White Ration Card / BPL"
+      ]
+    },
+    "benefits_summary": "Monthly social security pension (₹2,016+ for elderly/widows/weavers and ₹4,016+ for disabled persons per Aasara/Cheyutha norms) and up to ₹10 Lakh cashless inpatient treatment under Rajiv Aarogyasri.",
+    "benefits_summary_te": "అర్హులైన లబ్ధిదారులకు నెలవారీ చేయూత పింఛన్లు (దివ్యాంగులకు ₹4,016+, ఇతరులకు ₹2,016+) మరియు నెట్‌వర్క్ ఆసుపత్రులలో ₹10 లక్షల వరకు ఉచిత రాజీవ్ ఆరోగ్యశ్రీ చికిత్స.",
+    "documents_required": [
+      "Aadhaar Card",
+      "Telangana Food Security (Ration) Card",
+      "Age/Death/SADAREM Disability Certificate",
+      "Bank Account Passbook"
+    ],
+    "application_process": "Track or apply via cheyutha.telangana.gov.in / Gram Panchayat / MPDO / Municipal office; visit Aarogyamithra desk at empanelled hospitals with Ration Card & Aadhaar for Aarogyasri.",
+    "government_level": "Telangana State",
+    "important_conditions": [
+      "Telangana residents meeting BPL/White Ration Card and SADAREM/age eligibility criteria."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "cheyutha",
+      "aasara",
+      "aarogyasri",
+      "telangana pension",
+      "sadarem",
+      "చేయూత",
+      "ఆరోగ్యశ్రీ"
+    ],
+    "source_url": "https://www.cheyutha.telangana.gov.in/",
+    "source_name": "Cheyutha Portal, SERP Government of Telangana",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "telangana-indiramma-indlu",
+    "title": "Telangana Indiramma Indlu Housing Scheme",
+    "title_te": "తెలంగాణ ఇందిరమ్మ ఇండ్లు గృహ నిర్మాణ పథకం",
+    "ministry": "Housing Department, Government of Telangana",
+    "category": "Housing & Shelter",
+    "short_description": "Telangana State financial assistance of ₹5 Lakh in milestone tranches for homeless poor families owning a residential house plot (or plot allotment support) to build a pucca home.",
+    "short_description_te": "తెలంగాణలో ఇళ్లు లేని నిరుపేద కుటుంబాలకు ఇంటి నిర్మాణం కోసం దశలవారీగా ₹5 లక్షల ఆర్థిక సహాయం అందించే రాష్ట్ర గృహ నిర్మాణ పథకం.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "female",
+      "states": [
+        "Telangana"
+      ],
+      "occupations": [
+        "Low-income",
+        "Homeless",
+        "Agricultural Laborer",
+        "Daily Wage Earner"
+      ],
+      "max_annual_income": 200000,
+      "categories": [
+        "BPL",
+        "White Ration Card",
+        "Dalit",
+        "Tribal",
+        "EWS"
+      ]
+    },
+    "benefits_summary": "₹5 Lakh housing grant released directly to the woman beneficiary's bank account across construction stages (basement, walls, slab, completion).",
+    "benefits_summary_te": "ఇంటి నిర్మాణ దశలను బట్టి (బేస్మెంట్, గోడలు, స్లాబ్, పూర్తి నిర్మాణం) మొత్తం ₹5 లక్షలు నేరుగా లబ్ధిదారు మహిళ ఖాతాలో జమ అవుతాయి.",
+    "documents_required": [
+      "Praja Palana Application / Indiramma App Verification",
+      "Aadhaar Card",
+      "White Ration Card",
+      "House Site Plot Ownership Document (where applicable)",
+      "Bank Account"
+    ],
+    "application_process": "Applications are verified through Indiramma Committees and Grama/Ward Sabhas based on Praja Palana filings and official mobile survey.",
+    "government_level": "Telangana State",
+    "important_conditions": [
+      "Beneficiary family must belong to Telangana, live in a kutcha/rented house, and must not already own an RCC pucca house."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "indiramma",
+      "indlu",
+      "telangana housing",
+      "5 lakh house",
+      "ఇందిరమ్మ ఇండ్లు"
+    ],
+    "source_url": "https://www.telangana.gov.in/",
+    "source_name": "Government of Telangana Official Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "telangana-epass-scholarship",
+    "title": "Telangana ePASS Scholarships & Tuition Fee Reimbursement",
+    "title_te": "తెలంగాణ ePASS విద్యార్థి స్కాలర్‌షిప్ & ఫీజు రీయింబర్స్‌మెంట్",
+    "ministry": "Welfare Departments (SC/ST/BC/Minority/EBC/Disabled), Govt of Telangana",
+    "category": "Education & Scholarships",
+    "short_description": "Telangana State centralized portal providing Post-Matric Scholarships (Maintenance Allowance) and Tuition Fee Reimbursement (RTF) for SC, ST, BC, EBC, Minority, and Disabled students.",
+    "short_description_te": "తెలంగాణలో ఇంటర్, డిగ్రీ, ఇంజనీరింగ్, మెడిసిన్ చదివే SC, ST, BC, EBC, మైనారిటీ, దివ్యాంగ విద్యార్థులకు ఫీజు రీయింబర్స్‌మెంట్ మరియు మెస్ ఛార్జీల సాయం అందించే పోర్టల్.",
+    "eligibility": {
+      "min_age": 10,
+      "max_age": 35,
+      "gender": "all",
+      "states": [
+        "Telangana"
+      ],
+      "occupations": [
+        "Student",
+        "College Student"
+      ],
+      "max_annual_income": 200000,
+      "categories": [
+        "SC",
+        "ST",
+        "BC",
+        "EBC",
+        "Minority",
+        "Disabled"
+      ]
+    },
+    "benefits_summary": "Full or partial Tuition Fee Reimbursement (RTF) paid to college and Maintenance Fee (MTF) directly to student's Aadhaar-linked bank account (income limit varies: ₹2L rural / ₹2.5L urban or ₹2L SC/ST norms).",
+    "benefits_summary_te": "కళాశాల ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ మరియు విద్యార్థులకు నెలవారీ నిర్వహణ భృతి (MTF) అందుతాయి.",
+    "documents_required": [
+      "Aadhaar Card",
+      "SSC Hall Ticket / Marks Memo",
+      "MeeSeva Income Certificate (latest year)",
+      "MeeSeva Caste Certificate",
+      "CET Allotment Order & Bonafide",
+      "Bank Account Passbook"
+    ],
+    "application_process": "Apply fresh or renew each academic year on telanganaepass.cgg.gov.in, upload MeeSeva certificate numbers, complete biometric Aadhaar e-KYC, and submit hardcopy to your college.",
+    "government_level": "Telangana State",
+    "important_conditions": [
+      "Minimum 75% attendance per quarter is mandatory to receive fee reimbursement.",
+      "Fresh MeeSeva Income Certificate is required for fresh applications."
+    ],
+    "important_conditions_te": [],
+    "keywords": [
+      "epass",
+      "telangana scholarship",
+      "fee reimbursement",
+      "rtf",
+      "mtf",
+      "ఈపాస్",
+      "స్కాలర్‌షిప్"
+    ],
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "source_name": "Telangana ePASS Official Portal, CGG",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-ebus-or-poshan",
+    "title": "PM POSHAN (Mid-Day Meal Scheme for Government School Children)",
+    "title_te": "పీఎం పోషణ్ (ప్రభుత్వ పాఠశాల మధ్యాహ్న భోజన పథకం)",
+    "ministry": "Ministry of Education",
+    "category": "Education & Scholarships",
+    "short_description": "Provides one hot cooked nutritious meal every school day to children studying in Balvatika and Classes I to VIII across government and government-aided schools.",
+    "short_description_te": "ప్రభుత్వ మరియు ఎయిడెడ్ పాఠశాలల్లో బాలవాటిక నుండి 8వ తరగతి వరకు చదివే విద్యార్థులకు ప్రతి పాఠశాల పనిదినంలో పౌష్టికమైన వేడి మధ్యాహ్న భోజనం.",
+    "eligibility": {
+      "min_age": 5,
+      "max_age": 14,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Student",
+        "School Student"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "Free daily nutritious lunch meeting calorie and protein norms (450 kcal/12g protein primary; 700 kcal/20g protein upper primary) improving nutrition and school attendance.",
+    "benefits_summary_te": "ప్రాథమిక, ప్రాథమికోన్నత పాఠశాలల విద్యార్థులకు ఉచిత పౌష్టిక ఆహారం.",
+    "documents_required": [
+      "School Enrollment in Government / Aided School"
+    ],
+    "application_process": "Automatically provided to all enrolled children in eligible government and government-aided schools without any separate application.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [
+      "pm poshan",
+      "mid day meal",
+      "school lunch",
+      "nutrition",
+      "మధ్యాహ్న భోజనం"
+    ],
+    "source_url": "https://pmposhan.education.gov.in/",
+    "source_name": "PM POSHAN Portal, Ministry of Education",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "senior-citizen-savings-scheme",
+    "title": "Senior Citizens' Savings Scheme (SCSS)",
+    "title_te": "సీనియర్ సిటిజన్స్ సేవింగ్స్ స్కీమ్ (SCSS)",
+    "ministry": "Ministry of Finance (Department of Economic Affairs)",
+    "category": "Social Security & Pensions",
+    "short_description": "Government-backed safe retirement deposit scheme for citizens aged 60+ offering sovereign security, quarterly interest payouts, and Section 80C tax benefit up to ₹30 Lakh.",
+    "short_description_te": "60 ఏళ్లు పైబడిన సీనియర్ సిటిజన్లకు ₹30 లక్షల వరకు డిపాజిట్‌పై త్రైమాసిక వడ్డీ ఆదాయం మరియు సెక్షన్ 80C పన్ను మినహాయింపు కల్పించే సురక్షిత పొదుపు పథకం.",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 120,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Senior Citizen",
+        "Retired Employee"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "Deposit ₹1,000 up to ₹30 Lakh for 5 years (extendable by 3 years) with quarterly interest credit and sovereign guarantee (VRS retirees 55–60 eligible under conditions).",
+    "benefits_summary_te": "5 సంవత్సరాల కాలపరిమితితో ప్రతి 3 నెలలకు వడ్డీ ఖాతాలో జమ; ₹30 లక్షల వరకు సురక్షిత పెట్టుబడి.",
+    "documents_required": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Age Proof",
+      "Passport Photos"
+    ],
+    "application_process": "Open an SCSS account at any Head/Sub Post Office or authorized public/private bank branch.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [
+      "scss",
+      "senior citizen savings",
+      "post office",
+      "retirement",
+      "సీనియర్ సిటిజన్"
+    ],
+    "source_url": "https://www.indiapost.gov.in/",
+    "source_name": "Department of Posts, Ministry of Finance",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "mission-shakti-beti-bachao",
+    "title": "Mission Shakti & One Stop Centre (Sakhi) Women Support Scheme",
+    "title_te": "మిషన్ శక్తి & సఖి వన్ స్టాప్ సెంటర్ (మహిళా రక్షణ పథకం)",
+    "ministry": "Ministry of Women and Child Development",
+    "category": "Women & Child Development",
+    "short_description": "Integrated support ecosystem providing emergency medical aid, police assistance, free legal counselling, temporary shelter, and helpline 181 to women affected by violence.",
+    "short_description_te": "హింస, వేధింపులకు గురైన మహిళలకు ఒకే చోట వైద్యం, పోలీస్ సహాయం, ఉచిత న్యాయ సలహా, ఆశ్రయం మరియు 181 హెల్ప్‌లైన్ అందించే పథకం.",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 120,
+      "gender": "female",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "All Women",
+        "Student",
+        "Homemaker",
+        "Working Woman"
+      ],
+      "max_annual_income": null,
+      "categories": [
+        "All"
+      ]
+    },
+    "benefits_summary": "24x7 emergency response via 181 Women Helpline, One Stop Centres (Sakhi) in every district offering free medical, FIR, legal, and shelter aid.",
+    "benefits_summary_te": "181 మహిళా హెల్ప్‌లైన్ మరియు ప్రతి జిల్లాలో సఖి వన్ స్టాప్ సెంటర్ ద్వారా ఉచిత రక్షణ, న్యాయ మరియు ఆశ్రయ సహాయం.",
+    "documents_required": [
+      "No mandatory prior documents required in emergency; Aadhaar/ID can be verified later"
+    ],
+    "application_process": "Call Toll-Free 181 or 112 anytime, or walk into your District One Stop Centre (Sakhi) usually located near the District Government Hospital.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [
+      "sakhi",
+      "one stop centre",
+      "mission shakti",
+      "women helpline",
+      "181",
+      "మహిళా రక్షణ"
+    ],
+    "source_url": "https://wcd.nic.in/",
+    "source_name": "Ministry of Women and Child Development, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "pm-garib-kalyan-anna-yojana",
+    "title": "PM Garib Kalyan Anna Yojana / NFSA Subsidized Foodgrains",
+    "title_te": "పీఎం గరీబ్ కళ్యాణ్ అన్న యోజన (ఉచిత రేషన్ బియ్యం పథకం)",
+    "ministry": "Ministry of Consumer Affairs, Food and Public Distribution",
+    "category": "Social Security & Pensions",
+    "short_description": "Provides free monthly foodgrains (5 kg per person for Priority Households and 35 kg per family for Antyodaya Anna Yojana) through Fair Price Shops with One Nation One Ration Card portability.",
+    "short_description_te": "అర్హులైన రేషన్ కార్డుదారులకు ప్రతినెలా ఒక్కొక్కరికి 5 కిలోలు (అంత్యోదయ కార్డుకు 35 కిలోలు) ఉచిత బియ్యం/ఆహార ధాన్యాలు అందించే పథకం.",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 120,
+      "gender": "all",
+      "states": [
+        "All India"
+      ],
+      "occupations": [
+        "Low-income",
+        "All Eligible Households"
+      ],
+      "max_annual_income": 200000,
+      "categories": [
+        "AAY",
+        "Priority Household (PHH)",
+        "BPL"
+      ]
+    },
+    "benefits_summary": "Free monthly foodgrain entitlement via biometric e-POS Fair Price Shops across India under ONORC (One Nation One Ration Card).",
+    "benefits_summary_te": "భారతదేశంలో ఎక్కడి నుండైనా వన్ నేషన్ వన్ రేషన్ కార్డు ద్వారా ఉచిత రేషన్ పొందే అవకాశం.",
+    "documents_required": [
+      "Ration Card / Food Security Card",
+      "Aadhaar Card for Biometric Authentication"
+    ],
+    "application_process": "Use your Aadhaar-seeded Ration Card at any Fair Price Shop across India or via Mera Ration mobile app.",
+    "government_level": "Central Government",
+    "important_conditions": [],
+    "important_conditions_te": [],
+    "keywords": [
+      "ration",
+      "free rice",
+      "nfsa",
+      "onorc",
+      "pmgkay",
+      "రేషన్",
+      "బియ్యం"
+    ],
+    "source_url": "https://nfsa.gov.in/",
+    "source_name": "National Food Security Portal, Govt of India",
+    "last_verified_at": "2026-12-06"
   }
 ]

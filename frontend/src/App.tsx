@@ -235,6 +235,12 @@ export const App: React.FC = () => {
               <ChatPage
                 language={language}
                 isActive={activeSection === 'assistant'}
+                isOfflineFallbackActive={Boolean(
+                  health &&
+                  !(health.ai_provider?.is_available && health.ai_provider?.is_configured) &&
+                  !(health.backup_ai_provider?.is_available && health.backup_ai_provider?.is_configured)
+                )}
+                indexedDocsCount={health?.local_knowledge_base?.searchable_documents_count}
                 initialQuery={chatInitialQuery}
                 onClearInitialQuery={handleClearInitialQuery}
                 onRecordActivity={makeActivityRecorder('chat')}

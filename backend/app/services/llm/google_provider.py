@@ -17,6 +17,7 @@ from app.core.exceptions import (
 )
 from app.core.logging import logger
 from app.services.llm.base import BaseLLMProvider
+from app.services.llm.provider_health import get_provider_health_manager
 
 
 class GoogleGeminiProvider(BaseLLMProvider):
@@ -66,6 +67,10 @@ class GoogleGeminiProvider(BaseLLMProvider):
         if not self.is_configured():
             raise LLMAuthenticationError("Gemini API key is not configured in backend environment.")
 
+        health_mgr = get_provider_health_manager()
+        if not health_mgr.is_network_reachable():
+            raise LLMTimeoutError("Offline mode / no external internet connectivity detected.")
+
         if self._client is None:
             self._initialize_client()
             if self._client is None:
@@ -106,6 +111,8 @@ class GoogleGeminiProvider(BaseLLMProvider):
                     raise LLMAuthenticationError(f"Gemini API authentication failed: {e}")
                 if "429" in err_str or "quota" in err_str or "resource_exhausted" in err_str:
                     raise LLMQuotaExhaustedError(f"Gemini API quota exceeded: {e}")
+                if any(k in err_str for k in ("getaddrinfo", "connect", "name resolution", "network", "unreachable")):
+                    get_provider_health_manager().mark_network_offline()
 
                 if attempt == max_attempts:
                     raise LLMProviderError(f"Gemini generation failed: {e}")

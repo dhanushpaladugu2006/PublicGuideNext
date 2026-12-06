@@ -36,6 +36,8 @@ import { useSpeechRecognition, SpeechLangCode } from '../hooks/useSpeechRecognit
 interface ChatPageProps {
   language: Language;
   isActive?: boolean;
+  isOfflineFallbackActive?: boolean;
+  indexedDocsCount?: number;
   initialQuery?: string;
   onClearInitialQuery?: () => void;
   onRecordActivity?: (lang: Language) => void;
@@ -68,14 +70,16 @@ function createWelcomeMessage(language: Language): MessageItem {
     source_type: 'local_retrieval',
     follow_ups: isTelugu
       ? [
-          'రైతులకు పీఎం కిసాన్ పథకం కింద ఎంత ఆర్థిక సాయం అందుతుంది?',
-          'ఆయుష్మాన్ భారత్ హెల్త్ కార్డ్ ఎలా పొందాలి?',
-          'పోలీస్ స్టేషన్‌లో జీరో ఎఫ్.ఐ.ఆర్ (Zero FIR) ఎలా నమోదు చేయాలి?',
+          'రైతులకు ప్రభుత్వం అందించే పథకాలు ఏమిటి?',
+          'సమాచార హక్కు చట్టం (RTI) అంటే ఏమిటి?',
+          'తెలంగాణలో ఆదాయ ధృవీకరణ పత్రం ఎలా పొందాలి?',
+          'విద్యార్థులకు ఉన్న ప్రభుత్వ స్కాలర్‌షిప్‌లు ఏమిటి?',
         ]
       : [
-          'What financial support do farmers get under PM-KISAN?',
-          'How do I apply for Ayushman Bharat health insurance?',
-          'How do I file a Zero FIR at a police station?',
+          'What is PM-KISAN and who is eligible?',
+          'What government scholarships are available for students?',
+          'Someone has stolen money from my UPI account. What should I do?',
+          'How can I apply for an income certificate in Telangana?',
         ],
     timestamp: '',
   };
@@ -84,6 +88,8 @@ function createWelcomeMessage(language: Language): MessageItem {
 export const ChatPage: React.FC<ChatPageProps> = ({
   language,
   isActive = true,
+  isOfflineFallbackActive = false,
+  indexedDocsCount,
   initialQuery,
   onClearInitialQuery,
   onRecordActivity,
@@ -366,13 +372,24 @@ export const ChatPage: React.FC<ChatPageProps> = ({
             <Bot size={18} />
           </div>
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
               <span style={{ fontWeight: 700, fontSize: '14px', color: 'var(--text-primary)' }}>
                 {isTelugu ? 'పౌర సహాయ సంభాషణ' : 'Citizen Assistance Session'}
               </span>
-              <span className="pg-badge blue" style={{ fontSize: '10.5px', padding: '1px 8px' }}>
-                {isTelugu ? 'ద్విభాషా AI' : 'Bilingual AI'}
-              </span>
+              {isOfflineFallbackActive ? (
+                <span className="pg-badge amber" style={{ fontSize: '10.5px', padding: '1px 8px' }}>
+                  <Database size={10} />
+                  <span>
+                    {isTelugu
+                      ? `లోకల్ నాలెడ్జ్ మోడ్ (${indexedDocsCount ?? 0} పత్రాలు)`
+                      : `Local Knowledge Fallback Active (${indexedDocsCount ?? 0} docs)`}
+                  </span>
+                </span>
+              ) : (
+                <span className="pg-badge blue" style={{ fontSize: '10.5px', padding: '1px 8px' }}>
+                  {isTelugu ? 'ద్విభాషా AI' : 'Bilingual AI'}
+                </span>
+              )}
             </div>
             <div style={{ fontSize: '11.5px', color: 'var(--text-secondary)' }}>
               {isTelugu

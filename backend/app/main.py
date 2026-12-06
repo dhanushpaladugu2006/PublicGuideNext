@@ -13,6 +13,7 @@ from app.core.exceptions import PublicGuideBaseException
 from app.core.logging import logger
 from app.repositories.knowledge_repository import get_knowledge_repository
 from app.services.llm.google_provider import GoogleGeminiProvider
+from app.services.retrieval.search import get_retrieval_service
 
 settings = get_settings()
 
@@ -22,14 +23,19 @@ async def lifespan(app: FastAPI):
     """Application lifecycle events: startup checks and clean shutdown."""
     logger.info("Starting %s v%s in %s mode...", settings.PROJECT_NAME, settings.PROJECT_VERSION, settings.PUBLICGUIDE_ENV)
 
-    # Preload knowledge repository
+    # Preload knowledge repository and build verified offline BM25 index
     repo = get_knowledge_repository()
     stats = repo.get_stats()
+    retrieval = get_retrieval_service()
+    idx_diag = retrieval.get_index_diagnostics()
     logger.info(
-        "Knowledge Base initialized with %d schemes, %d legal resources, and %d searchable documents.",
+        "Knowledge Base initialized with %d schemes, %d legal resources, %d FAQs, and %d indexed docs (status=%s, terms=%d).",
         stats["schemes_count"],
         stats["legal_resources_count"],
-        stats["searchable_documents_count"],
+        stats["faq_count"],
+        idx_diag["indexed_documents_count"],
+        idx_diag["status"],
+        idx_diag["unique_terms_count"],
     )
 
     # Check AI provider configuration

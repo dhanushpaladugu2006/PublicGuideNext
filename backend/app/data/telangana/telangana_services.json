@@ -1,0 +1,732 @@
+[
+  {
+    "id": "tg-meeseva-overview",
+    "title": "Telangana MeeSeva Citizen Services Portal",
+    "title_te": "తెలంగాణ మీసేవ (MeeSeva) పౌర సేవల కేంద్రం",
+    "department": "Electronic Service Delivery (ESD), ITE&C Department, Govt of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Official Government-to-Citizen (G2C) platform delivering 300+ revenue, municipal, civil supplies, police, and utility services via online citizen login or authorized MeeSeva centres across Telangana.",
+    "summary_te": "తెలంగాణ రాష్ట్ర పౌరులకు ఆదాయ, కుల, నివాస, జనన/మరణ ధృవీకరణ పత్రాలు మరియు 300+ ప్రభుత్వ సేవలను ఆన్‌లైన్ మరియు మీసేవ కేంద్రాల ద్వారా అందించే అధికారిక వేదిక.",
+    "eligibility_or_scope": "All residents of Telangana requiring Revenue, Municipal, Civil Supplies, Transport, or Police citizen services.",
+    "eligibility_or_scope_te": "తెలంగాణ రాష్ట్రంలో నివసించే పౌరులందరికీ వర్తిస్తుంది.",
+    "procedure": [
+      "Visit https://ts.meeseva.telangana.gov.in/ (Citizen Portal) or your nearest authorized MeeSeva Centre.",
+      "Choose the required service (Revenue, GHMC/CDMA, Civil Supplies, Registration, etc.).",
+      "Fill application details, upload supporting proof, pay statutory government fee, and collect Receipt with Transaction ID (e.g., CGC/INC/RES number).",
+      "Track approval status online and download digitally signed certificate."
+    ],
+    "procedure_te": [
+      "https://ts.meeseva.telangana.gov.in/ లో లేదా సమీప మీసేవ కేంద్రానికి వెళ్లండి.",
+      "కావలసిన సేవను ఎంచుకుని ఆధార్, ఇతర పత్రాలతో దరఖాస్తు చేసి రసీదు నంబర్ తీసుకోండి.",
+      "ఆన్‌లైన్‌లో స్టేటస్ చూసుకుని డిజిటల్ సంతకం గల సర్టిఫికెట్ డౌన్‌లోడ్ చేసుకోండి."
+    ],
+    "documents_required": [
+      "Aadhaar Card",
+      "Application-specific supporting proof (Ration Card / School Bonafide / Address Proof)",
+      "Active Mobile Number for OTP & SMS"
+    ],
+    "fees_and_timeline": "Nominal MeeSeva statutory user charge (typically ₹35–₹45 per certificate); SLA varies from 7 to 30 working days.",
+    "fees_and_timeline_te": "సాధారణ మీసేవ రుసుము (₹35–₹45) మరియు 7 నుండి 30 రోజుల్లోగా సర్టిఫికెట్ జారీ అవుతుంది.",
+    "helplines": [
+      "MeeSeva Toll-Free / Citizen Helpline: 1100 / 040-23352849",
+      "Portal: https://ts.meeseva.telangana.gov.in/"
+    ],
+    "keywords": [
+      "meeseva",
+      "mee seva",
+      "ts meeseva",
+      "telangana services",
+      "certificate",
+      "మీసేవ",
+      "తెలంగాణ"
+    ],
+    "source_name": "ESD (MeeSeva), Government of Telangana",
+    "source_url": "https://ts.meeseva.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-income-certificate",
+    "title": "How to Apply for Income Certificate in Telangana (MeeSeva)",
+    "title_te": "తెలంగాణలో ఆదాయ ధృవీకరణ పత్రం (Income Certificate) దరఖాస్తు విధానం",
+    "department": "Revenue Department (Tahsildar / MRO), Government of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Official MeeSeva procedure to obtain an Income Certificate certified by the Mandal Revenue Officer / Tahsildar in Telangana for scholarships (ePASS), fee reimbursement, EWS, and welfare schemes.",
+    "summary_te": "తెలంగాణలో ePASS స్కాలర్‌షిప్, ఫీజు రీయింబర్స్‌మెంట్ మరియు ప్రభుత్వ పథకాల కోసం తహశీల్దార్ (MRO) జారీ చేసే ఆదాయ ధృవీకరణ పత్రాన్ని మీసేవ ద్వారా పొందే విధానం.",
+    "eligibility_or_scope": "Permanent or bonafide residents of Telangana needing annual family income certification (generally valid for 1 financial year / current academic cycle).",
+    "eligibility_or_scope_te": "తెలంగాణ నివాసితులు చదువు, స్కాలర్‌షిప్ మరియు సంక్షేమ పథకాల కోసం దరఖాస్తు చేసుకోవచ్చు.",
+    "procedure": [
+      "Collect required proofs: Aadhaar Card, Telangana Ration Card / Food Security Card, Salary Slip or Self-Employed/Agriculture income declaration, and signed Application Form.",
+      "Visit your nearest Telangana MeeSeva Centre or log in to https://ts.meeseva.telangana.gov.in/ -> Revenue Department -> Income Certificate.",
+      "Enter family members' annual income breakdown carefully and submit scanned documents.",
+      "Pay nominal fee (~₹45) and collect the MeeSeva Application Number.",
+      "After Mandal Revenue Inspector (RI) / Tahsildar field verification (typically 7 working days), download digitally signed Income Certificate from MeeSeva or T-App Folio."
+    ],
+    "procedure_te": [
+      "ఆధార్ కార్డు, రేషన్ కార్డు, జీతం/ఆదాయ వివరాలు మరియు దరఖాస్తు ఫారం సిద్ధం చేసుకోండి.",
+      "సమీప తెలంగాణ మీసేవ కేంద్రం ద్వారా లేదా ts.meeseva.telangana.gov.in లో రెవెన్యూ విభాగం -> ఇన్‌కమ్ సర్టిఫికెట్ ఎంచుకుని దరఖాస్తు చేయండి.",
+      "ఫీజు చెల్లించి అప్లికేషన్ నంబర్ గల రసీదు తీసుకోండి.",
+      "మండల రెవెన్యూ ఇన్స్పెక్టర్/తహశీల్దార్ పరిశీలన అనంతరం (సాధారణంగా 7 పనిదినాల్లో) మీసేవ నుండి సర్టిఫికెట్ డౌన్‌లోడ్ చేసుకోండి."
+    ],
+    "documents_required": [
+      "Signed Application Form",
+      "Aadhaar Card of Applicant & Parent/Head",
+      "Telangana Ration Card / Food Security Card",
+      "Salary Certificate / Pay Slip / IT Return or Agricultural Land Passbook (where applicable)"
+    ],
+    "fees_and_timeline": "Approx. ₹45 MeeSeva fee; Statutory Citizen Charter SLA: 7 working days.",
+    "fees_and_timeline_te": "సుమారు ₹45 రుసుము; 7 పని దినాల్లో జారీ.",
+    "helplines": [
+      "Telangana MeeSeva Portal: https://ts.meeseva.telangana.gov.in/",
+      "Mandal Tahsildar (MRO) Office",
+      "T-App Folio Mobile App"
+    ],
+    "keywords": [
+      "income certificate",
+      "telangana income",
+      "meeseva income",
+      "tahsildar",
+      "mro",
+      "aadaayam",
+      "ఆదాయ ధృవీకరణ",
+      "ఇన్‌కమ్ సర్టిఫికెట్"
+    ],
+    "source_name": "Revenue Department & MeeSeva, Govt of Telangana",
+    "source_url": "https://ts.meeseva.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-caste-certificate",
+    "title": "Telangana Integrated Community / Caste Certificate (SC, ST, BC)",
+    "title_te": "తెలంగాణ కుల / సమగ్ర ధృవీకరణ పత్రం (Caste Certificate - MeeSeva)",
+    "department": "Revenue Department (Tahsildar / MRO), Government of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Procedure for obtaining an Integrated Certificate (confirming Caste, Nativity, and Date of Birth) for SC, ST, and BC citizens through Telangana MeeSeva.",
+    "summary_te": "తెలంగాణలో SC, ST, BC పౌరులు విద్య, ఉద్యోగాలు మరియు స్కాలర్‌షిప్‌ల కోసం మీసేవ ద్వారా సమగ్ర కుల, నివాస ధృవీకరణ పత్రం పొందే విధానం.",
+    "eligibility_or_scope": "Telangana residents belonging to notified SC, ST, or BC communities (note: BC Creamy Layer/OBC Central certificate is issued separately as OBC NCL).",
+    "eligibility_or_scope_te": "తెలంగాణ రాష్ట్రంలో నివసించే SC, ST, BC వర్గాల పౌరులు.",
+    "procedure": [
+      "Obtain previously issued family/parent caste certificate (if available) or school transfer/bonafide certificate showing community.",
+      "Apply under 'Integrated Certificate (Caste-Nativity-DOB)' at any Telangana MeeSeva Centre.",
+      "Pay nominal fee (~₹45) and track application ID.",
+      "Attend RI/VRO/Tahsildar inquiry if requested; download digitally signed certificate within ~30 days (permanent validity for SC/ST/BC; NCL renewed periodically)."
+    ],
+    "procedure_te": [
+      "తల్లిదండ్రుల లేదా బంధువుల పాత కుల ధృవీకరణ పత్రం మరియు స్కూల్ స్టడీ సర్టిఫికెట్ సిద్ధం చేసుకోండి.",
+      "మీసేవ కేంద్రంలో 'Integrated Certificate (Caste-Nativity-DOB)' కోసం దరఖాస్తు చేయండి.",
+      "రెవెన్యూ అధికారి విచారణ అనంతరం ~30 రోజుల్లో సర్టిఫికెట్ పొందవచ్చు."
+    ],
+    "documents_required": [
+      "Application Form",
+      "Parent/Relative Previous Caste Certificate (if issued)",
+      "SSC Marks Memo / School Bonafide / Birth Certificate",
+      "Aadhaar Card & Ration Card"
+    ],
+    "fees_and_timeline": "Approx. ₹45 MeeSeva fee; SLA: up to 30 days.",
+    "fees_and_timeline_te": "సుమారు ₹45 రుసుము; 30 రోజుల్లోగా జారీ.",
+    "helplines": [
+      "Telangana MeeSeva: https://ts.meeseva.telangana.gov.in/"
+    ],
+    "keywords": [
+      "caste certificate",
+      "community certificate",
+      "integrated certificate",
+      "obc",
+      "sc",
+      "st",
+      "bc",
+      "కుల ధృవీకరణ",
+      "మీసేవ"
+    ],
+    "source_name": "Revenue Department & MeeSeva, Govt of Telangana",
+    "source_url": "https://ts.meeseva.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-residence-certificate",
+    "title": "Telangana Residence / Nativity Certificate Application",
+    "title_te": "తెలంగాణ నివాస ధృవీకరణ పత్రం (Residence Certificate)",
+    "department": "Revenue Department, Government of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Official guide to obtaining a Residence / Nativity Certificate in Telangana via MeeSeva to prove local residential status for admissions, state jobs, and welfare benefits.",
+    "summary_te": "తెలంగాణలో విద్యా ప్రవేశాలు, ఉద్యోగాలు మరియు పథకాల కోసం మీసేవ ద్వారా నివాస ధృవీకరణ పత్రం పొందే విధానం.",
+    "eligibility_or_scope": "Citizens residing in a Telangana village, town, or municipal ward for the required statutory duration.",
+    "eligibility_or_scope_te": "తెలంగాణలోని గ్రామం లేదా పట్టణంలో నివసించే పౌరులు.",
+    "procedure": [
+      "Prepare proof of continuous residence (Ration Card, Electricity Bill, House Tax Receipt, or 4–7 years School Study Certificates).",
+      "Submit Residence Certificate application at Telangana MeeSeva Centre with Aadhaar & Passport Photo.",
+      "Track application ID until Tahsildar digital approval (typically 7–15 days)."
+    ],
+    "procedure_te": [
+      "రేషన్ కార్డు, కరెంట్ బిల్లు, ఇంటి పన్ను రసీదు లేదా స్టడీ సర్టిఫికెట్లతో మీసేవలో దరఖాస్తు చేయండి.",
+      "తహశీల్దార్ ఆమోదం తర్వాత సర్టిఫికెట్ డౌన్‌లోడ్ చేసుకోండి."
+    ],
+    "documents_required": [
+      "Aadhaar Card",
+      "Ration Card / Electricity Bill / House Tax / Lease Deed",
+      "School Bonafide / Study Certificates",
+      "Passport Photo"
+    ],
+    "fees_and_timeline": "Approx. ₹45 MeeSeva charge; SLA ~7–15 working days.",
+    "fees_and_timeline_te": "సుమారు ₹45 రుసుము; 7–15 రోజుల్లో జారీ.",
+    "helplines": [
+      "Telangana MeeSeva: https://ts.meeseva.telangana.gov.in/"
+    ],
+    "keywords": [
+      "residence certificate",
+      "nativity certificate",
+      "domicile",
+      "telangana residence",
+      "నివాస ధృవీకరణ"
+    ],
+    "source_name": "Revenue Department & MeeSeva, Govt of Telangana",
+    "source_url": "https://ts.meeseva.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-birth-death-certificates",
+    "title": "Birth & Death Certificates in Telangana (GHMC, Municipal & MeeSeva)",
+    "title_te": "తెలంగాణలో జనన & మరణ ధృవీకరణ పత్రాలు (Birth & Death Certificates)",
+    "department": "GHMC / CDMA Municipalities / Panchayat Raj / MeeSeva, Govt of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Registration and issuance of Birth and Death certificates across Hyderabad (GHMC), urban municipalities (CDMA), and Gram Panchayats in Telangana.",
+    "summary_te": "హైదరాబాద్ (GHMC), మున్సిపాలిటీలు మరియు గ్రామ పంచాయతీలలో జనన మరియు మరణ ధృవీకరణ పత్రాల నమోదు, పేరు చేర్పు మరియు సర్టిఫికెట్ పొందే విధానం.",
+    "eligibility_or_scope": "Every birth or death occurring in Telangana hospitals or residences must be registered within 21 days under the Registration of Births & Deaths Act.",
+    "eligibility_or_scope_te": "ఆసుపత్రిలో లేదా ఇంట్లో జరిగిన జననం/మరణాన్ని 21 రోజుల్లోపు నమోదు చేయాలి.",
+    "procedure": [
+      "Hospital births/deaths are usually reported digitally by the hospital to GHMC / Municipal Registrar / Panchayat.",
+      "To obtain official signed copies, apply via MeeSeva (CDM/GHMC Birth & Death Certificate service), ghmc.gov.in, or crsorgi.gov.in.",
+      "For adding child's name after registration or delayed registration (>1 year), submit MeeSeva Non-Availability / Delayed Registration application with hospital slip and RDO/SDM order."
+    ],
+    "procedure_te": [
+      "ఆసుపత్రి ఇచ్చిన రికార్డు ఆధారంగా మీసేవ లేదా GHMC / మున్సిపల్ పోర్టల్‌లో సర్టిఫికెట్ కోసం దరఖాస్తు చేయండి.",
+      "బిడ్డ పేరు చేర్చడానికి లేదా ఆలస్యమైన నమోదుకు (1 సంవత్సరం దాటితే RDO అనుమతితో) మీసేవలో దరఖాస్తు చేయాలి."
+    ],
+    "documents_required": [
+      "Hospital Birth/Death Discharge Slip",
+      "Parents' Aadhaar Cards & Marriage Proof (Birth)",
+      "Applicant ID & Medical Cause of Death Form (Death)",
+      "RDO Proceedings if delayed >1 year"
+    ],
+    "fees_and_timeline": "Free registration within 21 days; nominal MeeSeva print/service fee for certified copies (~7–15 days).",
+    "fees_and_timeline_te": "21 రోజుల్లోపు నమోదు ఉచితం; సర్టిఫికెట్ ప్రతి కోసం నామమాత్రపు మీసేవ రుసుము.",
+    "helplines": [
+      "GHMC Portal: https://www.ghmc.gov.in/",
+      "MeeSeva: https://ts.meeseva.telangana.gov.in/",
+      "CRS India: https://crsorgi.gov.in/"
+    ],
+    "keywords": [
+      "birth certificate",
+      "death certificate",
+      "ghmc birth",
+      "meeseva birth",
+      "జనన ధృవీకరణ",
+      "మరణ ధృవీకరణ"
+    ],
+    "source_name": "GHMC & CDMA / MeeSeva Telangana",
+    "source_url": "https://ts.meeseva.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-ration-card-epds",
+    "title": "Telangana Ration Card / Food Security Card (EPDS Telangana)",
+    "title_te": "తెలంగాణ రేషన్ కార్డు / ఆహార భద్రతా కార్డు (EPDS సేవలు)",
+    "department": "Department of Consumer Affairs, Food & Civil Supplies, Govt of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Search Food Security Card (FSC) details, track MeeSeva ration card member addition/deletion/new card requests, and verify monthly PDS rice quota on EPDS Telangana.",
+    "summary_te": "తెలంగాణ ఆహార భద్రతా కార్డు (రేషన్ కార్డు) స్టేటస్, కుటుంబ సభ్యుల చేర్పు/తొలగింపు మరియు ప్రతి నెలా రేషన్ పంపిణీ వివరాలు చూసుకునే విధానం.",
+    "eligibility_or_scope": "Low-income Telangana resident households holding or applying for White Food Security / Antyodaya / Annapurna Ration Cards.",
+    "eligibility_or_scope_te": "తెలంగాణలో నివసించే అర్హత గల తెల్ల రేషన్ కార్డు కుటుంబాలు.",
+    "procedure": [
+      "Check active Ration Card status and member list online at https://epds.telangana.gov.in/ under 'FSC Search'.",
+      "To apply for new Food Security Card, add newborn child/spouse, transfer card, or correct details, submit application via MeeSeva or Praja Palana / Civil Supplies ASO counter.",
+      "Submit Aadhaar cards, marriage/birth proof, and existing FSC number; collect MeeSeva Application Number for ASO/Tahsildar verification."
+    ],
+    "procedure_te": [
+      "https://epds.telangana.gov.in/ లో 'FSC Search' ద్వారా మీ కార్డు వివరాలను తనిఖీ చేసుకోండి.",
+      "కొత్త కార్డు లేదా సభ్యుల చేర్పు/మార్పుల కోసం మీసేవ ద్వారా లేదా సివిల్ సప్లైస్ కార్యాలయంలో దరఖాస్తు చేయండి."
+    ],
+    "documents_required": [
+      "Existing FSC/Ration Card Number (for updates)",
+      "Aadhaar Cards of all Family Members",
+      "Marriage/Birth Certificate (for additions)",
+      "Income & Address Proof"
+    ],
+    "fees_and_timeline": "Nominal MeeSeva fee (~₹45); subject to Civil Supplies ASO/Tahsildar field verification.",
+    "fees_and_timeline_te": "నామమాత్రపు మీసేవ రుసుము; పౌర సరఫరాల శాఖ తనిఖీ తర్వాత ఆమోదం.",
+    "helplines": [
+      "EPDS Telangana Portal: https://epds.telangana.gov.in/",
+      "Civil Supplies Toll-Free Helpline: 1967 / 1800-425-00333"
+    ],
+    "keywords": [
+      "ration card",
+      "fsc",
+      "epds telangana",
+      "food security card",
+      "member add",
+      "రేషన్ కార్డు",
+      "ఆహార భద్రత"
+    ],
+    "source_name": "Civil Supplies Department, Government of Telangana",
+    "source_url": "https://epds.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-cheyutha-pensions-service",
+    "title": "Telangana Cheyutha (Aasara) Social Security Pensions Portal",
+    "title_te": "తెలంగాణ చేయూత (ఆసరా) సామాజిక భద్రతా పింఛన్ల సేవలు",
+    "department": "Society for Elimination of Rural Poverty (SERP), Govt of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "State social security pension system supporting poor senior citizens, widows, persons with disabilities (SADAREM), toddy tappers, handloom weavers, beedi workers, single women, and dialysis/filaria patients.",
+    "summary_te": "వృద్ధులు, వితంతువులు, దివ్యాంగులు, కల్లుగీత, చేనేత, బీడీ కార్మికులు, ఒంటరి మహిళలు మరియు డయాలసిస్ బాధితులకు తెలంగాణ ప్రభుత్వం అందించే నెలవారీ పింఛన్ల సేవలు.",
+    "eligibility_or_scope": "Eligible BPL / White Ration Card Telangana residents across notified pension categories.",
+    "eligibility_or_scope_te": "తెలంగాణలో తెల్ల రేషన్ కార్డు కలిగి అర్హతగల వర్గాలకు చెందిన పౌరులు.",
+    "procedure": [
+      "Verify pension status and sanction details on https://www.cheyutha.telangana.gov.in/.",
+      "Apply via Praja Palana / Gram Panchayat / MPDO (rural) or Municipal Commissioner (urban) with Aadhaar, Ration Card, and category proof (Age / Death / SADAREM certificate)."
+    ],
+    "procedure_te": [
+      "https://www.cheyutha.telangana.gov.in/ లో పింఛను స్థితిని పరిశీలించుకోవచ్చు.",
+      "గ్రామ పంచాయతీ/MPDO లేదా మున్సిపల్ కార్యాలయంలో ఆధార్, రేషన్ కార్డు మరియు సంబంధిత ధృవీకరణ పత్రంతో దరఖాస్తు చేయండి."
+    ],
+    "documents_required": [
+      "Aadhaar Card",
+      "Telangana Ration Card",
+      "Age Proof / Husband Death Certificate / SADAREM Disability Certificate",
+      "Bank Account Passbook"
+    ],
+    "fees_and_timeline": "Free government application; monthly DBT/biometric disbursement post-sanction.",
+    "fees_and_timeline_te": "దరఖాస్తు ఉచితం; ఆమోదం తర్వాత ప్రతి నెలా పింఛను అందుతుంది.",
+    "helplines": [
+      "Cheyutha Portal: https://www.cheyutha.telangana.gov.in/",
+      "Local MPDO / Municipal Office"
+    ],
+    "keywords": [
+      "cheyutha",
+      "aasara",
+      "telangana pension",
+      "sadarem",
+      "widow",
+      "చేయూత",
+      "ఆసరా పింఛన్"
+    ],
+    "source_name": "SERP, Rural Development Dept, Govt of Telangana",
+    "source_url": "https://www.cheyutha.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-rajiv-aarogyasri-health",
+    "title": "Telangana Rajiv Aarogyasri Health Coverage (Up to ₹10 Lakh)",
+    "title_te": "తెలంగాణ రాజీవ్ ఆరోగ్యశ్రీ వైద్య బీమా (₹10 లక్షల వరకు నగదు రహిత చికిత్స)",
+    "department": "Aarogyasri Health Care Trust, Government of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Cashless inpatient hospital care up to ₹10 Lakh per BPL family per year across network government and private corporate hospitals in Telangana for 1,600+ medical and surgical therapies.",
+    "summary_te": "తెలంగాణలోని తెల్ల రేషన్ కార్డు కుటుంబాలకు నెట్‌వర్క్ ప్రభుత్వ మరియు ప్రైవేట్ కార్పొరేట్ ఆసుపత్రులలో ఏటా ₹10 లక్షల వరకు ఉచిత నగదు రహిత శస్త్రచికిత్సలు మరియు వైద్య సేవలు.",
+    "eligibility_or_scope": "Families holding a valid Telangana White Ration / Food Security Card.",
+    "eligibility_or_scope_te": "తెలంగాణ తెల్ల రేషన్ / ఆహార భద్రతా కార్డు ఉన్న కుటుంబాలు.",
+    "procedure": [
+      "Verify hospital empanelment and card eligibility via Arogyasri Health Care Trust / Aarogyamithra kiosk.",
+      "Visit any network hospital with your White Ration Card & Aadhaar Card; meet the 'Aarogyamithra' helpdesk for cashless pre-authorization.",
+      "Post-treatment follow-up medicines and diagnostic support are covered for listed packages."
+    ],
+    "procedure_te": [
+      "తెల్ల రేషన్ కార్డు మరియు ఆధార్ కార్డుతో నెట్‌వర్క్ ఆసుపత్రిలోని 'ఆరోగ్యమిత్ర' కౌంటర్‌ను సంప్రదించండి.",
+      "ఆసుపత్రి పరిశీలన తర్వాత ₹10 లక్షల వరకు ఉచిత చికిత్సకు ప్రీ-ఆథరైజేషన్ అందుతుంది."
+    ],
+    "documents_required": [
+      "Telangana White Ration / Food Security Card",
+      "Aadhaar Card of Patient",
+      "Medical Diagnostic Reports / Referral"
+    ],
+    "fees_and_timeline": "100% cashless for covered procedures; emergency pre-authorization processed immediately.",
+    "fees_and_timeline_te": "నమోదిత చికిత్సలకు పూర్తిగా ఉచితం (నగదు రహితం).",
+    "helplines": [
+      "Aarogyasri Helpline: 104 / 1800-599-104",
+      "Health Department Portal: https://www.telangana.gov.in/"
+    ],
+    "keywords": [
+      "aarogyasri",
+      "rajiv aarogyasri",
+      "10 lakh health",
+      "arogyamithra",
+      "ఆరోగ్యశ్రీ",
+      "వైద్యం"
+    ],
+    "source_name": "Aarogyasri Health Care Trust, Govt of Telangana",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-ghmc-civic-services",
+    "title": "GHMC Citizen Services, Property Tax & MyGHMC Grievances",
+    "title_te": "జీహెచ్‌ఎంసీ (GHMC) పౌర సేవలు, ఆస్తి పన్ను & ఫిర్యాదులు",
+    "department": "Greater Hyderabad Municipal Corporation (GHMC)",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Official municipal services in Hyderabad covering property tax payment & PTIN assessment, trade licenses, sanitation/drainage/streetlight complaints, and building permissions.",
+    "summary_te": "హైదరాబాద్ నగరంలో ఆస్తి పన్ను (PTIN) చెల్లింపు, చెత్త/డ్రైనేజీ/వీధి దీపాల ఫిర్యాదులు, ట్రేడ్ లైసెన్సులు మరియు భవన నిర్మాణ అనుమతుల సేవలు.",
+    "eligibility_or_scope": "Citizens, property owners, tenants, and businesses within GHMC limits.",
+    "eligibility_or_scope_te": "హైదరాబాద్ (GHMC) పరిధిలోని నివాసితులు మరియు ఆస్తి యజమానులు.",
+    "procedure": [
+      "Access https://www.ghmc.gov.in/ or MyGHMC Mobile App for property tax, trade license renewal, or citizen grievance registration.",
+      "For sanitation, pothole, mosquito fogging, stray dog, or drainage issues, lodge geotagged photo complaint via MyGHMC app or call 040-21111111.",
+      "Use TS-bPASS (tgbpass.telangana.gov.in) for residential building permissions."
+    ],
+    "procedure_te": [
+      "https://www.ghmc.gov.in/ లేదా MyGHMC యాప్ ద్వారా ఆస్తి పన్ను చెల్లింపు లేదా ఫోటోతో ఫిర్యాదు నమోదు చేయండి.",
+      "సహాయం కోసం 040-21111111 GHMC హెల్ప్‌లైన్‌కు కాల్ చేయండి."
+    ],
+    "documents_required": [
+      "PTIN Number (for property tax)",
+      "Sale Deed / Occupancy Details",
+      "Photo & Location (for civic grievance)"
+    ],
+    "fees_and_timeline": "Grievance registration is free; municipal fee applies for property tax/trade licenses.",
+    "fees_and_timeline_te": "పౌర ఫిర్యాదుల నమోదు ఉచితం.",
+    "helplines": [
+      "GHMC 24x7 Call Centre: 040-21111111",
+      "Portal: https://www.ghmc.gov.in/"
+    ],
+    "keywords": [
+      "ghmc",
+      "hyderabad",
+      "property tax",
+      "ptin",
+      "myghmc",
+      "garbage",
+      "streetlight",
+      "జీహెచ్ఎంసీ"
+    ],
+    "source_name": "Greater Hyderabad Municipal Corporation (GHMC)",
+    "source_url": "https://www.ghmc.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-land-records-bhu-bharati",
+    "title": "Telangana Land Records, Passbooks & Revenue Services (Bhu Bharati / Dharani)",
+    "title_te": "తెలంగాణ భూ రికార్డులు, పట్టాదారు పాస్‌బుక్ & భూ భారతి / ధరణి సేవలు",
+    "department": "Chief Commissioner of Land Administration (CCLA), Govt of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Official framework for viewing agricultural land ROR-1B records, survey numbers, e-Pattadar Passbook, mutation/succession status, and certified EC/deeds in Telangana.",
+    "summary_te": "తెలంగాణలో వ్యవసాయ భూమి సర్వే నంబర్లు, ROR-1B రికార్డులు, ఈ-పట్టాదారు పాస్‌బుక్, మ్యుటేషన్ మరియు రిజిస్ట్రేషన్ సేవలకు సంబంధించిన అధికారిక విధానం.",
+    "eligibility_or_scope": "Agricultural and non-agricultural property owners, farmers, and heirs in Telangana.",
+    "eligibility_or_scope_te": "తెలంగాణలోని భూ యజమానులు మరియు వారసులు.",
+    "procedure": [
+      "Search land status and survey details via official Telangana Land Records Portal (Bhu Bharati / Dharani).",
+      "For mutation, succession, grievance rectification, or certified copy, book slot / submit grievance via MeeSeva or District Collectorate / Tahsildar counter.",
+      "Keep Registered Sale Deed, Link Documents, Pattadar Passbook, and Aadhaar ready."
+    ],
+    "procedure_te": [
+      "అధికారిక తెలంగాణ భూ భారతి / ధరణి పోర్టల్‌లో మీ సర్వే నంబర్ మరియు ROR-1B వివరాలను పరిశీలించండి.",
+      "పేరు మార్పు (మ్యుటేషన్), వారసత్వం లేదా సవరణల కోసం మీసేవ లేదా తహశీల్దార్ కార్యాలయం ద్వారా దరఖాస్తు చేయండి."
+    ],
+    "documents_required": [
+      "Registered Sale Deed / Title Deed",
+      "Existing e-Pattadar Passbook / Khata No.",
+      "Aadhaar Card",
+      "Family Member Certificate (for succession)"
+    ],
+    "fees_and_timeline": "Statutory stamp duty/registration fees for deeds; nominal MeeSeva fee for EC / ROR certified extracts.",
+    "fees_and_timeline_te": "రిజిస్ట్రేషన్లకు చట్టబద్ధమైన స్టాంప్ డ్యూటీ; నకలు/EC లకు నామమాత్రపు మీసేవ ఫీజు.",
+    "helplines": [
+      "Telangana Land / Bhu Bharati / Dharani Official Portal",
+      "District Collectorate / MRO Revenue Office"
+    ],
+    "keywords": [
+      "land records",
+      "dharani",
+      "bhu bharati",
+      "pattadar passbook",
+      "ror",
+      "survey number",
+      "mutation",
+      "భూమి",
+      "ధరణి",
+      "భూ భారతి"
+    ],
+    "source_name": "CCLA Revenue Department, Govt of Telangana",
+    "source_url": "https://dharani.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-electricity-tgspdcl",
+    "title": "Telangana Electricity Services, Gruha Jyothi & Power Complaints (TGSPDCL / TGNPDCL)",
+    "title_te": "తెలంగాణ విద్యుత్ సేవలు, గృహ జ్యోతి & కరెంట్ ఫిర్యాదులు (TGSPDCL / TGNPDCL)",
+    "department": "TGSPDCL (Southern) & TGNPDCL (Northern), Govt of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Manage electricity bills, apply for new service connection or name/load change, verify Gruha Jyothi 200-unit subsidy, and report power outages in Telangana.",
+    "summary_te": "తెలంగాణలో కొత్త కరెంట్ మీటర్ దరఖాస్తు, పేరు మార్పు, బిల్లు చెల్లింపు, గృహ జ్యోతి 200 యూనిట్ల జీరో బిల్లు మరియు విద్యుత్ అంతరాయ ఫిర్యాదుల విధానం.",
+    "eligibility_or_scope": "Electricity consumers under TGSPDCL (Hyderabad/Southern Districts) or TGNPDCL (Northern Districts).",
+    "eligibility_or_scope_te": "TGSPDCL మరియు TGNPDCL పరిధిలోని వినియోగదారులు.",
+    "procedure": [
+      "Visit https://tgsouthernpower.org/ (TGSPDCL) or tgnpdcl.com for online bill view, payment, and new connection status.",
+      "Apply for new domestic meter, title transfer, or load enhancement via MeeSeva or official DISCOM CSC portal.",
+      "Report transformer/power outage anytime at 1912 (Electricity Toll-Free Emergency Helpline)."
+    ],
+    "procedure_te": [
+      "https://tgsouthernpower.org/ ద్వారా బిల్లులు చూసి చెల్లించండి.",
+      "కొత్త కనెక్షన్ లేదా పేరు మార్పు కోసం మీసేవ / విద్యుత్ కస్టమర్ సర్వీస్ సెంటర్‌లో దరఖాస్తు చేయండి.",
+      "కరెంట్ అంతరాయాలు లేదా తీగల సమస్యలపై 1912 కు కాల్ చేయండి."
+    ],
+    "documents_required": [
+      "Unique Service Connection (USC) Number",
+      "Aadhaar & Ownership / Rental Proof",
+      "Telangana White Ration Card (for Gruha Jyothi 200 units)"
+    ],
+    "fees_and_timeline": "Power outage complaints are free (1912); new domestic service deposits follow TSERC tariff.",
+    "fees_and_timeline_te": "విద్యుత్ ఫిర్యాదులు ఉచితం (1912).",
+    "helplines": [
+      "Electricity Emergency Helpline: 1912",
+      "TGSPDCL Portal: https://tgsouthernpower.org/"
+    ],
+    "keywords": [
+      "electricity",
+      "tgspdcl",
+      "tgnpdcl",
+      "1912",
+      "power bill",
+      "new meter",
+      "gruha jyothi",
+      "విద్యుత్",
+      "కరెంట్"
+    ],
+    "source_name": "TGSPDCL / Energy Department, Govt of Telangana",
+    "source_url": "https://tgsouthernpower.org/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-water-hmwssb",
+    "title": "Hyderabad Water Supply & Sewerage Services (HMWSSB)",
+    "title_te": "హైదరాబాద్ తాగునీటి & డ్రైనేజీ సేవలు (HMWSSB జలమండలి)",
+    "department": "Hyderabad Metropolitan Water Supply & Sewerage Board (HMWSSB)",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Official water services in Hyderabad covering bill payments via CAN number, 20,000-litre free domestic water scheme (with Aadhaar seeding), water tanker booking, and sewerage complaints.",
+    "summary_te": "హైదరాబాద్‌లో CAN నంబర్ ద్వారా నీటి బిల్లు చెల్లింపు, 20,000 లీటర్ల ఉచిత తాగునీటి పథకం (ఆధార్ లింక్), వాటర్ ట్యాంకర్ బుకింగ్ మరియు డ్రైనేజీ ఫిర్యాదుల విధానం.",
+    "eligibility_or_scope": "Domestic and commercial water consumers across Hyderabad Metropolitan / ORR area.",
+    "eligibility_or_scope_te": "హైదరాబాద్ మెట్రోపాలిటన్ పరిధిలోని నీటి వినియోగదారులు.",
+    "procedure": [
+      "Log on to https://www.hyderabadwater.gov.in/ using your 9-digit CAN (Customer Account Number).",
+      "Book water tankers, download bills, or register water leakage/sewerage overflow complaints via portal/app or 155313.",
+      "To avail 20 KL free monthly domestic water, complete Aadhaar e-KYC & functional water meter linking."
+    ],
+    "procedure_te": [
+      "https://www.hyderabadwater.gov.in/ లో మీ CAN నంబర్‌తో బిల్లులు, ట్యాంకర్ బుకింగ్ లేదా ఫిర్యాదులు చేయండి.",
+      "నీటి/మురుగునీటి సమస్యల కోసం 155313 హెల్ప్‌లైన్‌కు కాల్ చేయండి."
+    ],
+    "documents_required": [
+      "CAN Number",
+      "Aadhaar Card (for 20 KL free water Aadhaar seeding)",
+      "Functional Water Meter"
+    ],
+    "fees_and_timeline": "Up to 20,000 litres/month free for Aadhaar-seeded metered domestic connections within GHMC/ORR; helpline complaints free.",
+    "fees_and_timeline_te": "ఆధార్ లింక్ చేసిన గృహ మీటర్లకు నెలకు 20,000 లీటర్ల వరకు ఉచిత నీరు.",
+    "helplines": [
+      "HMWSSB Metro Customer Care: 155313",
+      "Portal: https://www.hyderabadwater.gov.in/"
+    ],
+    "keywords": [
+      "water",
+      "hmwssb",
+      "tanker",
+      "can number",
+      "20000 litres",
+      "sewerage",
+      "155313",
+      "జలమండలి",
+      "నీటి బిల్లు"
+    ],
+    "source_name": "HMWSSB, Government of Telangana",
+    "source_url": "https://www.hyderabadwater.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-welfare-praja-palana",
+    "title": "Telangana State Welfare Portals & Six Guarantees Overview",
+    "title_te": "తెలంగాణ ప్రభుత్వ సంక్షేమ పోర్టల్స్ & ఆరు గ్యారెంటీల అవలోకనం",
+    "department": "Government of Telangana (Integrated Welfare Departments)",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Distinguishes Telangana State guarantees (Mahalakshmi, Rythu Bharosa, Gruha Jyothi, Indiramma Indlu, Yuva Vikasam, Cheyutha) from Central schemes and explains Praja Palana verification channels.",
+    "summary_te": "కేంద్ర ప్రభుత్వ పథకాలకు భిన్నంగా తెలంగాణ రాష్ట్ర ప్రభుత్వం అమలు చేస్తున్న మహాలక్ష్మి, రైతు భరోసా, గృహ జ్యోతి, ఇందిరమ్మ ఇండ్లు మరియు చేయూత పథకాల వివరాలు & దరఖాస్తు మార్గాలు.",
+    "eligibility_or_scope": "Permanent residents of Telangana holding Aadhaar and eligible White Ration Card / Praja Palana record.",
+    "eligibility_or_scope_te": "తెలంగాణలో శాశ్వత నివాసం కలిగి అర్హత గల తెల్ల రేషన్ కార్డు కుటుంబాలు.",
+    "procedure": [
+      "Note distinction: Central schemes (PM-KISAN, PM-JAY, PMAY, PMUY) are administered by Central Ministries, while Telangana State schemes (Mahalakshmi, Gruha Jyothi, Indiramma Indlu, Cheyutha, Rajiv Aarogyasri, ePASS) are funded & managed by Govt of Telangana.",
+      "Track updates via https://www.telangana.gov.in/ or MPDO / Municipal Praja Palana Seva Kendras.",
+      "Update Aadhaar, Ration Card, and Bank NPCI seeding to ensure DBT credits do not fail."
+    ],
+    "procedure_te": [
+      "కేంద్ర పథకాలతో పాటు తెలంగాణ రాష్ట్ర పథకాలకు MPDO / మున్సిపల్ ప్రజా పాలన సేవా కేంద్రాలు మరియు telangana.gov.in పోర్టల్ ద్వారా వివరాలు తెలుసుకోవచ్చు.",
+      "DBT సాయం కోసం బ్యాంక్ ఖాతాకు ఆధార్ NPCI లింక్ తప్పనిసరి."
+    ],
+    "documents_required": [
+      "Praja Palana Acknowledgement Number",
+      "Aadhaar Card",
+      "Telangana White Ration Card",
+      "Bank Passbook"
+    ],
+    "fees_and_timeline": "Praja Palana & welfare enrollment at government counters is 100% free.",
+    "fees_and_timeline_te": "ప్రభుత్వ సేవా కేంద్రాలలో దరఖాస్తులు పూర్తిగా ఉచితం.",
+    "helplines": [
+      "Telangana Official Portal: https://www.telangana.gov.in/",
+      "MeeSeva Helpline: 1100"
+    ],
+    "keywords": [
+      "praja palana",
+      "six guarantees",
+      "telangana schemes",
+      "state vs central",
+      "ఆరు గ్యారెంటీలు",
+      "ప్రజా పాలన"
+    ],
+    "source_name": "Government of Telangana",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-epass-service-guide",
+    "title": "Telangana ePASS Scholarship Registration & Renewal Procedure",
+    "title_te": "తెలంగాణ ePASS స్కాలర్‌షిప్ దరఖాస్తు & రెన్యువల్ విధానం",
+    "department": "Backward Classes / SC / ST / Minority / Disabled Welfare Depts, Govt of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Complete guide for students in Telangana applying for Post-Matric, Pre-Matric, and Ambedkar Overseas Vidya Nidhi scholarships on telanganaepass.cgg.gov.in.",
+    "summary_te": "తెలంగాణ విద్యార్థులు పోస్ట్-మెట్రిక్, ప్రీ-మెట్రిక్ మరియు విదేశీ విద్యా నిధి స్కాలర్‌షిప్‌ల కోసం telanganaepass.cgg.gov.in లో దరఖాస్తు చేసుకునే విధానం.",
+    "eligibility_or_scope": "Telangana domicile students in recognized colleges/schools meeting caste & annual parental income ceilings (typically ₹1.5L–₹2L rural / ₹2L–₹2.5L urban).",
+    "eligibility_or_scope_te": "తెలంగాణ నివాసితులైన SC, ST, BC, EBC, మైనారిటీ మరియు దివ్యాంగ విద్యార్థులు.",
+    "procedure": [
+      "Obtain latest MeeSeva Income Certificate (Caste certificate if SC/ST/BC) before applying.",
+      "Visit https://telanganaepass.cgg.gov.in/ -> Post-Matric Scholarship Services -> Fresh or Renewal Registration.",
+      "Validate SSC details, CET allotment, Aadhaar, bank account (not joint/zero-kyc restricted), and MeeSeva certificate numbers.",
+      "Complete biometric authentication at MeeSeva/College and submit printed form + enclosures to college."
+    ],
+    "procedure_te": [
+      "ముందుగా మీసేవ నుండి తాజా ఆదాయ మరియు కుల ధృవీకరణ పత్రాలు తీసుకోండి.",
+      "https://telanganaepass.cgg.gov.in/ లో SSC వివరాలు, ఆధార్, బ్యాంక్ ఖాతా మరియు మీసేవ నంబర్లతో దరఖాస్తు చేయండి.",
+      "బయోమెట్రిక్ వెరిఫికేషన్ పూర్తి చేసి ప్రింటౌట్‌ను కళాశాలలో సమర్పించండి."
+    ],
+    "documents_required": [
+      "SSC Memo",
+      "MeeSeva Income & Caste Certificates",
+      "Aadhaar Card",
+      "Bank Passbook Front Page",
+      "CET Allotment / Bonafide Certificate",
+      "Ration Card (optional)"
+    ],
+    "fees_and_timeline": "Online registration is completely free; verification & release follow quarterly attendance confirmation.",
+    "fees_and_timeline_te": "ఆన్‌లైన్ దరఖాస్తు పూర్తిగా ఉచితం.",
+    "helplines": [
+      "Telangana ePASS Portal: https://telanganaepass.cgg.gov.in/",
+      "Helpline: 040-23390228 / District Welfare Officer"
+    ],
+    "keywords": [
+      "epass",
+      "telangana scholarship",
+      "post matric",
+      "fee reimbursement",
+      "cgg",
+      "ఈపాస్"
+    ],
+    "source_name": "Telangana ePASS Portal, Centre for Good Governance",
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-farmer-agriculture-services",
+    "title": "Telangana State Agricultural Assistance: Rythu Bharosa, Rythu Bima & Rythu Vedika",
+    "title_te": "తెలంగాణ రైతు సహాయ పథకాలు: రైతు భరోసా, రైతు బీమా & రైతు వేదిక",
+    "department": "Department of Agriculture & Cooperation, Government of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Overview of Telangana State agricultural support including Rythu Bharosa seasonal investment grants, Rythu Bima ₹5 Lakh farmer life insurance, crop loan support, and cluster Rythu Vedika advisory.",
+    "summary_te": "తెలంగాణ రైతులకు రైతు భరోసా సాగు పెట్టుబడి సాయం, రైతు బీమా ₹5 లక్షల జీవిత బీమా మరియు రైతు వేదికల ద్వారా అందుతున్న వ్యవసాయ సహాయ సేవలు.",
+    "eligibility_or_scope": "Cultivable agricultural landholders (and notified beneficiary categories) in Telangana aged 18–59 for Rythu Bima.",
+    "eligibility_or_scope_te": "తెలంగాణలోని సాగు భూమి గల రైతులు (రైతు బీమాకు 18–59 ఏళ్ల వయసు నిబంధన వర్తిస్తుంది).",
+    "procedure": [
+      "Contact your cluster Agriculture Extension Officer (AEO) at the local Rythu Vedika with Pattadar Passbook & Aadhaar.",
+      "For Rythu Bima (₹5 Lakh life insurance paid 100% by State Govt), ensure enrollment & nominee details are updated annually with the AEO.",
+      "Keep bank account active and Aadhaar NPCI-mapped for direct investment transfer."
+    ],
+    "procedure_te": [
+      "మీ గ్రామంలోని రైతు వేదిక వద్ద వ్యవసాయ విస్తరణ అధికారి (AEO) ని పట్టాదారు పాస్‌బుక్, ఆధార్‌తో సంప్రదించండి.",
+      "రైతు బీమా (₹5 లక్షల జీవిత బీమా - ప్రీమియం ప్రభుత్వమే చెల్లిస్తుంది) కోసం నామినీ వివరాలను ప్రతి ఏడాది నవీకరించుకోండి."
+    ],
+    "documents_required": [
+      "Telangana Pattadar Passbook",
+      "Aadhaar Card",
+      "Bank Passbook (NPCI Seeded)",
+      "Nominee Aadhaar (for Rythu Bima)"
+    ],
+    "fees_and_timeline": "Zero premium for Rythu Bima (borne by Govt of Telangana); ₹5 Lakh paid to nominee within days upon claim verification.",
+    "fees_and_timeline_te": "రైతు బీమా ప్రీమియం పూర్తిగా ప్రభుత్వమే చెల్లిస్తుంది; రైతుకు ఎటువంటి ఖర్చు ఉండదు.",
+    "helplines": [
+      "Telangana Agriculture Dept: https://www.telangana.gov.in/",
+      "Kisan Call Centre: 1800-180-1551"
+    ],
+    "keywords": [
+      "rythu bharosa",
+      "rythu bima",
+      "rythu vedika",
+      "telangana farmer",
+      "aeo",
+      "రైతు భరోసా",
+      "రైతు బీమా"
+    ],
+    "source_name": "Department of Agriculture, Government of Telangana",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tg-tapp-folio-and-police",
+    "title": "Telangana T-App Folio, Citizen Police & Emergency Services",
+    "title_te": "తెలంగాణ T-App ఫోలియో, సిటిజన్ పోలీస్ & అత్యవసర సేవలు",
+    "department": "ITE&C & Telangana Police, Government of Telangana",
+    "category": "Telangana Citizen Services",
+    "government_level": "Telangana State",
+    "summary": "Unified Telangana mobile gateway (T-App Folio) accessing MeeSeva certificates, e-challans, RTA digital docs, and Telangana Police citizen services (Zero FIR, HawkEye, 100/112, She Teams).",
+    "summary_te": "మీసేవ సర్టిఫికెట్లు, వాహన చలాన్లు ఒకే చోట పొందే T-App ఫోలియో మరియు తెలంగాణ పోలీసుల 100/112, షీ టీమ్స్, హాక్-ఐ (HawkEye) భద్రతా సేవలు.",
+    "eligibility_or_scope": "All Telangana citizens & commuters.",
+    "eligibility_or_scope_te": "తెలంగాణలోని పౌరులు మరియు ప్రయాణికులందరికీ వర్తిస్తుంది.",
+    "procedure": [
+      "Download T-App Folio (official Government of Telangana mobile app) to check MeeSeva application status, RTA records, and municipal services.",
+      "In emergencies or women's safety concerns, call 100 / 112 or report via Telangana Police HawkEye / She Teams.",
+      "Report online financial/cyber frauds on 1930 and https://cybercrime.gov.in."
+    ],
+    "procedure_te": [
+      "మీసేవ స్టేటస్ మరియు డిజిటల్ సేవల కోసం అధికారిక T-App Folio యాప్ ఉపయోగించండి.",
+      "అత్యవసర సహాయానికి 100 లేదా 112 కు కాల్ చేయండి."
+    ],
+    "documents_required": [
+      "Mobile Number OTP (for T-App Folio)",
+      "MeeSeva Transaction ID / Vehicle Number"
+    ],
+    "fees_and_timeline": "Free mobile access; emergency police/She Teams respond immediately.",
+    "fees_and_timeline_te": "యాప్ మరియు అత్యవసర పోలీస్ సహాయం పూర్తిగా ఉచితం.",
+    "helplines": [
+      "Telangana Police Emergency: 100 / 112",
+      "Telangana Cybercrime: 1930",
+      "TS Portal: https://www.telangana.gov.in/"
+    ],
+    "keywords": [
+      "t-app folio",
+      "telangana police",
+      "she teams",
+      "hawkeye",
+      "100",
+      "టీ యాప్ ఫోలియో"
+    ],
+    "source_name": "Government of Telangana & Telangana Police",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified_at": "2026-12-06"
+  }
+]

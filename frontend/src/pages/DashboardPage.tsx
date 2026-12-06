@@ -289,6 +289,34 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
   const isGeminiOnline = Boolean(
     health?.ai_provider?.is_available && health?.ai_provider?.is_configured
   );
+  const isBackupOnline = Boolean(
+    health?.backup_ai_provider?.is_available && health?.backup_ai_provider?.is_configured
+  );
+
+  const rawIndexStatus =
+    health?.knowledge_index_status ??
+    (kb ? (kb.index_ready === 1 ? 'ready' : undefined) : undefined);
+
+  const indexStatusLabel = !health
+    ? isTe ? 'తనిఖీ చేస్తోంది' : 'Checking'
+    : rawIndexStatus === 'ready'
+      ? isTe ? 'సిద్ధంగా ఉంది' : 'Ready'
+      : rawIndexStatus === 'partial'
+        ? isTe ? 'పాక్షికంగా సిద్ధం' : 'Partially Ready'
+        : rawIndexStatus === 'failed'
+          ? isTe ? 'విఫలమైంది' : 'Failed'
+          : rawIndexStatus === 'indexing'
+            ? isTe ? 'ఇండెక్స్ అవుతోంది' : 'Indexing'
+            : isTe ? 'పాత బ్యాకెండ్' : 'Outdated Backend';
+
+  const indexBadgeClass =
+    rawIndexStatus === 'ready' ? 'green' : rawIndexStatus === 'failed' ? 'red' : 'amber';
+
+  const processedDocsCount =
+    kb?.processed_documents_count ??
+    (kb?.document_guides_count ?? 0) + (kb?.telangana_services_count ?? 0);
+  const indexedDocsCount =
+    kb?.indexed_documents_count ?? kb?.searchable_documents_count ?? 0;
 
   const maxSessionCount = Math.max(1, ...sessionBreakdown.map((s) => s.count));
 
@@ -317,15 +345,15 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
         </button>
       </div>
 
-      {dataError && (
+      {(dataError || health?.knowledge_index_error) && (
         <div
           role="alert"
           style={{
             padding: '12px 16px',
             borderRadius: 'var(--radius-md)',
-            backgroundColor: 'var(--warning-subtle)',
-            border: '1px solid var(--warning-border)',
-            color: 'var(--warning)',
+            backgroundColor: health?.knowledge_index_status === 'failed' ? 'var(--error-subtle)' : 'var(--warning-subtle)',
+            border: `1px solid ${health?.knowledge_index_status === 'failed' ? 'var(--error-border)' : 'var(--warning-border)'}`,
+            color: health?.knowledge_index_status === 'failed' ? 'var(--error)' : 'var(--warning)',
             fontSize: '13px',
             display: 'flex',
             alignItems: 'center',
@@ -333,7 +361,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           }}
         >
           <AlertTriangle size={15} />
-          <span>{dataError}</span>
+          <span>{health?.knowledge_index_error || dataError}</span>
         </div>
       )}
 
@@ -384,44 +412,59 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           />
         </div>
 
-        {/* KPI 3: Bilingual Support */}
+        {/* KPI 3: FAQs & Processed Guides */}
         <div className="pg-panel pg-panel-interactive" style={{ padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '6px', flexWrap: 'wrap' }}>
             <span style={{ fontSize: '12.5px', fontWeight: 600, color: 'var(--text-secondary)' }}>
-              {isTe ? 'ద్విభాషా కవరేజ్' : 'Bilingual Coverage'}
+              {isTe ? 'FAQలు & ప్రాసెస్డ్ గైడ్లు' : 'FAQs & Processed Docs'}
             </span>
             <span className="pg-badge teal" style={{ fontSize: '10.5px', padding: '2px 8px' }}>
-              {bilingualStats.totalTe}/{bilingualStats.total} EN+తె
+              {processedDocsCount} {isTe ? 'గైడ్లు' : 'Guides'}
             </span>
           </div>
-          {loadingData && bilingualStats.total === 0 ? (
+          {loadingData && !health ? (
             <div className="pg-skeleton" style={{ height: '32px', width: '48%' }} />
           ) : (
             <div className="tabular-nums" style={{ fontSize: '26px', fontWeight: 800, lineHeight: 1.1 }}>
-              {bilingualStats.pct}%
+              {kb?.faq_count ?? 0}
+              <span style={{ fontSize: '12.5px', fontWeight: 600, color: 'var(--text-secondary)', marginLeft: '6px' }}>
+                FAQs · {kb?.document_guides_count ?? 0} Docs · {kb?.telangana_services_count ?? 0} TS
+              </span>
             </div>
           )}
           <MiniSparkline
-            values={[bilingualStats.schemesTe, bilingualStats.legalTe, bilingualStats.totalTe]}
+            values={[
+              kb?.schemes_count ?? schemes.length,
+              kb?.legal_resources_count ?? legalResources.length,
+              kb?.telangana_services_count ?? 0,
+              kb?.faq_count ?? 0,
+            ]}
             stroke="#2563EB"
             fillId="kpiBiGrad"
             fillColor="#2563EB"
           />
         </div>
 
-        {/* KPI 4: Session Queries & Service Status */}
+        {/* KPI 4: Indexed Docs, Readiness & Bilingual Coverage */}
         <div className="pg-panel pg-panel-interactive" style={{ padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '6px', flexWrap: 'wrap' }}>
             <span style={{ fontSize: '12.5px', fontWeight: 600, color: 'var(--text-secondary)' }}>
-              {isTe ? 'సెషన్ కార్యాచరణ' : 'Session Actions'}
+              {isTe ? 'ఇండెక్స్ పత్రాలు' : 'Indexed Docs'}
             </span>
-            <span className={`pg-badge ${isGeminiOnline ? 'green' : 'amber'}`} style={{ fontSize: '10.5px', padding: '2px 8px' }}>
-              {isGeminiOnline ? (isTe ? 'AI ఆన్‌లైన్' : 'AI Online') : (isTe ? 'లోకల్ సిద్ధం' : 'Offline Ready')}
+            <span className={`pg-badge ${indexBadgeClass}`} style={{ fontSize: '10.5px', padding: '2px 8px' }}>
+              {indexStatusLabel}
             </span>
           </div>
-          <div className="tabular-nums" style={{ fontSize: '26px', fontWeight: 800, lineHeight: 1.1 }}>
-            {activities.length}
-          </div>
+          {loadingData && !health ? (
+            <div className="pg-skeleton" style={{ height: '32px', width: '48%' }} />
+          ) : (
+            <div className="tabular-nums" style={{ fontSize: '26px', fontWeight: 800, lineHeight: 1.1 }}>
+              {indexedDocsCount}
+              <span style={{ fontSize: '12.5px', fontWeight: 600, color: 'var(--text-secondary)', marginLeft: '6px' }}>
+                {kb?.english_entries_count ?? bilingualStats.total} EN · {kb?.telugu_entries_count ?? bilingualStats.totalTe} తె
+              </span>
+            </div>
+          )}
           <MiniBars values={sessionBreakdown.map((s) => s.count)} color="#059669" />
         </div>
       </div>
@@ -892,10 +935,20 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
             <span style={{ fontWeight: 700 }}>{isTe ? 'AI సేవ:' : 'AI Service:'}</span>
             <span style={{ color: 'var(--text-secondary)', fontWeight: 600 }}>
               {isGeminiOnline
-                ? `Gemini (${health?.ai_provider?.model_name})`
-                : isTe
-                  ? 'లోకల్ నాలెడ్జ్ మోడ్'
-                  : 'Offline Knowledge Fallback'}
+                ? 'LLM G Active (Offline Fallback Ready)'
+                : isBackupOnline
+                  ? 'LLM GR Active (Offline Fallback Ready)'
+                  : isTe
+                    ? 'లోకల్ నాలెడ్జ్ మోడ్ యాక్టివ్ (ఇంటర్నెట్ అవసరం లేదు)'
+                    : 'Local Knowledge Fallback Active (Offline Ready)'}
+            </span>
+          </div>
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: 'var(--text-secondary)', fontSize: '12px' }}>
+            <span>
+              {isTe
+                ? `ఇండెక్స్ స్థితి: ${indexStatusLabel} (${indexedDocsCount} పత్రాలు · ${kb?.faq_count ?? 0} FAQs · ${processedDocsCount} ప్రాసెస్డ్ గైడ్లు)`
+                : `Local Index: ${indexStatusLabel} (${indexedDocsCount} indexed docs · ${kb?.faq_count ?? 0} FAQs · ${processedDocsCount} processed guides)`}
             </span>
           </div>
 

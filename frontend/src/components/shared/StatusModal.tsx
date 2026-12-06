@@ -19,6 +19,37 @@ export const StatusModal: React.FC<StatusModalProps> = ({
 
   const ai = health?.ai_provider;
   const kb = health?.local_knowledge_base;
+  const rawIndexStatus = health?.knowledge_index_status ?? (kb?.index_ready === 1 ? 'ready' : undefined);
+  const indexStatusLabel =
+    rawIndexStatus === 'ready'
+      ? 'Ready'
+      : rawIndexStatus === 'partial'
+        ? 'Partially Ready'
+        : rawIndexStatus === 'failed'
+          ? 'Failed'
+          : rawIndexStatus === 'indexing'
+            ? 'Indexing'
+            : 'Outdated Backend';
+  const indexStatusBadgeClass =
+    rawIndexStatus === 'ready' ? 'green' : rawIndexStatus === 'failed' ? 'red' : 'amber';
+  const processedDocsCount =
+    kb?.processed_documents_count ??
+    (kb?.document_guides_count ?? 0) + (kb?.telangana_services_count ?? 0);
+  const indexedDocsCount =
+    kb?.indexed_documents_count ?? kb?.searchable_documents_count ?? 0;
+  const displayPrimaryProvider =
+    ai?.provider_name && ai.provider_name.toLowerCase().includes('gemini')
+      ? 'LLM G'
+      : ai?.provider_name;
+  const displayPrimaryModel =
+    ai?.model_name && ai.model_name.toLowerCase().includes('gemini')
+      ? 'G 2.5'
+      : ai?.model_name;
+  const backupName = health?.backup_ai_provider?.provider_name;
+  const displayBackupService =
+    backupName && backupName.toLowerCase().includes('groq')
+      ? 'LLM GR'
+      : backupName || 'Backup Provider';
 
   return (
     <div
@@ -136,11 +167,11 @@ export const StatusModal: React.FC<StatusModalProps> = ({
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                 <span style={{ color: 'var(--text-secondary)' }}>Provider:</span>
-                <span style={{ fontWeight: 600 }}>{ai?.provider_name}</span>
+                <span style={{ fontWeight: 600 }}>{displayPrimaryProvider}</span>
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                 <span style={{ color: 'var(--text-secondary)' }}>Model:</span>
-                <span style={{ fontFamily: 'var(--font-mono)', fontWeight: 600, color: 'var(--accent-primary)' }}>{ai?.model_name}</span>
+                <span style={{ fontFamily: 'var(--font-mono)', fontWeight: 600, color: 'var(--accent-primary)' }}>{displayPrimaryModel}</span>
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                 <span style={{ color: 'var(--text-secondary)' }}>Protection Circuit:</span>
@@ -161,14 +192,26 @@ export const StatusModal: React.FC<StatusModalProps> = ({
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                 <span style={{ color: 'var(--text-secondary)' }}>Service:</span>
-                <span style={{ fontWeight: 600 }}>{health.backup_ai_provider?.provider_name || 'Backup Provider'}</span>
+                <span style={{ fontWeight: 600 }}>{displayBackupService}</span>
               </div>
             </div>
 
             <div className="pg-surface-muted" style={{ padding: '14px 16px', display: 'flex', flexDirection: 'column', gap: '10px' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontWeight: 700, fontSize: '12px', color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
-                <Database size={14} color="var(--teal)" /> Verified Knowledge Catalog
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontWeight: 700, fontSize: '12px', color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+                  <Database size={14} color="var(--teal)" /> Verified Knowledge Catalog
+                </div>
+                <span className={`pg-badge ${indexStatusBadgeClass}`}>
+                  {indexStatusLabel}
+                </span>
               </div>
+
+              {health.knowledge_index_error && (
+                <div style={{ fontSize: '12px', color: 'var(--error)', backgroundColor: 'var(--error-subtle)', border: '1px solid var(--error-border)', borderRadius: 'var(--radius-sm)', padding: '6px 10px' }}>
+                  Index issue: {health.knowledge_index_error}
+                </div>
+              )}
+
               <div className="pg-grid-3" style={{ textAlign: 'center' }}>
                 <div style={{ padding: '10px', backgroundColor: '#ffffff', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border-subtle)' }}>
                   <div className="tabular-nums" style={{ fontSize: '18px', fontWeight: 800, color: 'var(--success)' }}>{kb?.schemes_count ?? 0}</div>
@@ -179,9 +222,13 @@ export const StatusModal: React.FC<StatusModalProps> = ({
                   <div style={{ fontSize: '11px', color: 'var(--text-secondary)' }}>Legal Guides</div>
                 </div>
                 <div style={{ padding: '10px', backgroundColor: '#ffffff', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border-subtle)' }}>
-                  <div className="tabular-nums" style={{ fontSize: '18px', fontWeight: 800, color: 'var(--accent-primary)' }}>{kb?.searchable_documents_count ?? 0}</div>
+                  <div className="tabular-nums" style={{ fontSize: '18px', fontWeight: 800, color: 'var(--accent-primary)' }}>{indexedDocsCount}</div>
                   <div style={{ fontSize: '11px', color: 'var(--text-secondary)' }}>Indexed Docs</div>
                 </div>
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px', fontSize: '11.5px', color: 'var(--text-secondary)', paddingTop: '2px' }}>
+                <span>FAQs: <strong>{kb?.faq_count ?? 0}</strong> · Processed Guides: <strong>{processedDocsCount}</strong> ({kb?.document_guides_count ?? 0} Docs, {kb?.telangana_services_count ?? 0} TS)</span>
+                <span>EN: <strong>{kb?.english_entries_count ?? 0}</strong> · తెలుగు: <strong>{kb?.telugu_entries_count ?? 0}</strong></span>
               </div>
             </div>
           </div>

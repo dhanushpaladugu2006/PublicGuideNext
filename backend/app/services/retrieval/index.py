@@ -1,8 +1,8 @@
 """
 In-Memory Inverted Index for Knowledge Documents.
 
-Builds an inverted index mapping tokens to document occurrences with
-document length tracking and IDF computation.
+Builds an inverted index mapping tokens across English, Telugu, categories,
+government levels, and domain keywords to document occurrences with IDF tracking.
 """
 
 import math
@@ -12,7 +12,7 @@ from app.services.retrieval.ranking import tokenize_text
 
 
 class InvertedIndex:
-    """Fast, memory-efficient inverted index for BM25 retrieval."""
+    """Fast, memory-efficient inverted index for offline BM25 retrieval."""
 
     def __init__(self, documents: list[SearchableDocument]):
         self.documents = documents
@@ -35,13 +35,16 @@ class InvertedIndex:
         total_length = 0
 
         for idx, doc in enumerate(self.documents):
-            # Index both English and Telugu content to enable cross-lingual retrieval
-            combined_text = f"{doc.title} {doc.title_te or ''} {doc.category} {doc.content} {doc.content_te or ''}"
+            kw_str = " ".join(doc.keywords)
+            # Index English, Telugu, category, government level, and domain keywords
+            combined_text = (
+                f"{doc.title} {doc.title_te or ''} {doc.category} {doc.government_level} "
+                f"{kw_str} {doc.content} {doc.content_te or ''}"
+            )
             tokens = tokenize_text(combined_text)
             self.doc_lengths[idx] = len(tokens)
             total_length += len(tokens)
 
-            # Count term frequencies in this document
             tf_map: dict[str, int] = defaultdict(int)
             for token in tokens:
                 tf_map[token] += 1
@@ -51,9 +54,7 @@ class InvertedIndex:
 
         self.avg_doc_len = total_length / self.num_docs if self.num_docs > 0 else 0.0
 
-        # Compute Robertson-Sparck Jones IDF for each indexed term
         for term, doc_dict in self.postings.items():
             df = len(doc_dict)
-            # Standard BM25 IDF formulation with smoothing
             idf_val = math.log((self.num_docs - df + 0.5) / (df + 0.5) + 1.0)
             self.idf[term] = max(idf_val, 0.01)

@@ -44,6 +44,7 @@ class Settings(BaseSettings):
     PUBLICGUIDE_DATA_DIR: str = "app/data"
     RELEVANCE_THRESHOLD: float = 0.15
     MAX_RETRIEVAL_PASSAGES: int = 4
+    PUBLICGUIDE_OFFLINE_MODE: bool = False
 
     # Security & Uploads
     MAX_UPLOAD_SIZE_MB: int = 10

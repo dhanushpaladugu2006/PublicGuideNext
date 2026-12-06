@@ -201,4 +201,6 @@ export interface SystemHealthResponse {
   ai_provider: AIProviderHealth;
   backup_ai_provider?: AIProviderHealth | null;
   local_knowledge_base: Record<string, number>;
+  knowledge_index_status?: 'ready' | 'indexing' | 'partial' | 'failed' | string;
+  knowledge_index_error?: string | null;
 }

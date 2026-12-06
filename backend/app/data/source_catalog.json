@@ -3,56 +3,198 @@
     "id": "india-code",
     "name": "India Code Digital Repository",
     "url": "https://www.indiacode.nic.in/",
-    "governing_body": "Legislative Department, Ministry of Law and Justice, Government of India",
-    "coverage": "All Central and State Acts, Statutes, Rules, and Regulations",
-    "verification_status": "Official Statutory Repository"
+    "governing_body": "Legislative Department, Ministry of Law and Justice, Govt of India",
+    "coverage": "Central and State Acts, Statutes, Rules, and Regulations",
+    "verification_status": "Official Statutory Repository",
+    "last_verified_at": "2026-12-06"
   },
   {
     "id": "national-portal",
     "name": "National Portal of India",
     "url": "https://www.india.gov.in/",
-    "governing_body": "National Informatics Centre (NIC), Ministry of Electronics & IT",
-    "coverage": "Single window access to information and services across Central and State Governments",
-    "verification_status": "Official National Gateway"
+    "governing_body": "National Informatics Centre (NIC), MeitY",
+    "coverage": "Single-window gateway to Indian Central & State Government portals",
+    "verification_status": "Official National Gateway",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "myscheme-portal",
+    "name": "myScheme National Platform",
+    "url": "https://www.myscheme.gov.in/",
+    "governing_body": "National e-Governance Division (NeGD), MeitY",
+    "coverage": "Official Central & State Government Welfare Scheme Discovery",
+    "verification_status": "Official Scheme Directory",
+    "last_verified_at": "2026-12-06"
   },
   {
     "id": "services-portal",
     "name": "National Government Services Portal",
     "url": "https://services.india.gov.in/",
     "governing_body": "National Informatics Centre (NIC)",
-    "coverage": "Over 14,000 online citizen services across Indian States and Union Territories",
-    "verification_status": "Official Citizen Service Catalog"
+    "coverage": "Citizen services directory across Indian States and UTs",
+    "verification_status": "Official Citizen Service Catalog",
+    "last_verified_at": "2026-12-06"
   },
   {
     "id": "pmkisan-portal",
-    "name": "PM-KISAN Portal",
+    "name": "PM-KISAN Official Portal",
     "url": "https://pmkisan.gov.in/",
-    "governing_body": "Ministry of Agriculture and Farmers Welfare, Govt of India",
-    "coverage": "Direct benefit transfer verification, farmer registration, and beneficiary status",
-    "verification_status": "Official Ministry Scheme Portal"
+    "governing_body": "Ministry of Agriculture and Farmers Welfare",
+    "coverage": "PM-KISAN farmer registration, eKYC, and installment status",
+    "verification_status": "Official Ministry Portal",
+    "last_verified_at": "2026-12-06"
   },
   {
     "id": "pmjay-portal",
     "name": "National Health Authority - PM-JAY",
     "url": "https://nha.gov.in/PM-JAY",
     "governing_body": "National Health Authority, Ministry of Health & Family Welfare",
-    "coverage": "Ayushman Bharat PM-JAY hospital empanelment, health card issuance, coverage benefits",
-    "verification_status": "Official National Authority Portal"
+    "coverage": "Ayushman Bharat PM-JAY card generation & hospital list",
+    "verification_status": "Official National Authority Portal",
+    "last_verified_at": "2026-12-06"
   },
   {
-    "id": "rti-online",
-    "name": "RTI Online Portal",
-    "url": "https://rtionline.gov.in/",
-    "governing_body": "Department of Personnel and Training (DoPT), Govt of India",
-    "coverage": "Filing of Right to Information requests and first appeals across Central Ministries",
-    "verification_status": "Official Central RTI Facility"
+    "id": "nsp-portal",
+    "name": "National Scholarship Portal (NSP)",
+    "url": "https://scholarships.gov.in/",
+    "governing_body": "Ministry of Education & MeitY",
+    "coverage": "Central, UGC, and State student scholarships & OTR",
+    "verification_status": "Official Scholarship Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "uidai-portal",
+    "name": "UIDAI myAadhaar Portal",
+    "url": "https://myaadhaar.uidai.gov.in/",
+    "governing_body": "Unique Identification Authority of India (UIDAI)",
+    "coverage": "Aadhaar address update, PVC card, biometric lock & PVC downloads",
+    "verification_status": "Official Statutory Authority",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "cybercrime-portal",
+    "name": "National Cyber Crime Reporting Portal",
+    "url": "https://cybercrime.gov.in/",
+    "governing_body": "Indian Cyber Crime Coordination Centre (I4C), Ministry of Home Affairs",
+    "coverage": "Online cyber fraud, UPI scam, and cybercrime reporting (Helpline 1930)",
+    "verification_status": "Official MHA Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "nch-portal",
+    "name": "National Consumer Helpline (NCH)",
+    "url": "https://consumerhelpline.gov.in/",
+    "governing_body": "Department of Consumer Affairs, Govt of India",
+    "coverage": "Pre-litigation consumer grievance registration & Helpline 1915",
+    "verification_status": "Official Consumer Portal",
+    "last_verified_at": "2026-12-06"
   },
   {
     "id": "edaakhil-portal",
     "name": "e-Daakhil Consumer Commission Portal",
     "url": "https://edaakhil.nic.in/",
     "governing_body": "National Consumer Disputes Redressal Commission (NCDRC)",
-    "coverage": "Online filing and tracking of consumer cases across District, State, and National Commissions",
-    "verification_status": "Official Judicial Tribunal Portal"
+    "coverage": "Online filing and tracking of consumer cases",
+    "verification_status": "Official Judicial Tribunal Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "nalsa-portal",
+    "name": "National Legal Services Authority (NALSA)",
+    "url": "https://nalsa.gov.in/",
+    "governing_body": "NALSA (Legal Services Authorities Act, 1987)",
+    "coverage": "Free legal aid services, Lok Adalat & Helpline 15100",
+    "verification_status": "Official Legal Aid Authority",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "rbi-cms",
+    "name": "RBI Complaint Management System (CMS)",
+    "url": "https://cms.rbi.org.in/",
+    "governing_body": "Reserve Bank of India",
+    "coverage": "RBI Integrated Ombudsman banking, UPI & NBFC grievance portal",
+    "verification_status": "Official Central Bank Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "rti-online",
+    "name": "RTI Online Portal",
+    "url": "https://rtionline.gov.in/",
+    "governing_body": "Department of Personnel and Training (DoPT)",
+    "coverage": "Filing RTI requests & first appeals to Central public authorities",
+    "verification_status": "Official Central RTI Facility",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "cpgrams-portal",
+    "name": "CPGRAMS Public Grievance Portal",
+    "url": "https://pgportal.gov.in/",
+    "governing_body": "Department of Administrative Reforms & Public Grievances (DARPG)",
+    "coverage": "Centralized public grievance redressal against ministries",
+    "verification_status": "Official Grievance Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "ncs-portal",
+    "name": "National Career Service (NCS)",
+    "url": "https://www.ncs.gov.in/",
+    "governing_body": "Ministry of Labour and Employment",
+    "coverage": "Job seeker registration, job matching & career counseling",
+    "verification_status": "Official Employment Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "crs-portal",
+    "name": "Civil Registration System (Births & Deaths)",
+    "url": "https://crsorgi.gov.in/",
+    "governing_body": "Registrar General of India, Ministry of Home Affairs",
+    "coverage": "Official Birth & Death certificate registration",
+    "verification_status": "Official Civil Registry",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "telangana-portal",
+    "name": "Telangana State Official Portal",
+    "url": "https://www.telangana.gov.in/",
+    "governing_body": "Government of Telangana",
+    "coverage": "Master state governance, Six Guarantees & department links",
+    "verification_status": "Official State Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "meeseva-telangana",
+    "name": "Telangana MeeSeva Citizen Portal",
+    "url": "https://ts.meeseva.telangana.gov.in/",
+    "governing_body": "ESD (MeeSeva), ITE&C Department, Govt of Telangana",
+    "coverage": "Caste, Income, Residence, Birth/Death certificates & citizen services",
+    "verification_status": "Official State Citizen Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "epds-telangana",
+    "name": "EPDS Telangana (Food Security / Ration Card)",
+    "url": "https://epds.telangana.gov.in/",
+    "governing_body": "Civil Supplies Department, Govt of Telangana",
+    "coverage": "Food Security / Ration Card search, status & fair price distribution",
+    "verification_status": "Official State PDS Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "telangana-epass",
+    "name": "Telangana ePASS Scholarships Portal",
+    "url": "https://telanganaepass.cgg.gov.in/",
+    "governing_body": "Welfare Departments & CGG, Govt of Telangana",
+    "coverage": "Pre-Matric, Post-Matric & Fee Reimbursement applications",
+    "verification_status": "Official State Scholarship Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "ghmc-portal",
+    "name": "Greater Hyderabad Municipal Corporation (GHMC)",
+    "url": "https://www.ghmc.gov.in/",
+    "governing_body": "GHMC, Govt of Telangana",
+    "coverage": "Hyderabad civic grievances, property tax, birth/death & trade licenses",
+    "verification_status": "Official Municipal Portal",
+    "last_verified_at": "2026-12-06"
   }
 ]

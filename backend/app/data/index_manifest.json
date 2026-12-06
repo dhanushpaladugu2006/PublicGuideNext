@@ -1,0 +1,16 @@
+{
+  "status": "ready",
+  "error": null,
+  "indexed_documents_count": 190,
+  "unique_terms_count": 5596,
+  "avg_doc_len": 140.95,
+  "schemes_count": 34,
+  "legal_resources_count": 22,
+  "faq_count": 108,
+  "telangana_services_count": 16,
+  "document_guides_count": 10,
+  "processed_documents_count": 26,
+  "english_entries_count": 190,
+  "telugu_entries_count": 190,
+  "built_at": "2026-12-06T15:40:34.264142+00:00"
+}

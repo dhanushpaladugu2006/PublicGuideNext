@@ -17,6 +17,7 @@ from app.core.exceptions import (
 )
 from app.core.logging import logger
 from app.services.llm.base import BaseLLMProvider
+from app.services.llm.provider_health import get_provider_health_manager
 
 
 class BackupLLMProvider(BaseLLMProvider):
@@ -49,6 +50,10 @@ class BackupLLMProvider(BaseLLMProvider):
         """Invoke secondary LLM via OpenAI-compatible chat completions."""
         if not self.is_configured():
             raise LLMAuthenticationError(f"{self.provider_name} API key is not configured.")
+
+        health_mgr = get_provider_health_manager()
+        if not health_mgr.is_network_reachable():
+            raise LLMTimeoutError("Offline mode / no external internet connectivity detected.")
 
         messages = []
         if system_instruction:
@@ -104,9 +109,12 @@ class BackupLLMProvider(BaseLLMProvider):
 
                     return content
 
-                except httpx.TimeoutException:
-                    logger.warning("%s model '%s' timed out", self.provider_name, model_id)
-                    last_error = "Timeout"
+                except (httpx.ConnectError, httpx.TimeoutException) as conn_err:
+                    logger.warning("%s model '%s' network/timeout failure: %s", self.provider_name, model_id, conn_err)
+                    if isinstance(conn_err, httpx.ConnectError):
+                        get_provider_health_manager().mark_network_offline()
+                        break
+                    last_error = str(conn_err)
                     continue
 
         raise LLMProviderError(f"All backup models failed. Last error: {last_error}")

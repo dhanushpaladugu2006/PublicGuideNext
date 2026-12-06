@@ -28,3 +28,5 @@ class SystemHealthResponse(BaseModel):
     ai_provider: AIProviderHealth
     backup_ai_provider: Optional[AIProviderHealth] = None
     local_knowledge_base: dict[str, int]
+    knowledge_index_status: str = Field(default="ready", description="'ready', 'indexing', 'partial', or 'failed'")
+    knowledge_index_error: Optional[str] = None

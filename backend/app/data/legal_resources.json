@@ -40,6 +40,9 @@
       "Central Information Commission (CIC): https://cic.gov.in",
       "Helpline: 011-26183053 (Central Information Commission Helpline)"
     ],
+    "limitations": [],
+    "limitations_te": [],
+    "keywords": [],
     "source_url": "https://www.indiacode.nic.in/handle/123456789/2065",
     "source_name": "India Code, Ministry of Law and Justice, Government of India",
     "last_verified_at": "2026-01-10"
@@ -85,6 +88,9 @@
       "Online Grievance Portal: https://consumerhelpline.gov.in",
       "E-Daakhil Court Portal: https://edaakhil.nic.in"
     ],
+    "limitations": [],
+    "limitations_te": [],
+    "keywords": [],
     "source_url": "https://www.indiacode.nic.in/handle/123456789/15256",
     "source_name": "India Code, Ministry of Consumer Affairs, Government of India",
     "last_verified_at": "2026-02-08"
@@ -131,6 +137,9 @@
       "Women Helpline: 1091 or 181",
       "Child Helpline: 1098"
     ],
+    "limitations": [],
+    "limitations_te": [],
+    "keywords": [],
     "source_url": "https://www.indiacode.nic.in/",
     "source_name": "Ministry of Home Affairs & India Code, Govt of India",
     "last_verified_at": "2026-02-14"
@@ -175,6 +184,9 @@
       "Toll-free Childline: 1098",
       "Department of School Education and Literacy: https://dsel.education.gov.in"
     ],
+    "limitations": [],
+    "limitations_te": [],
+    "keywords": [],
     "source_url": "https://www.indiacode.nic.in/handle/123456789/2086",
     "source_name": "India Code, Ministry of Education, Government of India",
     "last_verified_at": "2026-01-25"
@@ -219,6 +231,9 @@
       "National Senior Citizen Helpline (Elder Line): 14567 (Toll-free across India)",
       "Ministry of Social Justice and Empowerment: https://socialjustice.gov.in"
     ],
+    "limitations": [],
+    "limitations_te": [],
+    "keywords": [],
     "source_url": "https://www.indiacode.nic.in/handle/123456789/2026",
     "source_name": "India Code, Ministry of Law and Justice, Government of India",
     "last_verified_at": "2026-02-11"
@@ -264,8 +279,812 @@
       "Citizen Call Center: 1800-425-4440 (State MeeSeva Helpline)",
       "CPGRAMS Central Public Grievance Portal: https://pgportal.gov.in"
     ],
+    "limitations": [],
+    "limitations_te": [],
+    "keywords": [],
     "source_url": "https://services.india.gov.in/",
     "source_name": "National Government Services Portal, Government of India",
     "last_verified_at": "2026-02-15"
+  },
+  {
+    "id": "fundamental-rights-constitution",
+    "title": "Fundamental Rights of Indian Citizens (Constitution Articles 14–32)",
+    "title_te": "భారత పౌరుల ప్రాథమిక హక్కులు (రాజ్యాంగ అధికరణలు 14–32)",
+    "category": "Constitutional & Fundamental Rights",
+    "applicable_act": "Constitution of India — Part III (Articles 12 to 35)",
+    "summary": "Enforces every citizen's constitutional rights to Equality, Freedom, Protection Against Exploitation, Freedom of Religion, Cultural & Educational Rights, and Constitutional Remedies via Supreme/High Courts.",
+    "summary_te": "సమానత్వపు హక్కు, వాక్ స్వాతంత్ర్యపు హక్కు, దోపిడీకి వ్యతిరేక హక్కు, మత స్వాతంత్ర్యపు హక్కు మరియు హక్కుల ఉల్లంఘన జరిగితే కోర్టులను ఆశ్రయించే రాజ్యాంగ పరిరక్షణ హక్కులు.",
+    "citizen_rights": [
+      "Article 14–18 (Right to Equality): Equality before law and prohibition of discrimination on religion, race, caste, sex, or place of birth.",
+      "Article 19–22 (Right to Freedom): Freedom of speech, peaceful assembly, movement, profession, and Right to Life & Personal Liberty (Article 21) including Privacy.",
+      "Article 21A: Free and compulsory education for children aged 6–14 years.",
+      "Article 23–24: Prohibition of human trafficking, forced labour, and hazardous child labour under age 14.",
+      "Article 32 & Article 226: Direct right to file Writ Petitions (Habeas Corpus, Mandamus, Prohibition, Quo Warranto, Certiorari) in Supreme Court or High Court."
+    ],
+    "citizen_rights_te": [
+      "అధికరణ 14–18: చట్టం ముందు అందరూ సమానులే; కుల, మత, లింగ, ప్రాంత వివక్ష నిషేధం.",
+      "అధికరణ 19–21: వాక్ స్వాతంత్ర్యం, జీవించే హక్కు మరియు వ్యక్తిగత గోప్యతా హక్కు.",
+      "అధికరణ 21A: 6 నుండి 14 ఏళ్ల పిల్లలకు ఉచిత నిర్బంధ విద్య.",
+      "అధికరణ 23–24: వెట్టిచాకిరీ మరియు 14 ఏళ్ల లోపు బాలకార్మిక నిషేధం.",
+      "అధికరణ 32 & 226: ప్రాథమిక హక్కులకు భంగం కలిగితే హైకోర్టు లేదా సుప్రీంకోర్టులో రిట్ పిటిషన్ దాఖలు చేసే హక్కు."
+    ],
+    "step_by_step_procedure": [
+      "Identify the fundamental right violated by a state/public authority and preserve documentary proof.",
+      "Approach District Legal Services Authority (DLSA / Helpline 15100) if free legal representation is needed.",
+      "File a Writ Petition under Article 226 before the State High Court or Article 32 before the Supreme Court of India."
+    ],
+    "step_by_step_procedure_te": [
+      "ప్రభుత్వ యంత్రాంగం ద్వారా ఉల్లంఘించబడిన హక్కుకు సంబంధించిన ఆధారాలు సేకరించండి.",
+      "ఉచిత న్యాయ సలహా కోసం 15100 (NALSA/DLSA) కు కాల్ చేయండి.",
+      "రాష్ట్ర హైకోర్టులో ఆర్టికల్ 226 క్రింద లేదా సుప్రీంకోర్టులో ఆర్టికల్ 32 క్రింద రిట్ దాఖలు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "National Legal Services Authority (NALSA): 15100",
+      "National Human Rights Commission (NHRC): https://nhrc.nic.in",
+      "India Code Constitution Text: https://www.indiacode.nic.in/"
+    ],
+    "limitations": [
+      "Fundamental Rights are subject to reasonable restrictions in the interest of sovereignty, public order, and morality (e.g., Art. 19(2)); most apply against State action rather than purely private disputes."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "fundamental rights",
+      "constitution",
+      "article 14",
+      "article 21",
+      "writ",
+      "ప్రాథమిక హక్కులు",
+      "రాజ్యాంగం"
+    ],
+    "source_url": "https://www.indiacode.nic.in/",
+    "source_name": "India Code, Ministry of Law and Justice",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "cybercrime-and-upi-fraud-remedies",
+    "title": "Cybercrime, UPI & Online Financial Fraud Reporting (Helpline 1930)",
+    "title_te": "సైబర్ క్రైమ్ మరియు ఆన్‌లైన్ / UPI ఆర్థిక మోసాల ఫిర్యాదు విధానం (1930)",
+    "category": "Cyber Safety & Digital Fraud",
+    "applicable_act": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita (BNS), 2023",
+    "summary": "Golden-hour reporting mechanism operated by the Indian Cyber Crime Coordination Centre (I4C) to freeze stolen UPI/bank money and prosecute online fraud, phishing, and cyber harassment.",
+    "summary_te": "ఆన్‌లైన్ బ్యాంకింగ్, UPI మోసాలు, OTP స్కామ్‌లు, నకిలీ లింకులు మరియు సైబర్ వేధింపులు జరిగిన వెంటనే 'గోల్డెన్ అవర్' లో 1930 ద్వారా డబ్బును ఫ్రీజ్ చేసి కేసు నమోదు చేసే విధానం.",
+    "citizen_rights": [
+      "Right to immediate financial freeze: Calling 1930 immediately triggers real-time alerting across banks and payment wallets to put a lien on fraudulent fund transfers.",
+      "Right to file online cyber complaint anytime on cybercrime.gov.in without visiting a police station first.",
+      "Women & Children Special Portal: Confidential/anonymous reporting option for cyber stalking or abusive content.",
+      "Under IT Act Sections 66C & 66D, identity theft and cheating by personation using digital means are punishable offenses."
+    ],
+    "citizen_rights_te": [
+      "మోసం జరిగిన వెంటనే 1930 కు కాల్ చేస్తే, మోసగాడి ఖాతాలోని డబ్బును బ్యాంకుల సహాయంతో తక్షణమే ఫ్రీజ్ (హోల్డ్) చేసే సదుపాయం.",
+      "పోలీస్ స్టేషన్‌కు వెళ్లకుండానే cybercrime.gov.in లో ఆన్‌లైన్‌లో ఫిర్యాదు దాఖలు చేయవచ్చు.",
+      "మహిళలు మరియు పిల్లలపై సైబర్ వేధింపుల విషయంలో రహస్యంగా (Anonymous) ఫిర్యాదు చేసే వెసులుబాటు."
+    ],
+    "step_by_step_procedure": [
+      "Call National Cyber Crime Helpline 1930 IMMEDIATELY within the Golden Hour (1–2 hours of fraud).",
+      "Simultaneously file a detailed complaint at https://cybercrime.gov.in under 'Report Cyber Crime Related to Financial Fraud'.",
+      "Notify your bank/UPI app helpline right away to block compromised cards, UPI ID, or net banking credentials.",
+      "Preserve all evidence: UTR/Transaction ID, bank SMS alerts, scammer phone number/UPI ID, screenshots, and website URLs.",
+      "Submit the Cybercrime Acknowledgement Slip at your nearest Police Station / Cyber Crime Police Station for FIR & court refund order."
+    ],
+    "step_by_step_procedure_te": [
+      "డబ్బు పోయిన వెంటనే (గోల్డెన్ అవర్‌లోపు) తక్షణమే 1930 హెల్ప్‌లైన్‌కు కాల్ చేసి ట్రాన్సాక్షన్ వివరాలు ఇవ్వండి.",
+      "https://cybercrime.gov.in వెబ్‌సైట్‌లో ఆన్‌లైన్ ఫిర్యాదు నమోదు చేసి అక్నాలెడ్జ్‌మెంట్ నంబర్ పొందండి.",
+      "వెంటనే మీ బ్యాంకు కస్టమర్ కేర్‌కు ఫోన్ చేసి కార్డు/UPI/నెట్ బ్యాంకింగ్‌ను బ్లాక్ చేయించండి.",
+      "UTR నంబర్, బ్యాంకు SMS, మోసగాడి నంబర్/UPI ID మరియు స్క్రీన్‌షాట్లను భద్రపరచి సమీప సైబర్ క్రైమ్ పోలీస్ స్టేషన్‌లో సమర్పించండి."
+    ],
+    "helplines_and_remedies": [
+      "National Cyber Crime Helpline: 1930 (24x7)",
+      "Cybercrime Reporting Portal: https://cybercrime.gov.in",
+      "Emergency Police Helpline: 112"
+    ],
+    "limitations": [
+      "Delay beyond the initial golden hours reduces chances of freezing siphoned funds before ATM/crypto cash-out; never pay any third party claiming to 'recover' cyber money."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "cybercrime",
+      "upi fraud",
+      "stolen money",
+      "1930",
+      "online scam",
+      "phishing",
+      "otp scam",
+      "సైబర్ క్రైమ్",
+      "యూపీఐ మోసం"
+    ],
+    "source_url": "https://cybercrime.gov.in/",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C), Ministry of Home Affairs",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "rbi-banking-ombudsman-protection",
+    "title": "Banking Consumer Protection & Unauthorized Digital Transactions (RBI Ombudsman)",
+    "title_te": "బ్యాంకింగ్ వినియోగదారుల రక్షణ & RBI అంబుడ్స్‌మన్ ఫిర్యాదు విధానం",
+    "category": "Banking & Financial Protection",
+    "applicable_act": "Reserve Bank - Integrated Ombudsman Scheme, 2021 & RBI Zero Liability Circular",
+    "summary": "Protects bank, NBFC, and UPI/wallet customers against unauthorized electronic banking debits and deficient bank service through zero/limited liability norms and free RBI Ombudsman escalation.",
+    "summary_te": "బ్యాంకు లేదా డిజిటల్ ఖాతా నుండి మీ అనుమతి లేకుండా డబ్బు కట్ అయినా, బ్యాంకు సేవల్లో లోపాలున్నా ఉచితంగా RBI అంబుడ్స్‌మన్‌కు ఫిర్యాదు చేసే విధానం.",
+    "citizen_rights": [
+      "Zero Liability: If unauthorized electronic transaction occurs due to bank/third-party breach and the customer reports it within 3 working days, customer bears ZERO loss.",
+      "Limited Liability (4–7 working days reporting): Liability is capped based on account type under RBI customer protection norms.",
+      "Bank Must Credit Shadow Amount: Banks must resolve unauthorized debit claims within 90 days and afford shadow reversal within 10 working days per RBI norms.",
+      "Free Escalation: If a bank fails to resolve a written complaint within 30 days (or rejects it), customer can file free complaint before the RBI Integrated Ombudsman."
+    ],
+    "citizen_rights_te": [
+      "బ్యాంకు లేదా థర్డ్-పార్టీ లోపం వల్ల మీ అనుమతి లేకుండా డబ్బు పోయి 3 పని దినాల్లోపు బ్యాంకుకు రిపోర్ట్ చేస్తే వినియోగదారునికి ఎటువంటి నష్టం ఉండదు (Zero Liability).",
+      "బ్యాంకు 30 రోజుల్లో మీ ఫిర్యాదును పరిష్కరించకపోతే ఉచితంగా RBI అంబుడ్స్‌మన్‌కు ఫిర్యాదు చేయవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "Report unauthorized debit immediately in writing/email to your bank's Customer Care & Home Branch and obtain a Complaint Reference Number.",
+      "For cyber theft, simultaneously report on 1930 / cybercrime.gov.in.",
+      "Wait up to 30 days for bank's final reply. If unresolved or unsatisfactory, file a complaint at https://cms.rbi.org.in or call RBI Helpline 14448.",
+      "Upload bank complaint copy, transaction alert, statement, and cybercrime receipt."
+    ],
+    "step_by_step_procedure_te": [
+      "అనధికార లావాదేవీ జరిగిన వెంటనే మీ బ్యాంకు బ్రాంచ్/కస్టమర్ కేర్‌కు రాతపూర్వకంగా ఫిర్యాదు చేసి రిఫరెన్స్ నంబర్ తీసుకోండి.",
+      "సైబర్ మోసం అయితే తక్షణమే 1930 / cybercrime.gov.in లో కూడా నమోదు చేయండి.",
+      "బ్యాంకు 30 రోజుల్లో పరిష్కరించకపోతే https://cms.rbi.org.in లో లేదా 14448 కు కాల్ చేసి RBI అంబుడ్స్‌మన్‌కు ఫిర్యాదు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "RBI Complaint Management System: https://cms.rbi.org.in",
+      "RBI Toll-Free Contact Centre: 14448",
+      "National Cyber Helpline: 1930"
+    ],
+    "limitations": [
+      "If a customer voluntarily shared an OTP/PIN/password due to negligence, zero-liability protection may not apply until proven otherwise during investigation; RBI Ombudsman does not adjudicate pending court cases."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "rbi ombudsman",
+      "banking",
+      "unauthorized transaction",
+      "cms.rbi.org.in",
+      "14448",
+      "zero liability",
+      "బ్యాంకు ఫిర్యాదు"
+    ],
+    "source_url": "https://cms.rbi.org.in/",
+    "source_name": "Reserve Bank of India (RBI CMS)",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "domestic-violence-protection-act",
+    "title": "Protection of Women from Domestic Violence Act, 2005 (PWDVA)",
+    "title_te": "గృహ హింస నుండి మహిళల రక్షణ చట్టం, 2005",
+    "category": "Women's Rights & Family Protection",
+    "applicable_act": "Protection of Women from Domestic Violence Act, 2005 (Act No. 43 of 2005)",
+    "summary": "Civil law protecting women from physical, sexual, verbal, emotional, and economic abuse in shared domestic households, granting immediate protection, residence, and monetary relief orders.",
+    "summary_te": "కుటుంబంలో భర్త లేదా అత్తమామల నుండి ఎదురయ్యే శారీరక, మానసిక, మాటల మరియు ఆర్థిక హింస నుండి మహిళలకు తక్షణ రక్షణ, నివాసం మరియు భరణం కల్పించే చట్టం.",
+    "citizen_rights": [
+      "Broad Scope of Abuse: Covers physical, sexual, verbal, emotional, and economic abuse (such as withholding household money or streedhan).",
+      "Right to Reside (Section 17): Every woman in a domestic relationship has the right to reside in the shared household, whether or not she holds title/ownership.",
+      "Protection & Residence Orders: Magistrate can issue immediate restraint orders barring the abuser from entering the victim's workplace or contacting her.",
+      "Free Assistance: Protection Officers (PO) and Sakhi One Stop Centres draft the Domestic Incident Report (DIR) and file the court application free of charge."
+    ],
+    "citizen_rights_te": [
+      "శారీరక, మాటల, మానసిక మరియు ఆర్థిక వేధింపులన్నింటికీ వర్తిస్తుంది.",
+      "సెక్షన్ 17 ప్రకారం ఇల్లు తన పేరు మీద లేకపోయినా ఉమ్మడి నివాసంలో ఉండే హక్కు మహిళకు ఉంది.",
+      "ప్రొటెక్షన్ ఆఫీసర్ లేదా సఖి సెంటర్ ద్వారా ఉచితంగా కోర్టులో పిటిషన్ దాఖలు చేసి రక్షణ మరియు భరణం పొందవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "In immediate danger, dial 181 (Women Helpline) or 112 (Emergency Police).",
+      "Contact the District Protection Officer (DPO) or Sakhi One Stop Centre to record a free Domestic Incident Report (DIR).",
+      "File an application before the First Class Judicial Magistrate seeking Protection, Residence, and Monetary Relief Orders (free legal aid lawyer available via 15100)."
+    ],
+    "step_by_step_procedure_te": [
+      "అత్యవసర పరిస్థితిలో 181 (మహిళా హెల్ప్‌లైన్) లేదా 112 కు కాల్ చేయండి.",
+      "జిల్లా ప్రొటెక్షన్ ఆఫీసర్ లేదా సఖి వన్ స్టాప్ సెంటర్‌ను సంప్రదించి ఉచితంగా డొమెస్టిక్ ఇన్సిడెంట్ రిపోర్ట్ (DIR) నమోదు చేయించండి.",
+      "మేజిస్ట్రేట్ కోర్టులో రక్షణ, నివాసం మరియు భరణం కోసం దరఖాస్తు దాఖలు చేయండి (ఉచిత లాయర్ కోసం 15100)."
+    ],
+    "helplines_and_remedies": [
+      "Women Helpline: 181 / 1091",
+      "Emergency Response: 112",
+      "National Commission for Women (NCW): https://ncw.nic.in (7827170170)"
+    ],
+    "limitations": [
+      "PWDVA reliefs are civil remedies unless a Protection Order passed by the Magistrate is breached (breach under Section 31 becomes a criminal offense); criminal cruelty complaints proceed separately under BNS Section 85."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "domestic violence",
+      "pwdva",
+      "181",
+      "women protection",
+      "streedhan",
+      "గృహ హింస"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/15436",
+    "source_name": "India Code, Ministry of Women & Child Development",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "posh-workplace-harassment-act",
+    "title": "Workplace Sexual Harassment Protection (POSH Act, 2013 & SHe-Box)",
+    "title_te": "పని ప్రదేశంలో మహిళలపై లైంగిక వేధింపుల నిరోధక చట్టం (POSH Act & SHe-Box)",
+    "category": "Women's Rights & Family Protection",
+    "applicable_act": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+    "summary": "Mandates Internal Committees (IC) at workplaces with 10+ staff and Local Committees (LC) at district level for unorganized/domestic/small employers, with online SHe-Box tracking.",
+    "summary_te": "ప్రభుత్వ, ప్రైవేట్ సంస్థలు మరియు అసంఘటిత రంగాలలో పనిచేసే మహిళలకు లైంగిక వేధింపుల నుండి రక్షణ కల్పించడానికి అంతర్గత కమిటీలు (IC), జిల్లా కమిటీలు మరియు SHe-Box ఆన్‌లైన్ ఫిర్యాదు సదుపాయం.",
+    "citizen_rights": [
+      "Every organization with 10 or more employees must constitute an Internal Committee (IC) headed by a senior woman officer.",
+      "Women in workplaces with fewer than 10 staff, domestic workers, or where the complaint is against the employer can file directly with the District Local Committee (LC).",
+      "Time-bound Inquiry: Complaint generally filed within 3 months of incident; inquiry must be completed within 90 days with strict confidentiality.",
+      "Online SHe-Box Portal: File complaints across government or private workplaces directly at shebox.wcd.gov.in."
+    ],
+    "citizen_rights_te": [
+      "10 లేదా అంతకంటే ఎక్కువ మంది ఉద్యోగులు ఉన్న సంస్థలో తప్పనిసరిగా ఇంటర్నల్ కమిటీ (IC) ఉండాలి.",
+      "చిన్న సంస్థలు లేదా ఇంటి పనివారు జిల్లా లోకల్ కమిటీ (LC) కి ఫిర్యాదు చేయవచ్చు.",
+      "90 రోజుల్లో విచారణ పూర్తి చేసి గోప్యత పాటించాలి; shebox.wcd.gov.in లో ఆన్‌లైన్‌లో ఫిర్యాదు చేయవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "Submit a written complaint within 3 months of the incident to the Internal Committee (or District Local Committee).",
+      "Alternatively, log in and register your grievance online on the SHe-Box portal (https://shebox.wcd.gov.in).",
+      "Retain emails, chat logs, and witness names as confidential evidence; request interim transfer/leave protection during inquiry if needed."
+    ],
+    "step_by_step_procedure_te": [
+      "ఘటన జరిగిన 3 నెలల్లోపు సంస్థలోని ఇంటర్నల్ కమిటీ లేదా జిల్లా లోకల్ కమిటీకి రాతపూర్వక ఫిర్యాదు ఇవ్వండి.",
+      "లేదా https://shebox.wcd.gov.in పోర్టల్‌లో ఆన్‌లైన్‌లో ఫిర్యాదు నమోదు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "SHe-Box Online Portal: https://shebox.wcd.gov.in",
+      "Women Helpline: 181",
+      "NCW 24x7 Helpline: 7827170170"
+    ],
+    "limitations": [
+      "Statutory filing limit is 3 months from last incident (extendable up to another 3 months for sufficient written cause); IC cannot impose criminal imprisonment—criminal assault requires an FIR."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "posh",
+      "she-box",
+      "workplace harassment",
+      "internal committee",
+      "పని ప్రదేశం",
+      "వేధింపులు"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2104",
+    "source_name": "India Code & MWCD SHe-Box Portal",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "women-legal-rights-india",
+    "title": "Women's Legal Rights: Maternity, Equal Pay, Inheritance & Free Aid",
+    "title_te": "మహిళల చట్టపరమైన హక్కులు: ప్రసూతి సెలవు, సమాన వేతనం, ఆస్తి హక్కు",
+    "category": "Women's Rights & Family Protection",
+    "applicable_act": "Maternity Benefit Act 1961 (2017 Amendment), Hindu Succession (Amendment) Act 2005 & Code on Wages",
+    "summary": "Key statutory protections granting 26 weeks paid maternity leave, equal wages for equal work, equal coparcenary birthright in ancestral property, and zero-fee legal representation.",
+    "summary_te": "ఉద్యోగినులకు 26 వారాల వేతన ప్రసూతి సెలవు, సమాన పనికి సమాన వేతనం, తండ్రి ఆస్తిలో కుమారుడితో సమానంగా కుమార్తెకు వాటా మరియు ఉచిత న్యాయ సహాయ హక్కులు.",
+    "citizen_rights": [
+      "Paid Maternity Leave: 26 weeks paid maternity leave for first two surviving children (12 weeks for third+ child / commissioning / adopting mothers) in establishments with 10+ workers.",
+      "Equal Ancestral Property Right (Section 6 HSA 2005): Daughters have equal coparcenary birthright in Hindu joint family ancestral property regardless of marital status.",
+      "Equal Remuneration: Employers cannot pay lower wages or deny promotion based on gender.",
+      "Universal Free Legal Aid: Every woman, regardless of income ceiling, is entitled to free legal aid under Section 12(c) of the Legal Services Authorities Act."
+    ],
+    "citizen_rights_te": [
+      "అర్హత గల సంస్థల్లో పనిచేసే మహిళలకు మొదటి ఇద్దరు పిల్లలకు 26 వారాల వేతనంతో కూడిన ప్రసూతి సెలవు.",
+      "తండ్రి ఉమ్మడి ఆస్తిలో కుమార్తెలకు సమాన వారసత్వ హక్కు.",
+      "ఆదాయంతో సంబంధం లేకుండా మహిళలందరికీ సెక్షన్ 12(c) ప్రకారం ఉచిత న్యాయ సహాయం లభిస్తుంది."
+    ],
+    "step_by_step_procedure": [
+      "Give written maternity notice to employer 8 weeks before expected delivery.",
+      "For denial of equal pay, maternity benefit, or property rights, contact DLSA/NALSA (15100) or State Women's Commission."
+    ],
+    "step_by_step_procedure_te": [
+      "ప్రసవానికి ముందు సంస్థకు రాతపూర్వకంగా ప్రసూతి సెలవు నోటీసు ఇవ్వండి.",
+      "హక్కుల ఉల్లంఘన జరిగితే 15100 లేదా 181 ద్వారా న్యాయ సహాయం పొందండి."
+    ],
+    "helplines_and_remedies": [
+      "Women Helpline: 181 / 1091",
+      "NALSA Free Legal Aid: 15100",
+      "National Commission for Women: https://ncw.nic.in"
+    ],
+    "limitations": [
+      "26-week paid maternity leave applies to covered establishments employing 10+ workers; personal inheritance laws vary by applicable statutory succession code."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "women rights",
+      "maternity leave",
+      "equal pay",
+      "property rights",
+      "మహిళా హక్కులు",
+      "ఆస్తి హక్కు"
+    ],
+    "source_url": "https://www.indiacode.nic.in/",
+    "source_name": "India Code, Ministry of Law and Justice",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "child-rights-pocso-jj-act",
+    "title": "Children's Rights, Child Labour Ban, POCSO & Childline 1098",
+    "title_te": "బాలల హక్కులు, బాలకార్మిక నిషేధం, పోక్సో (POCSO) & చైల్డ్‌లైన్ 1098",
+    "category": "Education & Child Rights",
+    "applicable_act": "POCSO Act 2012, Juvenile Justice Act 2015 & Child Labour (Prohibition & Regulation) Amendment Act 2016",
+    "summary": "Comprehensive legal framework protecting children under 18 from sexual abuse (POCSO), trafficking, abandonment, child marriage, and hazardous employment with 24x7 Childline 1098 intervention.",
+    "summary_te": "18 ఏళ్ల లోపు పిల్లలను లైంగిక వేధింపులు (POCSO), బాలకార్మిక వ్యవస్థ, బాల్య వివాహాలు మరియు అక్రమ రవాణా నుండి రక్షించే చట్టాలు మరియు 1098 హెల్ప్‌లైన్.",
+    "citizen_rights": [
+      "Complete ban on employment of children below 14 years in any occupation (except non-hazardous family business/audio-visual outside school hours) and ban on hazardous work for adolescents 14–18.",
+      "POCSO Child-Friendly Trial: Identity disclosure of any child victim is strictly punishable; Special Courts conduct in-camera recording and child-friendly questioning.",
+      "Prohibition of Child Marriage Act: Marriage below age 18 (female) or 21 (male) is voidable and punishable.",
+      "24x7 Rescue Helpline: Dial 1098 (Childline) or 112 for immediate rescue and Child Welfare Committee (CWC) care."
+    ],
+    "citizen_rights_te": [
+      "14 ఏళ్ల లోపు పిల్లలతో పని చేయించడం చట్టరీత్యా నేరం; 18 ఏళ్ల లోపు వారితో ప్రమాదకర పనులు చేయించకూడదు.",
+      "పోక్సో చట్టం క్రింద బాధిత పిల్లల వివరాలు గోప్యంగా ఉంచాలి; ప్రత్యేక కోర్టులలో విచారణ జరుగుతుంది.",
+      "ఆపదలో ఉన్న పిల్లల రక్షణకు 1098 (చైల్డ్‌లైన్) కు తక్షణమే కాల్ చేయవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "Call Childline 1098 or Emergency 112 immediately to report child abuse, trafficking, child labour, or child marriage.",
+      "Submit complaints online to NCPCR e-Baal Nidan portal (https://ncpcr.gov.in) or Special Juvenile Police Unit."
+    ],
+    "step_by_step_procedure_te": [
+      "పిల్లలపై హింస, బాల్య వివాహం లేదా బాలకార్మిక సమాచారం తెలిస్తే వెంటనే 1098 లేదా 112 కు కాల్ చేయండి.",
+      "NCPCR (ncpcr.gov.in) పోర్టల్‌లో ఆన్‌లైన్‌లో కూడా ఫిర్యాదు చేయవచ్చు."
+    ],
+    "helplines_and_remedies": [
+      "Childline Toll-Free: 1098 (24x7)",
+      "NCPCR Portal: https://ncpcr.gov.in",
+      "National Cyber Portal (CSAM reporting): https://cybercrime.gov.in"
+    ],
+    "limitations": [
+      "Under Section 19/21 of POCSO, knowledge of a sexual offense against a child creates a mandatory legal duty to report to police/SJPU."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "child rights",
+      "pocso",
+      "childline",
+      "1098",
+      "child labour",
+      "child marriage",
+      "బాలల హక్కులు"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2079",
+    "source_name": "India Code & NCPCR, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "free-legal-aid-nalsa",
+    "title": "Free Legal Aid, Lok Adalat & NALSA Helpline (15100)",
+    "title_te": "ఉచిత న్యాయ సహాయం, లోక్ అదాలత్ & NALSA హెల్ప్‌లైన్ (15100)",
+    "category": "Legal Aid & Access to Justice",
+    "applicable_act": "Legal Services Authorities Act, 1987 (Article 39A Constitutional Mandate)",
+    "summary": "Guarantees completely free legal advice, court fee exemption, and free advocate representation to eligible citizens including women, children, SC/ST members, disabled persons, and low-income citizens.",
+    "summary_te": "మహిళలు, పిల్లలు, SC/ST వర్గాలు, దివ్యాంగులు మరియు తక్కువ ఆదాయ వర్గాల వారికి కోర్టు ఫీజులు మరియు లాయర్ ఖర్చులు లేకుండా ఉచిత న్యాయ సహాయం మరియు లోక్ అదాలత్ పరిష్కారం.",
+    "citizen_rights": [
+      "Section 12 Eligibility (Regardless of Income): All Women and Children, Scheduled Caste / Scheduled Tribe members, Industrial Workmen, Victims of trafficking/disaster/violence, Persons with Disabilities, and Persons in Custody.",
+      "Income-Based Eligibility: Any general citizen below the State's prescribed annual income ceiling (typically ₹1 Lakh to ₹5 Lakh depending on State SLSA / Supreme Court norms).",
+      "Covers Advocate Fees, Court Fees, Process Fees, Typing & Certified Copy Charges completely free.",
+      "Lok Adalat Settlements: Amicable settlement of pending/pre-litigation civil, bank, traffic challan, and compoundable cases with NO court fee and binding final decree."
+    ],
+    "citizen_rights_te": [
+      "సెక్షన్ 12 ప్రకారం మహిళలు, పిల్లలు, SC/ST లు, దివ్యాంగులు మరియు కార్మికులకు ఆదాయంతో సంబంధం లేకుండా ఉచిత న్యాయ సహాయం.",
+      "మిగిలిన పౌరులకు రాష్ట్ర నిబంధనల లోపు ఆదాయం ఉంటే లాయర్ మరియు కోర్టు ఖర్చులు పూర్తిగా ఉచితం.",
+      "లోక్ అదాలత్ ద్వారా వివాదాలను త్వరగా, ఎటువంటి కోర్టు ఫీజు లేకుండా రాజీ ద్వారా పరిష్కరించుకోవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "Call NALSA Toll-Free Helpline 15100 for instant legal guidance and location of your nearest Legal Services Clinic.",
+      "Apply online at https://nalsa.gov.in/lsams/ (Legal Services Management System) or visit your District Court DLSA / Taluk TLSA office.",
+      "Submit identity proof and eligibility certificate (e.g., Caste/Disability/Income certificate; women/children need only ID proof)."
+    ],
+    "step_by_step_procedure_te": [
+      "తక్షణ ఉచిత న్యాయ సలహా కోసం 15100 టోల్-ఫ్రీ నంబర్‌కు కాల్ చేయండి.",
+      "https://nalsa.gov.in లో ఆన్‌లైన్‌లో లేదా సమీప జిల్లా కోర్టులోని DLSA కార్యాలయంలో దరఖాస్తు చేయండి.",
+      "మహిళలు/పిల్లలకు కేవలం ID ప్రూఫ్ చాలు; ఇతరులకు ఆదాయ/కుల/వైకల్య ధృవీకరణ పత్రం జతచేయాలి."
+    ],
+    "helplines_and_remedies": [
+      "National Legal Aid Helpline: 15100",
+      "NALSA Portal: https://nalsa.gov.in",
+      "Telangana SLSA: https://slsa.telangana.gov.in"
+    ],
+    "limitations": [
+      "Legal aid covers genuine legal proceedings and cannot be claimed for vexatious defamation claims or commercial tax evasion beyond statutory scope."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "free legal aid",
+      "nalsa",
+      "dlsa",
+      "15100",
+      "lok adalat",
+      "free lawyer",
+      "ఉచిత న్యాయ సహాయం"
+    ],
+    "source_url": "https://nalsa.gov.in/",
+    "source_name": "National Legal Services Authority (NALSA)",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "labour-rights-minimum-wages",
+    "title": "Labour Rights, Minimum Wages & Timely Wage Payment Protections",
+    "title_te": "కార్మికుల హక్కులు, కనీస వేతనం మరియు వేతన చెల్లింపు రక్షణ",
+    "category": "Labour & Employment Rights",
+    "applicable_act": "Minimum Wages Act 1948 / Payment of Wages Act 1936 / Code on Wages, 2019",
+    "summary": "Protects formal, informal, gig, and contract workers against underpayment below statutory minimum wages, arbitrary wage deductions, delayed salaries, and gender-based pay disparity.",
+    "summary_te": "అన్ని రంగాల కార్మికులకు చట్టబద్ధమైన కనీస వేతనం, సకాలంలో జీతాలు అందే హక్కు, అక్రమ కోతల నుండి రక్షణ మరియు పురుషులు, మహిళలకు సమాన పనికి సమాన వేతనం.",
+    "citizen_rights": [
+      "Right to Minimum Wage: Employers are legally prohibited from paying less than the notified Central/State minimum wage for scheduled/unorganized work.",
+      "Timely Payment of Wages: Monthly wages must generally be paid before the 7th/10th of the succeeding month; on termination/removal, final settlement within prescribed statutory timelines.",
+      "Prohibition on Unauthorized Deductions & Equal Pay for Same/Similar Work regardless of gender.",
+      "Unorganized Worker e-Shram Registration & EPFO/ESIC social security protections for eligible covered workers."
+    ],
+    "citizen_rights_te": [
+      "ప్రభుత్వం నిర్ణయించిన కనీస వేతనం కంటే తక్కువ జీతం ఇవ్వకూడదు.",
+      "ప్రతి నెలా నిర్ణీత తేదీలోపు జీతం చెల్లించాలి; అక్రమంగా జీతంలో కోతలు విధించకూడదు.",
+      "సమాన పనికి స్త్రీ, పురుషులకు సమాన వేతనం ఇవ్వాలి."
+    ],
+    "step_by_step_procedure": [
+      "Preserve employment appointment letters, wage slips, attendance logs, and bank credit messages.",
+      "Register a wage dispute online on the Samadhan Portal (https://samadhan.labour.gov.in) or approach the District Labour Commissioner / Assistant Labour Officer.",
+      "For EPF/PF disputes, file grievance via EPFiGMS (https://epfigms.gov.in)."
+    ],
+    "step_by_step_procedure_te": [
+      "జీతం స్లిప్పులు, హాజరు వివరాలు, బ్యాంకు స్టేట్‌మెంట్ భద్రపరచండి.",
+      "https://samadhan.labour.gov.in పోర్టల్‌లో లేదా స్థానిక లేబర్ కమిషనర్ కార్యాలయంలో ఫిర్యాదు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "Samadhan Labour Dispute Portal: https://samadhan.labour.gov.in",
+      "Shram Suvidha / e-Shram Helpline: 14434",
+      "EPFO Grievance Portal: https://epfigms.gov.in"
+    ],
+    "limitations": [
+      "Minimum wage rates differ by State, skill level (unskilled/semi-skilled/skilled), and industry notification; verify latest State Labour Department gazette notification."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "labour rights",
+      "minimum wage",
+      "unpaid salary",
+      "code on wages",
+      "samadhan",
+      "కార్మికులు",
+      "కనీస వేతనం"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/15793",
+    "source_name": "India Code & Ministry of Labour and Employment",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "digital-privacy-dpdp-act-2023",
+    "title": "Digital Privacy & Personal Data Protection Rights (DPDP Act, 2023)",
+    "title_te": "డిజిటల్ గోప్యత & వ్యక్తిగత డేటా రక్షణ హక్కులు (DPDP చట్టం, 2023)",
+    "category": "Cyber Safety & Digital Fraud",
+    "applicable_act": "Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023) & Article 21",
+    "summary": "Establishes citizens' rights over their personal digital data collected by apps, banks, and companies, requiring clear informed consent, correction/erasure rights, and grievance redressal.",
+    "summary_te": "యాప్‌లు, బ్యాంకులు మరియు సంస్థలు సేకరించే పౌరుల వ్యక్తిగత డిజిటల్ సమాచారానికి చట్టపరమైన రక్షణ, స్పష్టమైన అనుమతి (Consent) మరియు డేటా తొలగింపు హక్కులు.",
+    "citizen_rights": [
+      "Informed Consent (Section 6): Personal data can only be processed after clear, itemized notice and free specific consent — withdrawable anytime as easily as given.",
+      "Right to Access & Correction/Erasure (Sections 11–12): Right to ask what personal data a company holds, correct inaccuracies, and request erasure when purpose is served.",
+      "Right to Nominate (Section 14): Right to nominate another person to exercise data rights in case of death or incapacity.",
+      "Aadhaar Biometric Safety: Citizens can lock/unlock Aadhaar biometrics anytime at myaadhaar.uidai.gov.in."
+    ],
+    "citizen_rights_te": [
+      "మీ స్పష్టమైన అనుమతి లేకుండా వ్యక్తిగత డేటాను సంస్థలు ఉపయోగించకూడదు; అనుమతిని ఎప్పుడైనా వెనక్కి తీసుకోవచ్చు.",
+      "మీ డేటాను సరిచేయమని లేదా తొలగించమని కోరే హక్కు ఉంది.",
+      "myaadhaar.uidai.gov.in లో ఆధార్ బయోమెట్రిక్స్‌ను ఎప్పుడైనా లాక్ చేసుకోవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "First raise a written grievance with the company/app's Data Protection Officer or Grievance Officer.",
+      "Never share Aadhaar OTP, Masked Aadhaar unmasked copies unnecessarily, or install unverified APK files.",
+      "Lock Aadhaar biometrics via UIDAI mAadhaar/myAadhaar portal when not actively authenticating.",
+      "For unauthorized telecom spam/leaks, report DND/UCC complaints via TRAI DND app or Sanchar Saathi (sancharsaathi.gov.in)."
+    ],
+    "step_by_step_procedure_te": [
+      "ముందుగా సంబంధిత సంస్థ యొక్క గ్రీవెన్స్/డేటా ప్రొటెక్షన్ ఆఫీసర్‌కు ఫిర్యాదు చేయండి.",
+      "అవసరం లేనప్పుడు myaadhaar.uidai.gov.in ద్వారా ఆధార్ బయోమెట్రిక్ లాక్ చేసుకోండి.",
+      "అనుమానాస్పద SIM కార్డులు లేదా ఫోన్ మోసాల కోసం sancharsaathi.gov.in ఉపయోగించండి."
+    ],
+    "helplines_and_remedies": [
+      "UIDAI Helpline: 1947",
+      "Sanchar Saathi Citizen Portal: https://sancharsaathi.gov.in",
+      "CERT-In / Cybercrime: https://cybercrime.gov.in (1930)"
+    ],
+    "limitations": [
+      "Enforcement of certain Data Protection Board rules proceeds under phased Central Government notifications; statutory exemptions apply to national security and public legal enforcement."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "digital privacy",
+      "dpdp act",
+      "personal data",
+      "data protection",
+      "sanchar saathi",
+      "aadhaar lock",
+      "గోప్యత"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/22037",
+    "source_name": "India Code, MeitY Government of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "tenant-and-housing-rights",
+    "title": "Tenant & Housing Legal Rights (Rental Agreements, Deposits & RERA)",
+    "title_te": "అద్దెదారులు & గృహ కొనుగోలుదారుల చట్టపరమైన హక్కులు (RERA & అద్దె నిబంధనలు)",
+    "category": "Housing & Property Rights",
+    "applicable_act": "State Rent Control Acts / Model Tenancy Framework & Real Estate (Regulation and Development) Act, 2016 (RERA)",
+    "summary": "Explains essential rental rights (written agreements, rent receipts, notice against illegal eviction/utility disconnection) and homebuyer protections under RERA against builder delays.",
+    "summary_te": "అద్దె ఒప్పందాలు, అడ్వాన్స్ డిపాజిట్ వాపసు, బలవంతపు ఖాళీ చేయించడాన్ని అడ్డుకునే హక్కు మరియు ఇళ్ల కొనుగోలుదారులకు RERA చట్టపరమైన రక్షణ.",
+    "citizen_rights": [
+      "Protection Against Arbitrary Forceful Eviction: Landlords cannot forcibly throw out tenants or cut essential water/electricity supply without due process of law.",
+      "Written Agreement & Rent Receipts: Insist on a signed rental agreement specifying notice period, security deposit refund terms, and repair duties, plus written/UPI rent receipts.",
+      "RERA Homebuyer Rights (RERA Act 2016): Mandatory builder registration, standardized carpet area pricing, 70% escrow protection, and statutory interest/refund for delayed possession."
+    ],
+    "citizen_rights_te": [
+      "చట్టపరమైన నోటీసు లేకుండా యజమానులు బలవంతంగా ఇంటి నుండి ఖాళీ చేయించడం లేదా నీరు/కరెంట్ కట్ చేయడం చట్టవిరుద్ధం.",
+      "డిపాజిట్ మరియు అద్దె రసీదులు తప్పనిసరిగా రాతపూర్వకంగా లేదా UPI ద్వారా ఉంచుకోవాలి.",
+      "RERA చట్టం క్రింద బిల్డర్ ప్రాజెక్ట్ ఆలస్యం చేస్తే వడ్డీతో సహా పరిహారం కోరే హక్కు."
+    ],
+    "step_by_step_procedure": [
+      "Always execute a written Rent Agreement and pay rent/deposit via verifiable bank transfer/UPI.",
+      "If landlord unlawfully disconnects essential utilities or locks premises without legal order, file complaint at Police Station / Rent Authority.",
+      "For homebuyer builder disputes, file online complaint before your State RERA Authority (e.g., Telangana RERA: rera.telangana.gov.in)."
+    ],
+    "step_by_step_procedure_te": [
+      "అద్దె ఒప్పందాన్ని రాతపూర్వకంగా చేసుకుని UPI/బ్యాంక్ ద్వారా అద్దె చెల్లించండి.",
+      "బిల్డర్ సమస్యలపై రాష్ట్ర RERA పోర్టల్ (తెలంగాణలో rera.telangana.gov.in) లో ఫిర్యాదు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "Telangana RERA Portal: https://rera.telangana.gov.in",
+      "Police Emergency: 112",
+      "Free Legal Aid (NALSA): 15100"
+    ],
+    "limitations": [
+      "Rent control rules are a State subject—security deposit caps and Rent Court rules vary by State Rent Control / Tenancy Act."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "tenant",
+      "rent",
+      "landlord",
+      "security deposit",
+      "eviction",
+      "rera",
+      "housing",
+      "అద్దె",
+      "ఇల్లు"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2158",
+    "source_name": "India Code & Ministry of Housing and Urban Affairs",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "public-grievance-cpgrams",
+    "title": "Public Grievance Redressal Procedure (CPGRAMS & State Grievance Portals)",
+    "title_te": "ప్రభుత్వ శాఖలపై పౌర ఫిర్యాదుల పరిష్కార విధానం (CPGRAMS & ప్రజావాణి)",
+    "category": "Public Service Delivery & Procedures",
+    "applicable_act": "Centralised Public Grievance Redress and Monitoring System (DARPG Guidelines)",
+    "summary": "Official 24x7 online mechanism allowing any Indian citizen to lodge, track, and appeal complaints against Central Ministries or State Government departments regarding delayed services or corruption.",
+    "summary_te": "ఏదైనా కేంద్ర లేదా రాష్ట్ర ప్రభుత్వ శాఖలో సేవలు ఆలస్యమైనా, నిర్లక్ష్యం జరిగినా 24x7 ఆన్‌లైన్‌లో ఫిర్యాదు చేసి పరిష్కారం పొందే అధికారిక వేదికలు.",
+    "citizen_rights": [
+      "Single-window online tracking with unique Registration Number and SMS updates.",
+      "Target redressal timeline (up to 21–30 days per DARPG norms) with citizen feedback rating and appeal option.",
+      "No fee required to submit a public grievance on CPGRAMS."
+    ],
+    "citizen_rights_te": [
+      "ఎటువంటి రుసుము లేకుండా ఆన్‌లైన్‌లో ఫిర్యాదు చేసి ట్రాకింగ్ నంబర్ ద్వారా స్థితిని తెలుసుకోవచ్చు.",
+      "పరిష్కారంపై సంతృప్తి చెందకపోతే అప్పీల్ చేసే అవకాశం ఉంటుంది."
+    ],
+    "step_by_step_procedure": [
+      "Visit https://pgportal.gov.in (CPGRAMS) or UMANG app, or State Prajavani / Collectorate Grievance Day.",
+      "Select the concerned Central Ministry or State Government Department clearly.",
+      "Attach supporting receipts, application numbers, and concise factual summary (no abusive language).",
+      "Note the Registration Number and check status or file Appeal if closing remark is unsatisfactory."
+    ],
+    "step_by_step_procedure_te": [
+      "https://pgportal.gov.in (CPGRAMS) లేదా రాష్ట్ర ప్రజావాణి / మీసేవ పోర్టల్‌లో లాగిన్ అవ్వండి.",
+      "సంబంధిత శాఖను ఎంచుకుని ఆధారాలతో ఫిర్యాదు సమర్పించండి.",
+      "రిజిస్ట్రేషన్ నంబర్ ద్వారా స్టేటస్ ట్రాక్ చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "CPGRAMS Portal: https://pgportal.gov.in",
+      "National Portal Services: https://services.india.gov.in"
+    ],
+    "limitations": [
+      "CPGRAMS does not handle sub-judice court matters, RTI queries (use rtionline.gov.in), or purely private personal disputes."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "cpgrams",
+      "pgportal",
+      "public grievance",
+      "complaint government",
+      "prajavani",
+      "ఫిర్యాదు"
+    ],
+    "source_url": "https://pgportal.gov.in/",
+    "source_name": "DARPG, Ministry of Personnel, Public Grievances and Pensions",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "motor-vehicles-accident-rights",
+    "title": "Road Safety, Good Samaritan Protection & Accident Compensation Rights",
+    "title_te": "రహదారి భద్రత, గుడ్ సమారిటన్ (సహాయకుల) రక్షణ & ప్రమాద పరిహార హక్కులు",
+    "category": "Criminal Law & Citizen Protections",
+    "applicable_act": "Motor Vehicles Act, 1988 (2019 Amendment — Section 134A & Cashless Treatment)",
+    "summary": "Protects Good Samaritans who rescue road accident victims from legal/police harassment and guarantees victims' right to emergency medical stabilization and Motor Accident Claims Tribunal (MACT) compensation.",
+    "summary_te": "రోడ్డు ప్రమాద బాధితులను ఆసుపత్రికి తరలించి సహాయం చేసే పౌరులకు (Good Samaritans) పోలీస్/కోర్టు వేధింపుల నుండి రక్షణ మరియు బాధితులకు ఉచిత అత్యవసర చికిత్స, బీమా పరిహార హక్కులు.",
+    "citizen_rights": [
+      "Good Samaritan Protection (Section 134A MV Act): Any citizen assisting a road accident victim is immune from civil/criminal liability and cannot be forced by police/hospitals to reveal identity or pay hospital bills.",
+      "DigiLocker Validity: Digital Driving Licence & RC displayed via DigiLocker or mParivahan are legally valid at par with physical cards.",
+      "Right to Traffic Challan Due Process & MACT Insurance Claim for accidental injury/death (including Solatium for Hit-and-Run cases)."
+    ],
+    "citizen_rights_te": [
+      "సెక్షన్ 134A ప్రకారం ప్రమాద బాధితులను ఆసుపత్రికి చేర్చిన వారిని పోలీసులు లేదా ఆసుపత్రులు బలవంతంగా ఆపకూడదు, వివరాలు అడగకూడదు.",
+      "డిజిలాకర్ / mParivahan లో ఉన్న డిజిటల్ డ్రైవింగ్ లైసెన్స్, RC చట్టబద్ధంగా చెల్లుబాటు అవుతాయి."
+    ],
+    "step_by_step_procedure": [
+      "Dial 108 (Ambulance) or 112 (Police) immediately in a road accident and take victim to nearest hospital.",
+      "Preserve FIR, MLC (Medico-Legal Case) record, and vehicle insurance policy to file MACT compensation claim (or Hit-and-Run compensation via District Collector/GIC)."
+    ],
+    "step_by_step_procedure_te": [
+      "ప్రమాదం జరిగిన వెంటనే 108 లేదా 112 కు కాల్ చేసి బాధితులను సమీప ఆసుపత్రికి తరలించండి.",
+      "పరిహారం కోసం FIR, MLC మరియు వాహన బీమా పత్రాలతో MACT ట్రిబ్యునల్‌లో క్లెయిమ్ దాఖలు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "Ambulance: 108",
+      "Emergency Police: 112",
+      "Parivahan Portal: https://parivahan.gov.in"
+    ],
+    "limitations": [
+      "Traffic fines and compoundable offenses must be checked via official Parivahan / State Traffic e-Challan portals; never pay fake SMS challan links."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "road accident",
+      "good samaritan",
+      "driving license",
+      "digilocker",
+      "mact",
+      "challan",
+      "రోడ్డు ప్రమాదం"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/1798",
+    "source_name": "India Code & Ministry of Road Transport and Highways",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "food-safety-fssai-consumer-rights",
+    "title": "Food Safety, Expiry & MRP Legal Consumer Rights (FSSAI & Legal Metrology)",
+    "title_te": "ఆహార భద్రత, కల్తీ నివారణ & గరిష్ట ధర (MRP) చట్టపరమైన హక్కులు",
+    "category": "Consumer Rights",
+    "applicable_act": "Food Safety and Standards Act, 2006 & Legal Metrology Act, 2009",
+    "summary": "Protects citizens against food adulteration, stale/expired goods, unhygienic restaurants, short-weight measurements, and charging above printed MRP.",
+    "summary_te": "ఆహార కల్తీ, గడువు ముగిసిన ఉత్పత్తులు, అపరిశుభ్ర హోటళ్లు, తూకంలో మోసాలు మరియు MRP కంటే ఎక్కువ ధర వసూలు చేయడంపై ఫిర్యాదు చేసే పౌర హక్కులు.",
+    "citizen_rights": [
+      "No seller can legally charge above Maximum Retail Price (MRP inclusive of all taxes) for packaged goods.",
+      "Packaged foods must prominently carry FSSAI licence number, ingredients, veg/non-veg symbol, manufacturing/expiry dates.",
+      "Right to lodge adulterated food or restaurant hygiene complaints directly via FSSAI Food Safety Connect."
+    ],
+    "citizen_rights_te": [
+      "ప్యాక్ చేసిన వస్తువులపై ముద్రించిన MRP ధర కంటే ఎక్కువ వసూలు చేయకూడదు.",
+      "ఆహార కల్తీ లేదా అపరిశుభ్ర ఆహారంపై FSSAI ఫుడ్ సేఫ్టీ కనెక్ట్ యాప్ లేదా పోర్టల్‌లో ఫిర్యాదు చేయవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "Take clear photos/videos of product batch number, MRP/expiry label, and payment bill.",
+      "Report food hygiene/adulteration at https://foscos.fssai.gov.in (Food Safety Connect / Toll-Free 1800-11-2100).",
+      "Report MRP overcharging or faulty weights on National Consumer Helpline 1915 / State Legal Metrology Dept."
+    ],
+    "step_by_step_procedure_te": [
+      "వస్తువు బ్యాచ్ నంబర్, గడువు తేదీ మరియు బిల్లు ఫోటో తీసుకోండి.",
+      "కల్తీ ఆహారంపై 1800-11-2100 (FSSAI) మరియు MRP అధిక ధరపై 1915 కు ఫిర్యాదు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "FSSAI Food Safety Helpline: 1800-11-2100",
+      "FoSCoS Portal: https://foscos.fssai.gov.in",
+      "Consumer Helpline: 1915"
+    ],
+    "limitations": [
+      "Restaurant dine-in prepared meals are priced by menu rather than packaged MRP, though hidden service charges cannot be forcibly imposed against consumer consent per CCPA guidelines."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "food safety",
+      "fssai",
+      "adulteration",
+      "mrp",
+      "overcharging",
+      "weights",
+      "కల్తీ",
+      "ఎంఆర్పి"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2027",
+    "source_name": "India Code & FSSAI, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "environmental-and-civic-rights",
+    "title": "Clean Environment, Noise & Civic Pollution Redressal Rights",
+    "title_te": "స్వచ్ఛమైన పర్యావరణం, శబ్ద/వాయు కాలుష్య ఫిర్యాదు హక్కులు",
+    "category": "Civic & Environmental Rights",
+    "applicable_act": "Environment (Protection) Act 1986, Noise Pollution Rules 2000 & NGT Act 2010",
+    "summary": "Recognizes the Right to a Clean & Pollution-Free Environment under Article 21 and explains citizen remedies for garbage dumping, industrial pollution, and late-night loudspeaker noise.",
+    "summary_te": "రాజ్యాంగంలోని ఆర్టికల్ 21 క్రింద పరిశుభ్రమైన వాతావరణం పొందే హక్కు మరియు చెత్త, పారిశ్రామిక కాలుష్యం, రాత్రి 10 గంటల తర్వాత లౌడ్‌స్పీకర్ శబ్ద కాలుష్యంపై ఫిర్యాదు చేసే విధానం.",
+    "citizen_rights": [
+      "Right to Clean Air & Water recognized as integral to Article 21 (Right to Life) by the Supreme Court.",
+      "Noise Pollution Rules: Loudspeakers/amplifiers generally cannot be operated in public between 10:00 PM and 6:00 AM without specific written permission; strict Silence Zones apply near hospitals & schools.",
+      "Right to approach Municipal Corporation (e.g., GHMC), State Pollution Control Board (TGPCB), or National Green Tribunal (NGT)."
+    ],
+    "citizen_rights_te": [
+      "రాత్రి 10 నుండి ఉదయం 6 గంటల వరకు బహిరంగ లౌడ్‌స్పీకర్లకు అనుమతి నిషేధం; ఆసుపత్రులు/పాఠశాలల వద్ద సైలెన్స్ జోన్ ఉంటుంది.",
+      "మున్సిపల్ కార్పొరేషన్, కాలుష్య నియంత్రణ మండలి లేదా పోలీసులకు (112) ఫిర్యాదు చేయవచ్చు."
+    ],
+    "step_by_step_procedure": [
+      "For late-night noise nuisance, dial 112 / 100 immediately for police action.",
+      "For civic sanitation/open burning/water leakage, use Swachhata App or Municipal portal (MyGHMC).",
+      "For industrial air/water pollution, lodge complaint with State Pollution Control Board (e.g., tspcb.cgg.gov.in) or CPGRAMS."
+    ],
+    "step_by_step_procedure_te": [
+      "రాత్రి శబ్ద కాలుష్యంపై వెంటనే 112 కు కాల్ చేయండి.",
+      "చెత్త/మురికి సమస్యలపై స్వచ్ఛత యాప్ లేదా మున్సిపల్ పోర్టల్‌లో ఫిర్యాదు చేయండి."
+    ],
+    "helplines_and_remedies": [
+      "Emergency Noise / Police: 112",
+      "CPCB / Pollution Complaints: https://cpcb.nic.in",
+      "NGT Portal: https://greentribunal.gov.in"
+    ],
+    "limitations": [
+      "Festival exemptions up to midnight on up to 15 notified days per year may be permitted by State Governments under Noise Pollution Rules."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "pollution",
+      "noise",
+      "loudspeaker",
+      "environment",
+      "ngt",
+      "కాలుష్యం",
+      "శబ్ద కాలుష్యం"
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/1876",
+    "source_name": "India Code & MoEFCC, Govt of India",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "fundamental-duties-and-responsibilities",
+    "title": "Citizen Responsibilities & Fundamental Duties (Article 51A)",
+    "title_te": "భారత పౌరుల ప్రాథమిక విధులు & సామాజిక బాధ్యతలు (రాజ్యాంగ అధికరణ 51A)",
+    "category": "Constitutional & Fundamental Rights",
+    "applicable_act": "Constitution of India — Part IVA, Article 51A (42nd & 86th Amendments)",
+    "summary": "Outlines the 11 Fundamental Duties expected of every Indian citizen alongside civic obligations such as truthful public documentation, tax/utility compliance, safeguarding public property, and protecting children's education.",
+    "summary_te": "రాజ్యాంగాన్ని గౌరవించడం, ప్రజా ఆస్తులను కాపాడటం, పర్యావరణాన్ని రక్షించడం, శాస్త్రీయ దృక్పథాన్ని పెంపొందించడం మరియు పిల్లలకు విద్యను అందించడం వంటి 11 ప్రాథమిక విధులు.",
+    "citizen_rights": [
+      "Abide by the Constitution and respect its ideals, National Flag, and National Anthem.",
+      "Safeguard public property and abjure violence; promote harmony and spirit of common brotherhood.",
+      "Protect and improve the natural environment (forests, lakes, rivers, wildlife) and have compassion for living creatures.",
+      "Provide opportunities for education to child/ward aged 6 to 14 years (Art. 51A(k)).",
+      "Civic Responsibility: Submit accurate facts in welfare/RTI/court filings and verify schemes only via official .gov.in/.nic.in portals."
+    ],
+    "citizen_rights_te": [
+      "రాజ్యాంగాన్ని, జాతీయ పతాకాన్ని, జాతీయ గీతాన్ని గౌరవించాలి.",
+      "ప్రభుత్వ ఆస్తులను సంరక్షించాలి మరియు హింసను విడనాడాలి.",
+      "అడవులు, నదులు, పర్యావరణాన్ని కాపాడాలి.",
+      "6–14 ఏళ్ల పిల్లలకు తప్పనిసరిగా విద్యావకాశం కల్పించాలి."
+    ],
+    "step_by_step_procedure": [
+      "Verify government announcements on official .gov.in / pib.gov.in websites before forwarding social media messages.",
+      "Keep citizen identity records updated lawfully and refrain from submitting forged income or caste certificates (punishable under BNS)."
+    ],
+    "step_by_step_procedure_te": [
+      "సోషల్ మీడియాలో వచ్చే అసత్య ప్రచారాలను నమ్మకుండా .gov.in అధికారిక వెబ్‌సైట్లను మాత్రమే పరిశీలించండి.",
+      "ప్రభుత్వ దరఖాస్తులలో ఎల్లప్పుడూ నిజమైన పత్రాలను మాత్రమే సమర్పించండి."
+    ],
+    "helplines_and_remedies": [
+      "National Portal of India: https://www.india.gov.in",
+      "PIB Fact Check: https://factcheck.pib.gov.in"
+    ],
+    "limitations": [
+      "Fundamental Duties are moral and constitutional obligations rather than directly self-executing penal offenses, except where backed by specific laws (e.g., Prevention of Insults to National Honour Act or Environmental laws)."
+    ],
+    "limitations_te": [],
+    "keywords": [
+      "citizen responsibilities",
+      "fundamental duties",
+      "article 51a",
+      "public property",
+      "ప్రాథమిక విధులు"
+    ],
+    "source_url": "https://www.indiacode.nic.in/",
+    "source_name": "India Code, Ministry of Law and Justice",
+    "last_verified_at": "2026-12-06"
   }
 ]

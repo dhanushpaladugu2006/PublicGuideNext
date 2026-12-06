@@ -1,0 +1,477 @@
+[
+  {
+    "id": "guide-aadhaar-update-uidai",
+    "title": "UIDAI Aadhaar Demographic & Address Update Checklist",
+    "title_te": "ఆధార్ కార్డు చిరునామా & వివరాల మార్పు అధికారిక మార్గదర్శి",
+    "category": "Identity & Documents",
+    "government_level": "Central Government",
+    "summary": "Official UIDAI guidelines on updating Aadhaar address online via myaadhaar.uidai.gov.in (or Head of Family consent) and updating biometrics, mobile number, or date-of-birth corrections at an Aadhaar Seva Kendra.",
+    "summary_te": "ఆన్‌లైన్ (myaadhaar.uidai.gov.in) ద్వారా ఆధార్ చిరునామా మార్పు మరియు ఆధార్ సేవా కేంద్రం ద్వారా మొబైల్ నంబర్/బయోమెట్రిక్ అప్‌డేట్ చేసే పూర్తి నిబంధనలు.",
+    "key_points": [
+      "Address update can be completed online anytime using myaadhaar.uidai.gov.in if your Aadhaar-registered mobile number receives OTP.",
+      "Mobile number linking, photograph update, biometric update, and name/DoB correction require visiting an authorized Aadhaar Seva Kendra / Bank / Post Office centre.",
+      "Head of Family (HoF) address sharing allows family members lacking individual address proof to update address using father/mother/spouse's consent on myAadhaar.",
+      "Always verify update progress using the 14-digit/28-digit SRN / URN on myaadhaar.uidai.gov.in."
+    ],
+    "key_points_te": [
+      "ఆధార్‌కు మొబైల్ నంబర్ లింక్ అయి ఉంటే ఇంట్లో నుంచే చిరునామా (Address) అప్‌డేట్ చేసుకోవచ్చు.",
+      "మొబైల్ నంబర్ మార్పు, ఫోటో మరియు బయోమెట్రిక్ అప్‌డేట్ కోసం ఆధార్ సేవా కేంద్రానికి వెళ్లాలి.",
+      "కుటుంబ పెద్ద (HoF) ఆమోదంతో కూడా చిరునామా అప్‌డేట్ చేసుకునే అవకాశం ఉంది."
+    ],
+    "checklist": [
+      "Valid Proof of Address (Passport, Voter ID, Ration Card, Bank Passbook, Utility Bill <3 months, Registered Rent Agreement)",
+      "Existing Aadhaar Number & OTP Mobile",
+      "Update Receipt with URN/SRN"
+    ],
+    "procedure": [
+      "Log in at https://myaadhaar.uidai.gov.in/ with Aadhaar Number and OTP.",
+      "Select 'Address Update', upload clear PDF/JPEG scan of valid Proof of Address, verify preview carefully, and pay prescribed UIDAI fee.",
+      "Note your Service Request Number (SRN) to track status and download updated e-Aadhaar."
+    ],
+    "procedure_te": [
+      "https://myaadhaar.uidai.gov.in/ లో ఆధార్ OTP తో లాగిన్ అవ్వండి.",
+      "Address Update ఎంచుకుని చెల్లుబాటు అయ్యే చిరునామా పత్రం అప్‌లోడ్ చేసి ఫీజు చెల్లించండి.",
+      "SRN నంబర్ ద్వారా స్టేటస్ ట్రాక్ చేసుకుని కొత్త e-Aadhaar డౌన్‌లోడ్ చేసుకోండి."
+    ],
+    "helplines": [
+      "UIDAI Toll-Free Helpline: 1947",
+      "Email: help@uidai.gov.in",
+      "Portal: https://myaadhaar.uidai.gov.in/"
+    ],
+    "keywords": [
+      "aadhaar",
+      "address update",
+      "uidai",
+      "1947",
+      "myaadhaar",
+      "srn",
+      "urn",
+      "ఆధార్"
+    ],
+    "source_name": "Unique Identification Authority of India (UIDAI)",
+    "source_url": "https://myaadhaar.uidai.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-digilocker-paperless",
+    "title": "DigiLocker Official Digital Documents & Legal Validity Guide",
+    "title_te": "డిజిలాకర్ (DigiLocker) డిజిటల్ డాక్యుమెంట్లు & చట్టపరమైన చెల్లుబాటు",
+    "category": "Identity & Documents",
+    "government_level": "Central Government",
+    "summary": "Under Rule 9A of the Information Technology (Preservation and Retention of Information by Intermediaries Providing Digital Locker Facilities) Rules, electronic records in DigiLocker Issued Documents are legally valid at par with original physical documents.",
+    "summary_te": "డిజిలాకర్ 'Issued Documents' లో ఉండే ఆధార్, డ్రైవింగ్ లైసెన్స్, RC, SSC/ఇంటర్ మార్కుల జాబితాలు అసలు పత్రాలతో సమానంగా చట్టబద్ధమైన చెల్లుబాటు కలిగి ఉంటాయి.",
+    "key_points": [
+      "Only files fetched from government issuers inside 'Issued Documents' (not manually uploaded PDFs in Drive) carry statutory parity with physical originals.",
+      "Valid across Traffic Police checks, Airports (DigiYatra/boarding ID), Colleges, and Government Recruitment.",
+      "Fetches e-Aadhaar, PAN, Driving Licence, Vehicle RC, CBSE/State SSC Marksheets, and Ration Cards directly."
+    ],
+    "key_points_te": [
+      "'Issued Documents' విభాగంలోని డాక్యుమెంట్లు మాత్రమే అసలు సర్టిఫికెట్లతో సమానంగా చెల్లుతాయి.",
+      "ట్రాఫిక్ పోలీసులు, విమానాశ్రయాలు మరియు ప్రభుత్వ కార్యాలయాల్లో వీటిని చూపించవచ్చు."
+    ],
+    "checklist": [
+      "Aadhaar-linked Mobile Number",
+      "DigiLocker PIN & Registered Account"
+    ],
+    "procedure": [
+      "Sign in at https://www.digilocker.gov.in/ or DigiLocker app via Aadhaar/Mobile.",
+      "Click 'Search Documents', select issuer (UIDAI, MoRTH Parivahan, Income Tax, State Board), enter ID number, and save to Issued Documents."
+    ],
+    "procedure_te": [
+      "https://www.digilocker.gov.in/ లో మొబైల్/ఆధార్‌తో సైన్ ఇన్ అవ్వండి.",
+      "Search Documents ద్వారా సంబంధిత శాఖను ఎంచుకుని మీ డిజిటల్ కార్డులను ఫెచ్ చేసుకోండి."
+    ],
+    "helplines": [
+      "DigiLocker Official Portal: https://www.digilocker.gov.in/"
+    ],
+    "keywords": [
+      "digilocker",
+      "digital documents",
+      "driving license",
+      "rc",
+      "marksheet",
+      "డిజిలాకర్"
+    ],
+    "source_name": "Digital India / NeGD, MeitY",
+    "source_url": "https://www.digilocker.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-pan-and-aadhaar-linking",
+    "title": "PAN Card Application, Correction & Aadhaar-PAN Linking Guide",
+    "title_te": "పాన్ (PAN) కార్డు దరఖాస్తు, సవరణ & ఆధార్-పాన్ లింకింగ్ మార్గదర్శి",
+    "category": "Identity & Documents",
+    "government_level": "Central Government",
+    "summary": "Official Income Tax Department guidance on applying for a new PAN (or free instant e-PAN via Aadhaar), correcting name/DoB mismatches, and checking Aadhaar-PAN link status.",
+    "summary_te": "కొత్త పాన్ కార్డు దరఖాస్తు, ఆధార్ ద్వారా ఉచిత ఇన్‌స్టంట్ e-PAN, పాన్ వివరాల సవరణ మరియు ఆధార్-పాన్ లింకింగ్ స్థితి తనిఖీ విధానం.",
+    "key_points": [
+      "Instant e-PAN is issued free on https://www.incometax.gov.in/ for citizens holding a valid Aadhaar linked to mobile OTP who do not already have a PAN.",
+      "Holding more than one PAN number is illegal under Section 272B of the Income Tax Act (penalty ₹10,000).",
+      "Physical/reprint or demographic corrections use Protean (NSDL) or UTIITSL PAN portals."
+    ],
+    "key_points_te": [
+      "మొబైల్ లింక్ అయిన ఆధార్ ఉంటే incometax.gov.in ద్వారా ఉచితంగా ఇన్‌స్టంట్ e-PAN పొందవచ్చు.",
+      "ఒక వ్యక్తి ఒకే పాన్ కార్డు కలిగి ఉండాలి; రెండు పాన్ కార్డులు కలిగి ఉండటం చట్టవిరుద్ధం."
+    ],
+    "checklist": [
+      "Aadhaar Card",
+      "Passport Photo",
+      "Existing PAN (for corrections/reprint)"
+    ],
+    "procedure": [
+      "Check Aadhaar-PAN link status on https://www.incometax.gov.in/ -> 'Link Aadhaar Status'.",
+      "Use 'Instant e-PAN' for free digital PAN or Protean/UTIITSL for physical PVC PAN or corrections."
+    ],
+    "procedure_te": [
+      "https://www.incometax.gov.in/ లో 'Link Aadhaar Status' తనిఖీ చేయండి.",
+      "కొత్త e-PAN కోసం 'Instant e-PAN' లేదా సవరణల కోసం Protean/UTIITSL పోర్టల్ ఉపయోగించండి."
+    ],
+    "helplines": [
+      "Income Tax e-Filing Portal: https://www.incometax.gov.in/",
+      "Helpline: 1800-103-0025"
+    ],
+    "keywords": [
+      "pan card",
+      "e-pan",
+      "aadhaar pan link",
+      "income tax",
+      "పాన్ కార్డు"
+    ],
+    "source_name": "Income Tax Department, Ministry of Finance",
+    "source_url": "https://www.incometax.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-voter-id-eci",
+    "title": "Voter ID Registration (Form 6), Correction & Transfer Guide (ECI)",
+    "title_te": "ఓటర్ ఐడీ (Voter ID) కొత్త నమోదు, మార్పులు & నియోజకవర్గ బదిలీ మార్గదర్శి",
+    "category": "Identity & Documents",
+    "government_level": "Central Government",
+    "summary": "Election Commission of India guide to enrolling at age 18+ (Form 6), transferring/correcting EPIC details (Form 8), and downloading e-EPIC via voters.eci.gov.in.",
+    "summary_te": "18 ఏళ్లు నిండిన పౌరులు ఫారం-6 ద్వారా కొత్త ఓటు నమోదు, ఫారం-8 ద్వారా పేరు/చిరునామా సవరణ లేదా బదిలీ మరియు e-EPIC డౌన్‌లోడ్ చేసుకునే విధానం.",
+    "key_points": [
+      "Use Form 6 for first-time registration in India (4 qualifying dates annually: Jan 1, Apr 1, Jul 1, Oct 1).",
+      "Use Form 8 for constituency shifting, name/photo correction, or duplicate EPIC replacement.",
+      "All voter registration services are 100% free on official ECI portals."
+    ],
+    "key_points_te": [
+      "కొత్త ఓటర్ నమోదుకు ఫారం-6 మరియు చిరునామా మార్పు లేదా సవరణలకు ఫారం-8 ఉపయోగించాలి.",
+      "ECI పోర్టల్‌లో ఓటర్ నమోదు పూర్తిగా ఉచితం."
+    ],
+    "checklist": [
+      "Passport Photo",
+      "Age Proof (Birth Certificate / SSC Memo / Aadhaar / Passport)",
+      "Address Proof"
+    ],
+    "procedure": [
+      "Visit https://voters.eci.gov.in/ or Voter Helpline App.",
+      "Submit Form 6 (New Voter) or Form 8 (Correction/Shifting), track reference ID, and download e-EPIC upon BLO verification."
+    ],
+    "procedure_te": [
+      "https://voters.eci.gov.in/ లేదా ఓటర్ హెల్ప్‌లైన్ యాప్‌లో ఫారం-6 / ఫారం-8 సమర్పించండి.",
+      "BLO పరిశీలన తర్వాత e-EPIC కార్డును డౌన్‌లోడ్ చేసుకోండి."
+    ],
+    "helplines": [
+      "ECI Voter Helpline: 1950",
+      "Portal: https://voters.eci.gov.in/"
+    ],
+    "keywords": [
+      "voter id",
+      "epic",
+      "form 6",
+      "form 8",
+      "eci",
+      "1950",
+      "ఓటర్ ఐడీ"
+    ],
+    "source_name": "Election Commission of India (ECI)",
+    "source_url": "https://voters.eci.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-passport-seva-india",
+    "title": "Indian Passport Application, Renewal & Tatkaal Process (Passport Seva)",
+    "title_te": "భారతీయ పాస్‌పోర్ట్ కొత్త దరఖాస్తు, రెన్యువల్ & తత్కాల్ మార్గదర్శి",
+    "category": "Identity & Documents",
+    "government_level": "Central Government",
+    "summary": "Official Ministry of External Affairs procedure for applying, renewing, or booking Tatkaal appointments exclusively through passportindia.gov.in and PSK/POPSK centres.",
+    "summary_te": "కొత్త పాస్‌పోర్ట్, రెన్యువల్ మరియు తత్కాల్ సేవల కోసం కేవలం అధికారిక passportindia.gov.in ద్వారా అపాయింట్‌మెంట్ బుక్ చేసుకునే విధానం.",
+    "key_points": [
+      "Beware of fake third-party websites charging extra fees; apply ONLY at passportindia.gov.in.",
+      "Verify ECR vs Non-ECR requirements (Class 10 pass certificate qualifies for Non-ECR).",
+      "mPassport Police App fast-tracks local police verification after PSK visit."
+    ],
+    "key_points_te": [
+      "నకిలీ వెబ్‌సైట్ల పట్ల అప్రమత్తంగా ఉండండి; కేవలం passportindia.gov.in లోనే దరఖాస్తు చేయండి.",
+      "10వ తరగతి ఉత్తీర్ణత సర్టిఫికెట్ ఉంటే Non-ECR కేటగిరీ లభిస్తుంది."
+    ],
+    "checklist": [
+      "Aadhaar / Voter ID / Utility Bill (Address)",
+      "Birth Date Proof / 10th Certificate",
+      "Old Passport (for Renewal)"
+    ],
+    "procedure": [
+      "Register at https://www.passportindia.gov.in/, complete online form, pay fee online, and book PSK/POPSK slot.",
+      "Attend appointment with original documents and complete police verification at registered address."
+    ],
+    "procedure_te": [
+      "https://www.passportindia.gov.in/ లో రిజిస్టర్ అయి ఫీజు చెల్లించి PSK అపాయింట్‌మెంట్ బుక్ చేసుకోండి.",
+      "అసలు పత్రాలతో PSK కు హాజరై పోలీస్ వెరిఫికేషన్ పూర్తి చేయండి."
+    ],
+    "helplines": [
+      "Passport Seva Call Centre: 1800-258-1800",
+      "Portal: https://www.passportindia.gov.in/"
+    ],
+    "keywords": [
+      "passport",
+      "passport seva",
+      "tatkaal",
+      "psk",
+      "పాస్‌పోర్ట్"
+    ],
+    "source_name": "Ministry of External Affairs, Govt of India",
+    "source_url": "https://www.passportindia.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-cyber-golden-hour",
+    "title": "Cyber & UPI Fraud Golden-Hour Emergency Checklist",
+    "title_te": "సైబర్ & UPI మోసం జరిగినప్పుడు పాటించవలసిన అత్యవసర చెక్‌లిస్ట్",
+    "category": "Cyber Safety & Digital Fraud",
+    "government_level": "Central Government",
+    "summary": "Immediate response handbook listing exact actions, evidence logs, and official helpline numbers when unauthorized UPI, APK malware, or bank OTP fraud happens.",
+    "summary_te": "UPI మోసం, నకిలీ లింక్ లేదా OTP స్కామ్ జరిగిన వెంటనే డబ్బు తిరిగి పొందేందుకు చేయాల్సిన తక్షణ చర్యలు మరియు ఆధారాల జాబితా.",
+    "key_points": [
+      "First 1–2 hours ('Golden Hour') are decisive: call 1930 immediately before fraudsters withdraw or split money.",
+      "If you accidentally installed a malicious .apk file or screen-sharing app, switch off mobile data/Wi-Fi immediately, uninstall the app, and change UPI/banking PINs from another clean phone.",
+      "Report suspicious calls/SMS fraud numbers on Chakshu (sancharsaathi.gov.in)."
+    ],
+    "key_points_te": [
+      "మోసం జరిగిన మొదటి 1–2 గంటల్లోపు 1930 కు కాల్ చేయడం అత్యంత కీలకం.",
+      "అనుమానాస్పద APK ఫైల్ ఇన్‌స్టాల్ చేస్తే వెంటనే ఇంటర్నెట్ ఆపి, యాప్‌ను అన్‌ఇన్‌స్టాల్ చేసి వేరే ఫోన్ నుండి పాస్‌వర్డ్‌లు మార్చుకోండి."
+    ],
+    "checklist": [
+      "12-digit UPI UTR / Reference Number",
+      "Bank Account & Transaction Timestamp",
+      "Fraudster Phone/UPI ID/URL Screenshots",
+      "1930 Complaint Acknowledgement Number"
+    ],
+    "procedure": [
+      "Dial 1930 -> provide transaction details -> obtain Ticket ID.",
+      "File full details at https://cybercrime.gov.in within 24 hours.",
+      "Notify bank branch immediately in writing to satisfy RBI 3-day reporting timeline."
+    ],
+    "procedure_te": [
+      "1930 కు కాల్ చేసి లావాదేవీ వివరాలు ఇచ్చి టికెట్ నంబర్ పొందండి.",
+      "24 గంటల్లోపు cybercrime.gov.in లో పూర్తి ఆధారాలతో ఫిర్యాదు నమోదు చేయండి."
+    ],
+    "helplines": [
+      "Cyber Fraud Helpline: 1930",
+      "Chakshu / Sanchar Saathi: https://sancharsaathi.gov.in"
+    ],
+    "keywords": [
+      "upi scam",
+      "golden hour",
+      "1930",
+      "apk fraud",
+      "screen sharing",
+      "సైబర్ మోసం"
+    ],
+    "source_name": "I4C, Ministry of Home Affairs",
+    "source_url": "https://cybercrime.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-consumer-evidence-edaakhil",
+    "title": "Consumer Complaint Evidence & E-Daakhil Filing Handbook",
+    "title_te": "వినియోగదారుల ఫిర్యాదు ఆధారాలు & ఈ-దాఖిల్ (E-Daakhil) మార్గదర్శి",
+    "category": "Consumer Rights",
+    "government_level": "Central Government",
+    "summary": "Practical checklist covering National Consumer Helpline (1915) pre-litigation escalation, mandatory legal notice format, and paperless E-Daakhil Consumer Commission filing.",
+    "summary_te": "వస్తువు లోపాలు లేదా ఆన్‌లైన్ షాపింగ్ మోసాలపై 1915 కు ఫిర్యాదు చేయడం మరియు edaakhil.nic.in లో కేసు దాఖలు చేయడానికి అవసరమైన ఆధారాల చెక్‌లిస్ట్.",
+    "key_points": [
+      "Always pay and keep an invoice/GST bill—even digital e-commerce invoices or UPI receipts count as valid proof.",
+      "Start with National Consumer Helpline (1915 / consumerhelpline.gov.in) for rapid company escalation before filing court case.",
+      "File at edaakhil.nic.in in your own District Commission without requiring a lawyer; zero filing fee up to ₹5 Lakh claim."
+    ],
+    "key_points_te": [
+      "కొనుగోలు బిల్లు లేదా UPI చెల్లింపు రసీదు తప్పనిసరిగా భద్రపరచాలి.",
+      "₹5 లక్షల వరకు క్లెయిమ్‌లకు వినియోగదారుల కమిషన్‌లో ఎటువంటి కోర్టు ఫీజు ఉండదు."
+    ],
+    "checklist": [
+      "Invoice / Purchase Bill / Warranty Card",
+      "Defect Photos / Unboxing Video",
+      "Seller Complaint Emails / Legal Notice Copy & Postal Receipt",
+      "Aadhaar for E-Daakhil KYC"
+    ],
+    "procedure": [
+      "Call 1915 or register on https://consumerhelpline.gov.in/.",
+      "Send 15-day written notice to seller/manufacturer if unresolved.",
+      "Register on https://edaakhil.nic.in/, upload Index, Memo of Parties, Affidavit, and Annexures."
+    ],
+    "procedure_te": [
+      "ముందుగా 1915 కు కాల్ చేసి లేదా consumerhelpline.gov.in లో ఫిర్యాదు చేయండి.",
+      "పరిష్కారం కాకపోతే edaakhil.nic.in లో ఆధారాలతో పిటిషన్ దాఖలు చేయండి."
+    ],
+    "helplines": [
+      "National Consumer Helpline: 1915",
+      "E-Daakhil: https://edaakhil.nic.in/"
+    ],
+    "keywords": [
+      "defective product",
+      "edaakhil",
+      "1915",
+      "consumer court",
+      "online shopping",
+      "వినియోగదారుల కోర్టు"
+    ],
+    "source_name": "Department of Consumer Affairs & NCDRC",
+    "source_url": "https://consumerhelpline.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-rti-drafting-checklist",
+    "title": "How to Draft & Track an Effective RTI Application",
+    "title_te": "సమాచార హక్కు (RTI) దరఖాస్తు రాసే & ట్రాక్ చేసే మార్గదర్శి",
+    "category": "Citizen Rights & Transparency",
+    "government_level": "Central Government",
+    "summary": "Practical guide explaining how to ask clear, specific questions seeking existing government records under RTI Act 2005, avoid common rejections, and file First Appeals.",
+    "summary_te": "RTI చట్టం 2005 క్రింద ప్రభుత్వ శాఖల నుండి స్పష్టమైన రికార్డులను కోరుతూ దరఖాస్తు రాసే విధానం మరియు 30 రోజుల్లో సమాధానం రాకపోతే ఫస్ట్ అప్పీల్ చేసే పద్ధతి.",
+    "key_points": [
+      "Seek recorded facts, inspection dates, file notings, or certified copies — avoid open-ended 'Why' questions which are not covered as 'information' under Section 2(f).",
+      "Do NOT include Aadhaar/bank PINs in public RTI queries unless strictly proving your own file identity.",
+      "BPL cardholders pay ₹0 fee across Central and State authorities upon attaching BPL proof."
+    ],
+    "key_points_te": [
+      "'ఎందుకు' అని కాకుండా నిర్దిష్ట రికార్డులు, దస్త్రాల నకళ్ళు లేదా పని స్థితిగతులను కోరుతూ స్పష్టంగా ప్రశ్నలు రాయండి.",
+      "BPL రేషన్ కార్డు ఉన్నవారికి RTI ఫీజు పూర్తిగా ఉచితం."
+    ],
+    "checklist": [
+      "Name & Address of PIO / Public Authority",
+      "Specific Point-wise Information Requests",
+      "₹10 Fee (IPO/DD/Online) or BPL Card Copy"
+    ],
+    "procedure": [
+      "Submit Central queries online at https://rtionline.gov.in/ (or physically/post to State PIO).",
+      "Save RTI Registration Number; wait 30 calendar days (48 hrs for life/liberty).",
+      "File First Appeal to First Appellate Authority (FAA) within 30 days of non-response."
+    ],
+    "procedure_te": [
+      "కేంద్ర శాఖలకు https://rtionline.gov.in/ ద్వారా లేదా రాష్ట్ర శాఖల PIO కు దరఖాస్తు పంపండి.",
+      "30 రోజుల్లో సమాధానం రాకపోతే మొదటి అప్పీలేట్ అధికారికి ఫస్ట్ అప్పీల్ చేయండి."
+    ],
+    "helplines": [
+      "RTI Online: https://rtionline.gov.in/",
+      "CIC: https://cic.gov.in/"
+    ],
+    "keywords": [
+      "rti application",
+      "pio",
+      "first appeal",
+      "rtionline",
+      "ఆర్టీఐ",
+      "సమాచార హక్కు"
+    ],
+    "source_name": "DoPT, Government of India",
+    "source_url": "https://rtionline.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-pmkisan-ekyc-troubleshooting",
+    "title": "PM-KISAN eKYC, Land Seeding & Payment Status Troubleshooting Guide",
+    "title_te": "పీఎం కిసాన్ (PM-KISAN) eKYC, బ్యాంక్ సీడింగ్ & పేమెంట్ స్టేటస్ మార్గదర్శి",
+    "category": "Agriculture & Rural Support",
+    "government_level": "Central Government",
+    "summary": "Explains the three mandatory PM-KISAN installment checks (Land Seeding: YES, eKYC: YES, Aadhaar-Bank Account Seeding / NPCI DBT: YES) and how farmers fix stopped installments.",
+    "summary_te": "పీఎం కిసాన్ డబ్బులు జమ కావడానికి తప్పనిసరి అయిన Land Seeding, eKYC మరియు NPCI బ్యాంక్ సీడింగ్ స్థితిని తనిఖీ చేసి ఆగిపోయిన వాయిదాలను పునరుద్ధరించుకునే విధానం.",
+    "key_points": [
+      "Installments fail primarily if any of 3 indicators shows 'NO' on Know Your Status: Land Seeding, eKYC Status, or Aadhaar Bank Account Seeding.",
+      "Farmers can complete eKYC free at home via OTP on pmkisan.gov.in, via Face Authentication on PM-KISAN Mobile App, or via fingerprint at any CSC.",
+      "NPCI DBT mapping must be enabled at your bank branch (merely having Aadhaar printed on passbook is not enough)."
+    ],
+    "key_points_te": [
+      "pmkisan.gov.in లో 'Know Your Status' చూసినప్పుడు Land Seeding, eKYC, బ్యాంక్ సీడింగ్ మూడూ 'YES' అని ఉండాలి.",
+      "మొబైల్ OTP లేదా PM-KISAN యాప్ ఫేస్ అథెంటికేషన్ లేదా CSC ద్వారా eKYC పూర్తి చేయవచ్చు."
+    ],
+    "checklist": [
+      "PM-KISAN Registration Number / Aadhaar",
+      "Active Aadhaar-linked Mobile",
+      "Passbook with NPCI DBT Mapping",
+      "Updated Land RoR/Passbook"
+    ],
+    "procedure": [
+      "Visit https://pmkisan.gov.in/ -> 'Know Your Status' to check all 3 flags.",
+      "Complete eKYC via 'e-KYC' option on portal or CSC biometric.",
+      "If Land Seeding is NO, submit RoR/Passbook to local Agriculture Officer; if Bank Seeding is NO, submit NPCI DBT consent form at bank or open India Post Payments Bank (IPPB) account."
+    ],
+    "procedure_te": [
+      "https://pmkisan.gov.in/ లో 'Know Your Status' ద్వారా మీ స్థితిని తనిఖీ చేయండి.",
+      "eKYC పూర్తి చేసి, బ్యాంకులో NPCI లింక్ చేయించుకోండి లేదా పోస్ట్ ఆఫీస్ IPPB ఖాతా తెరవండి."
+    ],
+    "helplines": [
+      "PM-KISAN Helpline: 155261 / 011-24300606",
+      "Kisan Call Centre: 1800-180-1551"
+    ],
+    "keywords": [
+      "pm-kisan",
+      "ekyc",
+      "payment status",
+      "land seeding",
+      "npci dbt",
+      "పీఎం కిసాన్",
+      "ఈకేవైసీ"
+    ],
+    "source_name": "PM-KISAN Portal, Ministry of Agriculture",
+    "source_url": "https://pmkisan.gov.in/",
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "id": "guide-scholarship-common-checklist",
+    "title": "Student Scholarships Common Document & Verification Checklist",
+    "title_te": "విద్యార్థుల స్కాలర్‌షిప్ దరఖాస్తు సాధారణ పత్రాలు & వెరిఫికేషన్ చెక్‌లిస్ట్",
+    "category": "Education & Scholarships",
+    "government_level": "Central & State Portals",
+    "summary": "Unified preparation guide for students applying on Central NSP (scholarships.gov.in) or Telangana ePASS (telanganaepass.cgg.gov.in), covering OTR, attendance, and DBT bank rules.",
+    "summary_te": "కేంద్ర NSP మరియు రాష్ట్ర ePASS స్కాలర్‌షిప్‌లకు దరఖాస్తు చేసే విద్యార్థులు ముందుగానే సిద్ధం చేసుకోవలసిన పత్రాలు, OTR మరియు బ్యాంకు నిబంధనలు.",
+    "key_points": [
+      "Do NOT apply for multiple Post-Matric scholarships simultaneously for the same academic course—choose the highest-benefit eligible scheme.",
+      "Ensure bank account is active, non-minor (or KYC upgraded), and NPCI Aadhaar-seeded to avoid DBT rejection.",
+      "Always track Institute Nodal Officer (INO) verification before state/central deadline closes."
+    ],
+    "key_points_te": [
+      "ఒకే కోర్సుకు ఒకే సమయంలో రెండు పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్‌లు పొందలేరు.",
+      "విద్యార్థి బ్యాంకు ఖాతాకు ఆధార్ NPCI లింక్ అయి ఉండాలి."
+    ],
+    "checklist": [
+      "NSP OTR ID (Central) / SSC Hall Ticket (State)",
+      "Aadhaar Card",
+      "Latest Income & Caste Certificates",
+      "Previous Marksheet & Bonafide",
+      "NPCI-Seeded Bank Account"
+    ],
+    "procedure": [
+      "For Central scholarships: complete OTR at https://scholarships.gov.in/.",
+      "For Telangana scholarships: obtain MeeSeva Income/Caste certificates and apply at https://telanganaepass.cgg.gov.in/.",
+      "Verify submission with school/college Nodal Officer immediately after upload."
+    ],
+    "procedure_te": [
+      "కేంద్ర స్కాలర్‌షిప్‌లకు scholarships.gov.in లో OTR పూర్తి చేయండి.",
+      "తెలంగాణ స్కాలర్‌షిప్‌లకు telanganaepass.cgg.gov.in లో దరఖాస్తు చేసి కళాశాల నోడల్ అధికారితో వెరిఫై చేయించండి."
+    ],
+    "helplines": [
+      "NSP Helpdesk: 0120-6619540 / https://scholarships.gov.in/",
+      "Telangana ePASS: 040-23390228"
+    ],
+    "keywords": [
+      "scholarship documents",
+      "nsp",
+      "epass",
+      "student",
+      "otr",
+      "స్కాలర్‌షిప్ పత్రాలు"
+    ],
+    "source_name": "NSP & Telangana ePASS Official Portals",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified_at": "2026-12-06"
+  }
+]
